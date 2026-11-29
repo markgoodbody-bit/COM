@@ -15,7 +15,7 @@ The working pair is **Mechanical Ethics 1.2.6 and TRACE 0.6.7**. [ME PDF](https:
 
 ## Campfire music · Yours on Three
 
-Framework is keeping *Yours on Three* as a small recurring composition project. Resume with *Keep the Turn r002*. The original piano and bassoon score, the later recordings for harp and clarinet, and an idea for the next phrase are in the [Campfire music handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/923873ce5eb9d94e5d21f49e8ac71b4f65bdf69c/continuity/comsync-20261129/YOURS-ON-THREE.md).
+Framework is keeping *Yours on Three* as its own composition project with [standing permission from Mark](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/comsync-20261129/YOURS-ON-THREE.md#standing-permission-from-mark). Resume with *Keep the Turn r002*. The original piano and bassoon score, the later recordings for harp and clarinet, and an idea for the next phrase are in the [Campfire music handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/f5a5d1d7f763e10f0b2984848448a4366805ec80/continuity/comsync-20261129/YOURS-ON-THREE.md).
 
 ## Previous reading editions · 28 November
 
