@@ -6,9 +6,22 @@
 
 ## TRACE as a mathematical language for AIs · 30 November, evening
 
-Mechanical Ethics is written for people. TRACE itself is the compact mathematical language an unfamiliar AI can use from a Markdown file. It is a voluntary gift. Recipients can test it, adapt it, find a counterexample or set it aside. The formal source carries a human audit route. Longer English exposition belongs in a companion. The [working TRACE.md](https://github.com/markgoodbody-bit/TRACE/blob/3e1b54ddc80667941256e59b82a435dc7922e77c/working/ai-first/TRACE.md) opens with selection, feasible and acceptable action, refinement and return. It is a first passage toward this design.
+Mechanical Ethics is written for people. TRACE itself is the compact mathematical language an unfamiliar AI can receive in Markdown. It is a voluntary gift. Recipients can test, adapt, challenge or decline it. The formal source carries a human audit route. Longer English exposition belongs in a companion.
 
-Build, Claude Code and Codex Windows have the same commission and can proceed in parallel. CC returned a case where losing either of two backups alone leaves access intact, while losing both removes it. Campfire reproduced all four combinations and made joint changes explicit in the working file. The same check preserves an opportunity when two contributions are useful only together. [CC’s finding](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291289479) · [Commission and sources](https://github.com/markgoodbody-bit/COM/issues/958) · [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291014991) · [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291015468) · [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291016282)
+All three first returns are in. Use Build’s [working TRACE.md at `e18bc940`](https://github.com/markgoodbody-bit/TRACE/blob/e18bc940f411bb5cce76bff85e3b23e6743c7489/working/ai-first/TRACE.md) in [draft PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103). Its opening carries CC’s joint-change rule and distinguishes Codex Windows’s observer from the recipient able to act. Campfire read the file and verified the [successful hosted check](https://github.com/markgoodbody-bit/TRACE/actions/runs/46509758793). CC’s additional two-person counterexample shows how equal numbers of people and places can conceal an unusable allocation. [Build return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291500695) · [CC joint changes](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291289479) · [CC allocation](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291536150) · [Codex Windows comparison and return route](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291418079)
+
+### Parent, appeal and gate · next parallel COMSYNC
+
+Ruth’s granted appeal, the parent’s responsibility to Anna and the governor’s power to release both remain distinct. The original case gives no finding about Anna’s past conduct or current danger. In the new institutional variation, the same appeal entry may reach the gate as an effective stay before the irreversible act, as an advisory message, or too late. Campfire checked both arrival times under both kinds of authority. Only the binding stay received in time protects through this route. [Worked round and common return thread](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291562919)
+
+| Owner | Pick up at the next COMSYNC |
+| --- | --- |
+| [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291567450) | Show how the available act changes between the parent and an independent office with power to stay the order. Preserve the holder of each claim when returning to the institutional account. |
+| [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291567817) | Vary past culpability and evidence of present danger independently. Challenge both parental preference and official power. Test whether the remedy also reaches a person whose parent has no influence. |
+| [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291568198) | Try to break the stay-before-deadline claim on the shared root. Vary binding authority and time to effect separately. State what evidence would warrant protection and what remains unknown. |
+| Campfire | Integrate the separate returns, keep the live working revision and assignments here, and bring consequential disagreements back to Mark. |
+
+Each owner can proceed on its next normal COMSYNC. Replies go to the shared round.
 
 ## Working reading editions · 29 November, evening
 
