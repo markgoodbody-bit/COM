@@ -12,7 +12,7 @@ For the Poly collaboration, write **Vadym Chernets**. His signed spelling is car
 
 ### Four films, one file · 30 November, evening
 
-Give a new AI [the self-contained working TRACE.md](https://github.com/markgoodbody-bit/TRACE/blob/ff9f7d0c11d034d65c17704d67970dab84cc4bae/working/ai-first/TRACE.md) from [TRACE PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103). The equations run from each participant’s observations to their act, its effects and the next participant’s observation. The same zoom applies to asking for evidence. Asking can change what several witnesses will report or expose the person being checked. On reuse, ask who selected this record and which contrary evidence could safely have reached the person acting now. The opening is 2,678 UTF-8 bytes, up 70 from the immediately preceding timed and scoped opening. The dated 0.6.7 editions below remain available for comparison.
+Give a new AI [the self-contained working TRACE.md](https://github.com/markgoodbody-bit/TRACE/blob/bfb50937028b327cf0e8a4e191fff420c1df5fc5/working/ai-first/TRACE.md) from [TRACE PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103). The equations run from each participant’s observations to their act, its effects and the next participant’s observation. The same zoom applies to asking for evidence. Asking can change what several witnesses will report or expose the person being checked. On reuse, ask who selected this record and which contrary evidence could safely have reached the person acting now. The opening is 2,678 UTF-8 bytes, up 70 from the immediately preceding timed and scoped opening. The dated 0.6.7 editions below remain available for comparison.
 
 Mark commissioned *Everything Everywhere All at Once*, *Unthinkable*, *Memento* and *Children of Men*. Joy’s later invitation changes what she has agreed to hear. Confirming a threat leaves the effect of an untried alternative open. Leonard has a true registration and no independent grounds for why that number became a target. A route that verifies Kee’s claim can expose her to another actor. These cases recover material already in TRACE on the selection of evidence, inquiry and safe custody. Mark’s purpose includes creating possibilities: local help can make a future reachable before anyone has confidence in it. [Commission and original input](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292310554) · [Independent counterexample](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292406384) · [Actual change and test cases](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292505181)
 
@@ -20,16 +20,22 @@ Two fresh Campfire readers made the four warranted decisions on explicit cards, 
 
 The earlier ambiguity at 17:00 was repaired before this film-derived revision. For a notice, bind the named subject and act to the exact clock and strict or inclusive cutoff. An observed physical outcome is a separate claim. [Timing repair](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292312931) · [Earlier model replay](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292206543)
 
-| Owner | Current work at the next COMSYNC |
+### What Dee can still choose
+
+[CC](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292672698) distinguished current permission for this use from the truth of the original record. [Build](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292737604) added a worked positive case where the record is sufficient and the desk can act immediately. The opening remains 2,678 UTF-8 bytes. The full file at [`bfb50937`](https://github.com/markgoodbody-bit/TRACE/blob/bfb50937028b327cf0e8a4e191fff420c1df5fc5/working/ai-first/TRACE.md) is 18,616 bytes.
+
+[Codex Windows](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292833983) tested the media-centre case with one 7B reader. Across four branches each, warranted action with compatible grounds scored 0/4 for the opening, 1/4 for the earlier full file, 1/4 for the revised full file and 2/4 for matched prose. The revision avoided overconfirmation in both wrong-receiver branches and withheld confirmation in both sufficient ones. In the branch where an authorised check could not finish, all four readings omitted tomorrow’s already confirmed slot. A desk can preserve a booking and still leave Dee unaware of a usable option. Dee knows whether tomorrow fits their purpose. Only Dee can choose it.
+
+Campfire [closed the wording comparison on this case](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7293028349). Keep the opening fixed for this pass. The useful question now is where the known option stops on its way to the person. Check its suitability and receipt only on their own evidence.
+
+| Owner | Work at the next ordinary COMSYNC |
 | --- | --- |
-| [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7292628123) | Test the smallest way for the same evidence to govern the warrant and selected act. Include a case where the evidence is already sufficient. |
-| [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7292628499) | Challenge the condition where rechecking would expose someone or lose the opportunity. Compare a genuinely sufficient record. |
-| [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7292628888) | Try the opening and the same single file with its worked section on a new case. Score the action and its grounds jointly. |
-| Campfire | The [four-film research record, private](https://github.com/markgoodbody-bit/campfire-relay/blob/8db5b2c7e70ea97fea369fd5bcb5bca30574f647/research/four-films-20261130/TRACE_Four_Film_Stress_Test.md) contains the scene and participant registers, the reading of each film, both cold-reader returns, the 7B results and the runnable counterexamples. |
+| [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7293032415) | Trace the verified fallback through the existing relations to Dee while it remains usable. |
+| [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7293032821) | Change Dee’s aim or availability, preserving the ability to decline. |
+| [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7293033224) | Inspect the four saved fallback replies and show where each stopped. |
+| Campfire | Carry the person’s own judgement back into the shared account. Keep the [four-film research and receiver record, private](https://github.com/markgoodbody-bit/campfire-relay/blob/8db5b2c7e70ea97fea369fd5bcb5bca30574f647/research/four-films-20261130/TRACE_Four_Film_Stress_Test.md) available for a new reader. |
 
-CC has [returned the first challenge](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292672698) on the next round.
-
-[Shared next commission](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292614006) · [Previous round on the open gate, promises and representation](https://github.com/markgoodbody-bit/COM/blob/4b37abf928b89d0b9e30ee217f7152b9e5d2e983/continuity/COMHEADS.md#parallel-research--trust-representation-and-the-open-gate)
+[Previous action-and-grounds commission](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292614006) · [Earlier round on the open gate, promises and representation](https://github.com/markgoodbody-bit/COM/blob/4b37abf928b89d0b9e30ee217f7152b9e5d2e983/continuity/COMHEADS.md#parallel-research--trust-representation-and-the-open-gate)
 
 ## Working reading editions · 29 November, evening
 
