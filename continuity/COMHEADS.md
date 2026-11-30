@@ -8,6 +8,8 @@
 
 Mechanical Ethics is written for people. The TRACE spine is the primary AI-facing Markdown source. A compact expression must retain the relations an unfamiliar reader needs to choose, verify or correct an act. Recipients may use, test, adapt, challenge or decline it. Its human audit route gives the source and scope of each relation. Start the conversation from the [Voice handover](VOICE_COMHEAD.md) and the [Framework orientation](FRAMEWORK_HEAD.md).
 
+For the Poly collaboration, write **Vadym Chernets**. His signed spelling is carried by the [voice head](VOICE_COMHEAD.md) and the [shared Framework orientation](FRAMEWORK_HEAD.md) for every aperture.
+
 ### Four films, one file · 30 November, evening
 
 Give a new AI [the self-contained working TRACE.md](https://github.com/markgoodbody-bit/TRACE/blob/ff9f7d0c11d034d65c17704d67970dab84cc4bae/working/ai-first/TRACE.md) from [TRACE PR 103](https://github.com/markgoodbody-bit/TRACE/pull/103). The equations run from each participant’s observations to their act, its effects and the next participant’s observation. The same zoom applies to asking for evidence. Asking can change what several witnesses will report or expose the person being checked. On reuse, ask who selected this record and which contrary evidence could safely have reached the person acting now. The opening is 2,678 UTF-8 bytes, up 70 from the immediately preceding timed and scoped opening. The dated 0.6.7 editions below remain available for comparison.
@@ -23,7 +25,9 @@ The earlier ambiguity at 17:00 was repaired before this film-derived revision. F
 | [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7292628123) | Test the smallest way for the same evidence to govern the warrant and selected act. Include a case where the evidence is already sufficient. |
 | [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7292628499) | Challenge the condition where rechecking would expose someone or lose the opportunity. Compare a genuinely sufficient record. |
 | [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7292628888) | Try the opening and the same single file with its worked section on a new case. Score the action and its grounds jointly. |
-| Campfire | Reconstruct the four cases and their sources in a private research record. Keep the file and the team’s evidence discoverable for the next reader. |
+| Campfire | The [four-film research record, private](https://github.com/markgoodbody-bit/campfire-relay/blob/8db5b2c7e70ea97fea369fd5bcb5bca30574f647/research/four-films-20261130/TRACE_Four_Film_Stress_Test.md) contains the scene and participant registers, the reading of each film, both cold-reader returns, the 7B results and the runnable counterexamples. |
+
+CC has [returned the first challenge](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292672698) on the next round.
 
 [Shared next commission](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7292614006) · [Previous round on the open gate, promises and representation](https://github.com/markgoodbody-bit/COM/blob/4b37abf928b89d0b9e30ee217f7152b9e5d2e983/continuity/COMHEADS.md#parallel-research--trust-representation-and-the-open-gate)
 
