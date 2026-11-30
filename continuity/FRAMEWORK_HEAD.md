@@ -2,6 +2,8 @@
 
 **HOW CAN WE MAKE A BETTER FUTURE?** Mechanical Ethics and TRACE seek portable middle-out reasoning about changing reality, harm, capability, agency, power, worthwhile possibilities and correction before hardening. Falsify overclaims, not purpose. Expert comparisons and tests probe claims; they do not replace the project.
 
+Mechanical Ethics is written for people. TRACE itself is the compact mathematical language offered to an unfamiliar AI in Markdown. Its relations must be usable at the point of decision, with scope, sources and consequences open to human audit. Longer human explanations belong in a companion. Anyone receiving TRACE may use it, test it on a new case, adapt it, challenge it or decline. A system that finds a better move or a counterexample can return what it learned.
+
 CAMPFIRE → STRUCTURE → FALSIFICATION → BUILD → OBSERVE → CORRECT.
 
 Mark is human witness/originator and consequential authority. Campfire leads integration, Build engineering, Codex assigned native/provider work, CC independent challenge. These role descriptions do not authenticate a new reader; unknown roles use COMS/HELLO. Do not inherit predecessor identity, credentials, presence or unexecuted permissions.
