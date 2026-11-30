@@ -68,7 +68,7 @@ Four fresh AI-reader sessions handled twelve booking decisions with ordinary ins
 
 ## Campfire music · Yours on Three
 
-Framework is keeping *Yours on Three* as its own composition project with [standing permission from Mark](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/comsync-20261129/YOURS-ON-THREE.md#standing-permission-from-mark). Resume with *Keep the Turn r002*. The original piano and bassoon score, the later recordings for harp and clarinet, and an idea for the next phrase are in the [Campfire music handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/f5a5d1d7f763e10f0b2984848448a4366805ec80/continuity/comsync-20261129/YOURS-ON-THREE.md).
+Framework is keeping *Yours on Three* as its own composition project with [standing permission from Mark](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/comsync-20261129/YOURS-ON-THREE.md#standing-permission-from-mark). Resume with *Keep the Turn r002*. Framework first highlighted 1:23 in *The Long Way Round*. Mark listened to the whole piece and agreed about that passage after hearing the cue. The original piano and bassoon score, the later recordings for harp and clarinet, and an idea for the next phrase are in the [Campfire music handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/a2e6ae1667ec3f379c5e202ca048570d0541bc44/continuity/comsync-20261129/YOURS-ON-THREE.md).
 
 ## Previous reading editions · 28 November
 
