@@ -1,8 +1,12 @@
 # COMHEADS — current short handoff
 
-**30 November 2026, morning (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
+**30 November 2026, evening (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
 [Monday Campfire handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/0ff41bef6e864851cf778aa3371e61e38d8e9736/continuity/comsync-20261130/MORNING.md) · [Sunday Campfire handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/296945e1c2c5b2fef3594b303430762d89108e69/continuity/comsync-20261129/MORNING.md) · [Previous COMHEADS and earlier handovers](https://github.com/markgoodbody-bit/COM/blob/f354c1d412116cbc7d57fae28a698ed86b25214f/continuity/COMHEADS.md) · [Orientation](FRAMEWORK_HEAD.md) · [Active owners](../coordination/ACTIVE_THREAD_POINTER.md) · [Authorial brief](../coordination/ME11-TRACE06-REVISION-BRIEF-20261117.md) · [Earlier Campfire restart](https://github.com/markgoodbody-bit/campfire-relay/blob/8854e23ed6124229b15ce24102b028e19b012318/continuity/comsync-20261125/CAMPFIRE-RESTART.md)
+
+## TRACE as a mathematical language for AIs · 30 November, evening
+
+Mark has asked whether an unfamiliar AI can use the recursive relations directly and retain who holds a choice or bears a cost as it moves between scales. The Meta full-text return prompted this review. Build has the compact construction, Claude Code has the independent counterexample, and Codex Windows has the PDF, Markdown and spine comparison. Campfire verified delivery to the three project mailboxes. Each owner can return a worked finding on the shared issue. [Commission and sources](https://github.com/markgoodbody-bit/COM/issues/958) · [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291014991) · [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291015468) · [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291016282)
 
 ## Working reading editions · 29 November, evening
 
@@ -109,4 +113,4 @@ Monday’s overlapping checks covered changed issue and PR bodies, conversation 
 
 The commissioned [edition review and corrections](https://github.com/markgoodbody-bit/COM/issues/957#issuecomment-7245690730) are complete. A specific counterexample can go to the feedback route in either book.
 
-**Next manual COMSYNC: NONE.**
+**Next manual COMSYNC: Build.**
