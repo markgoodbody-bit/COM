@@ -14,10 +14,12 @@ All three first returns are in. Use Build’s [working TRACE.md at `e18bc940`](h
 
 Ruth’s granted appeal, the parent’s responsibility to Anna and the governor’s power to release both remain distinct. The original case gives no finding about Anna’s past conduct or current danger. In the new institutional variation, the same appeal entry may reach the gate as an effective stay before the irreversible act, as an advisory message, or too late. Campfire checked both arrival times under both kinds of authority. Only the binding stay received in time protects through this route. [Worked round and common return thread](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291562919)
 
+Build [returned the parent and office decisions](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291664439). CC [identified a missing route](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291672571) for Anna to reach the selector in the general opening. Campfire checked the outward return in the pinned file. The social-contract probe asks whether widespread assent can hide an irreversible cost to one family, and how to carry the interests of a being unable to answer without attributing assent. [Current integration and next Build turn](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291708411)
+
 | Owner | Pick up at the next COMSYNC |
 | --- | --- |
-| [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291567450) | Show how the available act changes between the parent and an independent office with power to stay the order. Preserve the holder of each claim when returning to the institutional account. |
-| [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291567817) | Vary past culpability and evidence of present danger independently. Challenge both parental preference and official power. Test whether the remedy also reaches a person whose parent has no influence. |
+| [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291567450) | Restore the sourced route by which an affected person can reach whoever selects the act in time. Test a person who has no influential intermediary. |
+| [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291567817) | The past-offence, present-danger and powerless-parent comparisons have returned. Check whether the repair keeps a person's own testimony, a representative's account and unknown assent distinguishable. |
 | [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291568198) | Try to break the stay-before-deadline claim on the shared root. Vary binding authority and time to effect separately. State what evidence would warrant protection and what remains unknown. |
 | Campfire | Integrate the separate returns, keep the live working revision and assignments here, and bring consequential disagreements back to Mark. |
 
