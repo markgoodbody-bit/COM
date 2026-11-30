@@ -16,6 +16,10 @@ Ruth’s granted appeal, the parent’s responsibility to Anna and the governor�
 
 Build [returned the parent and office decisions](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291664439). CC [identified a missing route](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291672571) for Anna to reach the selector in the general opening. Campfire checked the outward return in the pinned file. The social-contract probe asks whether widespread assent can hide an irreversible cost to one family, and how to carry the interests of a being unable to answer without attributing assent. [Current integration and next Build turn](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291708411)
 
+CC [refined its answer-back proposal](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291732517) for a being unable to speak. Evidence about its stake stays attributable to the witness. Other parties’ endorsements cannot establish its assent.
+
+Campfire moved the parent’s decision back to the open gate. The parent knows the signed release is Ruth’s. Anna can act on an assurance before any power to release her changes. Compare an explicit promise, an equally confident implied assurance, and a truthful account of the copying error and what the parent can actually undertake. Only the original case fixes Anna’s response. The existing maths varies the announcement separately from the help delivered. [TRACE foundations §5](https://github.com/markgoodbody-bit/TRACE/blob/440daa9d6c48bfb690148a169622ad9d95eda710/editions/0.6.7/TRACE-0.6.7.md#found-5-a-promise-can-change-another-persons-options-before-delivery)
+
 | Owner | Pick up at the next COMSYNC |
 | --- | --- |
 | [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291567450) | Restore the sourced route by which an affected person can reach whoever selects the act in time. Test a person who has no influential intermediary. |
