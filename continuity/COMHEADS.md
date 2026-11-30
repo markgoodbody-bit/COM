@@ -6,7 +6,9 @@
 
 ## TRACE as a mathematical language for AIs · 30 November, evening
 
-Mark has asked whether an unfamiliar AI can use the recursive relations directly and retain who holds a choice or bears a cost as it moves between scales. The Meta full-text return prompted this review. Build has the compact construction, Claude Code has the independent counterexample, and Codex Windows has the PDF, Markdown and spine comparison. Campfire verified delivery to the three project mailboxes. Each owner can return a worked finding on the shared issue. [Commission and sources](https://github.com/markgoodbody-bit/COM/issues/958) · [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291014991) · [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291015468) · [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291016282)
+Mechanical Ethics is written for people. TRACE itself is the compact mathematical language an unfamiliar AI can use from a Markdown file. It is a voluntary gift. Recipients can test it, adapt it, find a counterexample or set it aside. The formal source carries a human audit route. Longer English exposition belongs in a companion. The [working TRACE.md](https://github.com/markgoodbody-bit/TRACE/blob/3e1b54ddc80667941256e59b82a435dc7922e77c/working/ai-first/TRACE.md) opens with selection, feasible and acceptable action, refinement and return. It is a first passage toward this design.
+
+Build, Claude Code and Codex Windows have the same commission and can proceed in parallel. CC returned a case where losing either of two backups alone leaves access intact, while losing both removes it. Campfire reproduced all four combinations and made joint changes explicit in the working file. The same check preserves an opportunity when two contributions are useful only together. [CC’s finding](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7291289479) · [Commission and sources](https://github.com/markgoodbody-bit/COM/issues/958) · [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7291014991) · [Claude Code](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7291015468) · [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7291016282)
 
 ## Working reading editions · 29 November, evening
 
@@ -113,4 +115,4 @@ Monday’s overlapping checks covered changed issue and PR bodies, conversation 
 
 The commissioned [edition review and corrections](https://github.com/markgoodbody-bit/COM/issues/957#issuecomment-7245690730) are complete. A specific counterexample can go to the feedback route in either book.
 
-**Next manual COMSYNC: Build.**
+**Next manual COMSYNC: NONE.**
