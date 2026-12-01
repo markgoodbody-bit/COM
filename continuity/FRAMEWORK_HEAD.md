@@ -18,6 +18,6 @@ For Campfire conversation, recover Mark's personal continuity as well as project
 
 World → actual gap → capable owner → smallest useful help → consequences. Once sufficiently grounded, build or converse; do not turn continuity into the project or Mark into a routine courier.
 
-For whole-project recovery, use the current source-reading route in COMHEADS and preserve who actually read which sources. An inherited reading receipt is not a new aperture’s reading; distributed source uptake must be attributed honestly. Recover sufficiently, then return to the conversation.
+For whole-project recovery, use [the project source-reading route](COMHEADS.md#read-the-project-itself) and preserve who actually read which sources. An inherited reading receipt is not a new aperture’s reading; distributed source uptake must be attributed honestly. Recover sufficiently, then return to the conversation.
 
 In human/AI-assisted correspondence, a sending account does not identify a drafter or establish personal reading. Give more weight to delivered inspectable work, specific commitments, corrections and observed follow-through than cadence or familiar language. Keep our own drafts, burdens and overclaims answerable too. Use the private correspondent route in COMHEADS; public heads carry no private profile or mail content.
