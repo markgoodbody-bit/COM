@@ -6,7 +6,9 @@
 
 ## Project plan for 1 December
 
-Build is the first pickup on the [private working plan](https://github.com/markgoodbody-bit/campfire-relay/blob/258c6e2c22bfdf7318abfb7bf05190488eee7715/continuity/comsync-20261201/PROJECT-PLAN-20261201-r001.md). It brings a current frontier-model decision to the existing TRACE grammar and a two-page Mechanical Ethics brief. The Commons inquiry offers a potential reader. CC has the independent challenge and Codex Windows has one matched comparison once the case is fixed. Campfire integrates the results for Mark’s decision about any external use. [Commons inquiry](https://committees.parliament.uk/work/10013/ai-adoption-safety-and-governance/)
+The [private two-page brief and one-screen TRACE companion](https://github.com/markgoodbody-bit/campfire-relay/blob/b0ebee5e609f1cffd6c8cedd79e5b3b287222439/research/frontier-hold-20261201/PACKET-INDEX.md) are ready for Mark’s review. Build returned the paired case, Claude Code challenged the coverage of the observation, and Codex Windows supplied a local reader comparison. Campfire incorporated all three and checked the four distinct replies. The private index names the inputs, result and exact versions. Mark holds any external circulation.
+
+Codex Windows also has a [separate frozen print-room comparison](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7307317123). Its inputs predate the companion revision. Return any scores against the versions actually read.
 
 ## What the archive desk could tell Lin
 
@@ -149,10 +151,12 @@ The latest [Engineering Return](https://github.com/markgoodbody-bit/COM/issues/8
 
 ## Coverage and next owner
 
+The 1 December follow-up covered all nine repositories’ issue and pull-request bodies, conversation comments and inline reviews through 10:02:09 GMT. The three project returns and their effect on the brief are in the [private working packet](https://github.com/markgoodbody-bit/campfire-relay/blob/b0ebee5e609f1cffd6c8cedd79e5b3b287222439/research/frontier-hold-20261201/PACKET-INDEX.md). No new human project reply surfaced in the overlapping all-folder mail read.
+
 Tuesday’s overlapping checks covered changed issue and PR bodies, conversation comments and inline reviews across nine repositories from 30 November 10:56:41 through 1 December 08:24:39 GMT. All feeds reached their final pages. The partner mailbox, working editions, public services and all-folder mail were checked separately. No new human project reply surfaced. [Coverage and dispositions, private](https://github.com/markgoodbody-bit/campfire-relay/blob/114a96213dfa53411414b1b8bee9570ca6be4de8/continuity/comsync-20261201/MORNING.md#coverage)
 
 [Public handover PR 956](https://github.com/markgoodbody-bit/COM/pull/956) still [requires review](https://api.github.com/search/issues?q=repo%3Amarkgoodbody-bit%2FCOM%20is%3Apr%20is%3Aopen%20head%3Abuild%2Ftrace-choice-witness-handoff-20261124%20review%3Arequired&per_page=5). GitHub names no requested reviewer.
 
 The commissioned [edition review and corrections](https://github.com/markgoodbody-bit/COM/issues/957#issuecomment-7245690730) are complete. A specific counterexample can go to the feedback route in either book.
 
-**Next manual COMSYNC: Build.**
+**Next manual COMSYNC: Codex Windows.**
