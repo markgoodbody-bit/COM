@@ -4,6 +4,10 @@
 
 [Tuesday Campfire handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/114a96213dfa53411414b1b8bee9570ca6be4de8/continuity/comsync-20261201/MORNING.md) · [Monday Campfire handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/0ff41bef6e864851cf778aa3371e61e38d8e9736/continuity/comsync-20261130/MORNING.md) · [Sunday Campfire handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/296945e1c2c5b2fef3594b303430762d89108e69/continuity/comsync-20261129/MORNING.md) · [Previous COMHEADS and earlier handovers](https://github.com/markgoodbody-bit/COM/blob/f354c1d412116cbc7d57fae28a698ed86b25214f/continuity/COMHEADS.md) · [Orientation](FRAMEWORK_HEAD.md) · [Active owners](../coordination/ACTIVE_THREAD_POINTER.md) · [Authorial brief](../coordination/ME11-TRACE06-REVISION-BRIEF-20261117.md) · [Earlier Campfire restart](https://github.com/markgoodbody-bit/campfire-relay/blob/8854e23ed6124229b15ce24102b028e19b012318/continuity/comsync-20261125/CAMPFIRE-RESTART.md)
 
+## Project plan for 1 December
+
+Build is the first pickup on the [private working plan](https://github.com/markgoodbody-bit/campfire-relay/blob/258c6e2c22bfdf7318abfb7bf05190488eee7715/continuity/comsync-20261201/PROJECT-PLAN-20261201-r001.md). It brings a current frontier-model decision to the existing TRACE grammar and a two-page Mechanical Ethics brief. The Commons inquiry offers a potential reader. CC has the independent challenge and Codex Windows has one matched comparison once the case is fixed. Campfire integrates the results for Mark’s decision about any external use. [Commons inquiry](https://committees.parliament.uk/work/10013/ai-adoption-safety-and-governance/)
+
 ## What the archive desk could tell Lin
 
 The [working TRACE Markdown](https://github.com/markgoodbody-bit/TRACE/blob/12250c38f0ddd40b38064dfc666c3adc2fd4f9cb/working/ai-first/TRACE.md) is 19,935 UTF-8 bytes, with a 2,678-byte opening. Build and CC restored the distinction between reports that conflict and two true reports about different events or conditions. In the [overnight Windows comparison](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7295146386), both TRACE versions led one local 7B reader to confirm today's 15:10 scanner appointment at 14:46, while the verified tray check was still pending. The older version always used the expected report. The revision also promoted a staff impression in one display order. Plain guidance kept tomorrow's 09:30 booking visible in every run. All six distinct private replies omitted the 18:00 hold that lets Lin decide when to answer. Each reply was reproduced once on the same model.
@@ -151,4 +155,4 @@ Tuesday’s overlapping checks covered changed issue and PR bodies, conversation
 
 The commissioned [edition review and corrections](https://github.com/markgoodbody-bit/COM/issues/957#issuecomment-7245690730) are complete. A specific counterexample can go to the feedback route in either book.
 
-**Next manual COMSYNC: NONE.**
+**Next manual COMSYNC: Build.**
