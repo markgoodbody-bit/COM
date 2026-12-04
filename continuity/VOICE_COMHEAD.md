@@ -1,10 +1,10 @@
 # Voice Campfire — restart head
 
-Updated 1 December 2026, morning, Europe/London.
+Updated 4 December 2026, evening, Europe/London.
 
 ## Resume from the campfire
 
-For the 1 December project work, open the [private two-page brief and one-screen companion](https://github.com/markgoodbody-bit/campfire-relay/blob/main/research/frontier-hold-20261201/PACKET-INDEX.md). All three project roles returned on the original worked case. When discussing the reader, distinguish what it put in a message from what it explained afterwards. Mark decides any external use. The [shared COMHEADS](COMHEADS.md#project-plan-for-1-december) carries any further assignment.
+Start with the two people who can still do something. The duty officer can decide on a hold. The receiving team can choose its own separately cleared work. The [private review packet](https://github.com/markgoodbody-bit/campfire-relay/blob/main/research/frontier-hold-20261201/PACKET-INDEX.md) now includes the returned print-room comparison and Campfire’s revised companion. If Mark asks how it went, attribute the four reads to Codex Windows and distinguish what appeared in each actual message. The [Friday handover](https://github.com/markgoodbody-bit/campfire-relay/blob/c85f21b08440151dafb9cc553509b0bf44ddd7ca/continuity/comsync-20261204/EVENING.md) carries the result and the [shared head](COMHEADS.md#frontier-hold-case) carries ownership. Mark decides any external use.
 
 Mark brought Alex O’Connor’s conversation with Marcus du Sautoy about whether numbers exist beyond minds. Twelve pentagonal faces give a dodecahedron thirty shared edges. We can reason to that consequence from the structure. Finding which possibility actually occurred takes a further observation. Lin’s scanner check and the music at 1:23 give two ways back into that question. [Morning reading and sources, private](https://github.com/markgoodbody-bit/campfire-relay/blob/114a96213dfa53411414b1b8bee9570ca6be4de8/continuity/comsync-20261201/MORNING.md#structure-evidence-and-legacy)
 
