@@ -4,7 +4,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-REGISTRY = ROOT / "continuity/COMHEADS.md"
+REGISTRY = ROOT / "continuity/ROLE_ROUTES.md"
 
 
 def routes(text):
@@ -84,9 +84,10 @@ class COMHeadChecks(unittest.TestCase):
             self.assertNotIn(forbidden, self.text)
 
     def test_required_role_heads(self):
-        self.assertEqual(self.table["codex"][1][:2],
-                         ["coordination/build_ledger/BUILD_STATUS.md",
-                          "coordination/ACTIVE_THREAD_POINTER.md"])
+        for role in ("build", "codex", "cc"):
+            self.assertEqual(self.table[role][1][0], "coordination/ACTIVE_THREAD_POINTER.md")
+        for role in ("campfire", "campfire-framework"):
+            self.assertIn("continuity/VOICE_COMHEAD.md", self.table[role][1])
         self.assertIn("continuity/CAMPFIRE_ORIENTATION.md", self.table["campfire"][1])
         self.assertEqual(self.table["unassigned"][1], ["COM_STATE.md", "COM_PROTOCOL_WORKING.md"])
         self.assertIn("own durable local bootstrap first", self.text)
@@ -95,8 +96,13 @@ class COMHeadChecks(unittest.TestCase):
         self.assertIn("standing with Campfire orientation", self.text)
 
     def test_entry_links_and_existing_protocol(self):
-        for path in ["README.md", "COM_STATE.md", "continuity/COMSYNC_PROTOCOL.md"]:
-            self.assertIn("COMHEADS.md", (ROOT / path).read_text(encoding="utf-8"))
+        for path in ["README.md", "COM_STATE.md", "AGENTS.md", "continuity/COMSYNC_PROTOCOL.md",
+                     "continuity/COMHEADS.md", "coordination/ACTIVE_THREAD_POINTER.md"]:
+            with self.subTest(path=path):
+                entry = (ROOT / path).read_text(encoding="utf-8")
+                self.assertIn("ROLE_ROUTES.md", entry)
+                if path != "continuity/COMHEADS.md":
+                    self.assertIn("COMHEADS.md", entry)
         self.assertIn("COMS and", self.text)
         self.assertIn("HELLO rules", self.text)
         self.assertIn("not authority", self.text)
@@ -106,9 +112,39 @@ class COMHeadChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             routes(row + "\n" + row)
 
+    def test_successor_entries_share_the_working_revision(self):
+        for name in ("NEXT_CAMPFIRE_BOOTSTRAP.md", "QUICK_CAMPFIRE_BOOTSTRAP.md",
+                     "NEXT_BUILD_BOOTSTRAP.md", "BOOT.md", "../RELOAD.md"):
+            with self.subTest(name=name):
+                entry = (ROOT / "continuity" / name).read_text(encoding="utf-8")
+                self.assertIn("ACTIVE_THREAD_POINTER.md#working-com-revision", entry)
+                self.assertIn("COMHEADS.md", entry)
+                if "BUILD" not in name:
+                    self.assertIn("FRAMEWORK_HEAD.md", entry)
+                    self.assertIn("VOICE_COMHEAD.md", entry)
+
+    def test_local_handoff_links_and_fragments_resolve(self):
+        entries = ["continuity/NEXT_CAMPFIRE_BOOTSTRAP.md", "continuity/QUICK_CAMPFIRE_BOOTSTRAP.md",
+                   "continuity/NEXT_BUILD_BOOTSTRAP.md", "coordination/ACTIVE_THREAD_POINTER.md"]
+        for path in entries:
+            entry = ROOT / path
+            for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", entry.read_text(encoding="utf-8")):
+                if target.startswith("https://"):
+                    continue
+                name, _, fragment = target.partition("#")
+                destination = (entry.parent / name).resolve()
+                with self.subTest(path=path, target=target):
+                    self.assertTrue(destination.is_relative_to(ROOT))
+                    self.assertTrue(destination.is_file())
+                    if fragment:
+                        titles = re.findall(r"^#{1,6} (.+)$", destination.read_text(encoding="utf-8"), re.M)
+                        anchors = {re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-") for title in titles}
+                        self.assertIn(fragment, anchors)
+
     def test_single_framework_route_owner(self):
         state = (ROOT / "COM_STATE.md").read_text(encoding="utf-8")
         section = state.split("## Framework-role routing", 1)[1].split("## Current source pointers", 1)[0]
+        self.assertIn("ROLE_ROUTES.md", section)
         self.assertIn("COMHEADS.md", section)
         self.assertNotIn("```", section)
         self.assertNotIn("->", section)
