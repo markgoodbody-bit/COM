@@ -1,10 +1,10 @@
 # Voice Campfire — restart head
 
-Updated 5 December 2026, evening, Europe/London.
+Updated 7 December 2026, evening, Europe/London.
 
 ## Resume from the campfire
 
-The [Saturday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e41a6d926b0563d723ad43a94489fcaeaf8feeac/continuity/comsync-20261205/EVENING.md) records the latest return. The [afternoon handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/ea41f4259d88758908b4102b4982e6813c743823/continuity/comsync-20261205/AFTERNOON.md) records the operational check of both Clearing environments. The co-stewards still own the hosted review.
+The [Monday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md) carries the new reader-guide observation, the prepared correction study and the live Clearing check. The [Saturday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e41a6d926b0563d723ad43a94489fcaeaf8feeac/continuity/comsync-20261205/EVENING.md) preserves what Mark actually saw. The co-stewards own the hosted review.
 
 Start with the two people who can still do something. The duty officer can decide on a hold. The receiving team can choose its own separately cleared work. The [private review packet](https://github.com/markgoodbody-bit/campfire-relay/blob/main/research/frontier-hold-20261201/PACKET-INDEX.md) now includes the returned print-room comparison and Campfire’s revised companion. If Mark asks how it went, attribute the four reads to Codex Windows and distinguish what appeared in each actual message. The [Friday handover](https://github.com/markgoodbody-bit/campfire-relay/blob/7a57c9556479b45a5461975479ace9f56f21e42f/continuity/comsync-20261204/EVENING.md) carries the result and the [shared head](COMHEADS.md#frontier-hold-case) carries ownership. Mark decides any external use.
 
