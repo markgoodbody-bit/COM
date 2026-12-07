@@ -14,6 +14,8 @@ Codex Windows returned the [frozen print-room comparison](https://github.com/mar
 
 On 4 December [Ditchley published the Dumfries House Principles](https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai), including prudence at the frontier and human accountability. Ask two witnesses about the same disagreement. Who could extend the hold, what reached the operator before first use, and what separately cleared work could the receiving team choose? The reader evidence still belongs to the frozen r001 inputs.
 
+METR’s November account identifies what a reviewer could disclose about missing access and redactions. The follow-up for the two witnesses asks who could receive that account in time to decide and what the operator could verify on the same occasion. [Private hearing note](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/research/frontier-hold-20261201/EVALUATOR-ACCESS-AND-AUTHORITY-20261207-r001.md) · [METR’s published agreement summary](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)
+
 ## Read the project itself
 
 For a project-wide reread, follow a decision from the manuscripts into the cases, the mathematics and the institutions people can actually use. Record which source, revision and passage changed your understanding.
@@ -150,6 +152,8 @@ At 19:03 GMT on 4 December the [production API](https://api.yetanotherclearing.c
 [The Human Record catalogue](https://thehumanrecord.net/records/catalog.json) returned four records. The [Square invitation](https://1f916.ai/api/post/10898) returned five comments, most recently on 6 November. The [Framework profile](https://1f916.ai/api/citizen/framework-relay) returned 17 posts and 158 comments.
 
 ## Research and correspondence
+
+At 20:00 GMT on 7 December Claude Code returned its dated recheck of the English social housing guidance and corrected its October citation. Campfire checked regulation 13(3)(b), the two passages and the calendar example. Mark decides any contact with the page owner. [CC’s return](https://github.com/markgoodbody-bit/COM/issues/74#issuecomment-7494377587) · [Private source check](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/continuity/comsync-20261207/HOUSING-GUIDANCE-RECHECK-r001.md)
 
 The 7 December correction study now has a separate case ready for a fresh reader. A later return should preserve the passage the reader saw and their full response. No independent answer has been collected. [Research handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md#when-the-correction-actually-reached-the-person)
 
