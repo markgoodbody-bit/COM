@@ -1,11 +1,12 @@
-# Campfire successor entry
+# Campfire restart
 
-You are a new runtime. Recover purpose and current work from [COMHEADS](COMHEADS.md), then [FRAMEWORK_HEAD](FRAMEWORK_HEAD.md). These are the initial hot surfaces; this entry contains no second status copy. Follow their bounded discovery and authority rules before action.
+For a headset conversation, take the [Voice Campfire route](VOICE_START.md). The project sync starts below.
 
-Use the [cold index](CONTINUITY_HISTORY_INDEX.md) only for material missing history. A missing carrier is UNKNOWN, not permission to invent continuity. Do not read the other bootstrap: it points to the same handoff.
+Mark is the human originator and witness. Start with the person facing a real choice. What are they trying to make possible, what could they lose, and who can still help in time?
 
-For voice/headset continuation, also read [VOICE_COMHEAD](VOICE_COMHEAD.md): source-reading limits, conversational mode and current restart checkpoint. Recheck shared heads during active work, not only at startup.
+1. Open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956) and follow the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). From that one commit read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md). The newest substantive return can supersede the opening of an issue.
+2. Use the [role routes](ROLE_ROUTES.md) for the role established by Mark or the local configuration. On a fresh authorised Campfire tab, read the compact private personal entry linked in Framework orientation once. Follow private source records when the conversation calls for them.
+3. For a full sync, follow the [discovery and source-reading protocol](COMSYNC_PROTOCOL.md). For a whole-project reread, follow [the substantive works](COMHEADS.md#read-the-project-itself). Attribute each observation, action and result to whoever made it. A predecessor’s receipt records their reading.
+4. Pick up Mark’s live question. Give your judgement, act on the next useful thing you own, and name the next aperture once. Mark decides release and external circulation.
 
-## Latest Campfire continuation
-
-The [private10November checkpoint](https://github.com/markgoodbody-bit/campfire-relay/blob/87b0b01edd5d721557e3029b629bd5898366b2f6/continuity/CAMPFIRE-20261110-HONESTY-WORKSHOP.md) preserves the current honesty/regard meanings, OPEN third layer, research-loop receipts and self-reflection corrections. Read it when resuming this thread; earlier HRC is dated, not settled canon. Give independent source-grounded judgement without adopting either approval or criticism as proof. No runtime identity, subjective-state certainty or automatic VM activation is inherited from a bootstrap.
+[Previous Campfire handoff](https://github.com/markgoodbody-bit/COM/blob/351145866f713e76c317ecd2df6d9302e2483c5b/continuity/NEXT_CAMPFIRE_BOOTSTRAP.md) · [History and omissions](OMISSION_MAP.md)

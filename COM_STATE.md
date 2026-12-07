@@ -24,8 +24,9 @@ A dated [project-memory checkpoint](continuity/PROJECT_MEMORY_CHECKPOINT_2026101
 ## COMS routing — any aperture
 
 `COMSYNC` is the team's invocation to reacquire current coordination, not a
-request to explain the word. At an anchored COM revision, select the appropriate
-route once in [`continuity/COMHEADS.md`](continuity/COMHEADS.md), using only an
+request to explain the word. From the default-branch anchor, resolve the
+[working COM revision](coordination/ACTIVE_THREAD_POINTER.md#working-com-revision), read [COMHEADS](continuity/COMHEADS.md), and select the
+route once in [the role registry](continuity/ROLE_ROUTES.md), using only an
 established local/human role. Unknown role falls back to UNASSIGNED and the
 COMS/HELLO rules below. Do not redispatch when a selected head links back here.
 
@@ -36,7 +37,7 @@ After retrieving this file at an adequately anchored repository head:
 1. if conceptual orientation is genuinely needed, use `BOOTSTRAP.md`; it is optional and non-authoritative;
 2. use `COM_PROTOCOL_WORKING.md#coms` for the normative COMS operation and bounded return;
 3. read `coordination/ACTIVE_THREAD_POINTER.md` for the current bounded coordination aperture;
-4. read `coordination/build_ledger/BUILD_STATUS.md` only when current build/integration state is material;
+4. read `coordination/build_ledger/BUILD_STATUS.md` for dated build evidence when an integration depends on it;
 5. run the issue/PR-body discovery gate in `COM_PROTOCOL_WORKING.md` (not comments alone), then inspect work explicitly addressed to this aperture or its established role;
 6. use role-specific continuity surfaces only when the role is actually established;
 7. reacquire mutable repository/service state needed for the action before mutation.
@@ -53,7 +54,7 @@ READ != AUTHORITY
 ## Framework-role routing
 
 Only for an aperture whose Framework role is already established, use the
-Framework route owned by [`continuity/COMHEADS.md`](continuity/COMHEADS.md).
+Framework route in [the role registry](continuity/ROLE_ROUTES.md) and the working state in [COMHEADS](continuity/COMHEADS.md).
 This file does not maintain a second ordered Framework route.
 
 Reopen `RELOAD.md` and `continuity/BOOT.md` only when continuity is materially

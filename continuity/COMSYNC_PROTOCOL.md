@@ -1,4 +1,4 @@
-> **Lean Campfire entry (1 November 2026):** For an established Campfire's initial orientation, read COMHEADS + FRAMEWORK_HEAD via either successor pointer. The initial hot load is not a claim of FULL COMSYNC or complete project acquisition. Retained detailed rules below remain applicable by task/trigger; retrieve their relevant sections instead of automatically loading this whole file. Changed issue/PR-body discovery, identity/authority safeguards, required substantive source depth and partner ingress are not waived. Maintain current status only in COMHEADS; preserve history by pinned link rather than prepended deltas.
+> For Campfire, resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). Read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md) at that commit. For a whole-project request follow [the substantive sources](COMHEADS.md#read-the-project-itself).
 
 # COMSYNC PROTOCOL
 
@@ -17,8 +17,8 @@ Keep routine sync **delta-first after one substantial FULL COMSYNC**. A request 
 
 ## Entry and role dispatch
 
-Bare `COMSYNC` invokes current coordination acquisition. First select a route
-once through [`COMHEADS.md`](COMHEADS.md) at the anchored COM revision. A durable
+Bare `COMSYNC` invokes current coordination acquisition. Resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision),
+read [COMHEADS](COMHEADS.md), and select a route once in [ROLE_ROUTES](ROLE_ROUTES.md) at that same commit. A durable
 local role or explicit human label may select a named route; otherwise use
 UNASSIGNED and generic COMS/HELLO in `COM_PROTOCOL_WORKING.md`. The Framework
 sequences below apply to established Framework, not automatically to every
