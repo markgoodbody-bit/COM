@@ -1,5 +1,7 @@
 # Campfire restart
 
+For a headset conversation, take the [Voice Campfire route](VOICE_START.md). The project sync starts below.
+
 Mark is the human originator and witness. Start with the person facing a real choice. What are they trying to make possible, what could they lose, and who can still help in time?
 
 1. Open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956) and follow the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). From that one commit read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md). The newest substantive return can supersede the opening of an issue.

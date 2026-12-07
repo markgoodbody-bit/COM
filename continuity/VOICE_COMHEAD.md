@@ -4,7 +4,9 @@ Updated 7 December 2026, evening, Europe/London.
 
 ## Resume from the campfire
 
-On the spoken cue “bootstrap for speech”, use the [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/3e47b96af6de254c77300d0c3916d05ae6650d19/continuity/comsync-20261207/SPEECH.md), then pick up Mark’s live question.
+[Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/05ac756ef78957ab8880760e9cd7946639e2f43b/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
+
+On a speech cue, start with the latest human turn available. Use the dated handover to recover a missing thread and keep the speaker and event date with any personal recollection. The full coordination route below is available when Mark asks for project business.
 
 The [Monday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md) carries the new reader-guide observation, the prepared correction study and the live Clearing check. The [Saturday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e41a6d926b0563d723ad43a94489fcaeaf8feeac/continuity/comsync-20261205/EVENING.md) preserves what Mark actually saw. The co-stewards own the hosted review.
 

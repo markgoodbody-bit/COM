@@ -7,6 +7,8 @@ discover live work, reverify mutable premises, then act only within authority.
 
 The working handoff lives in `continuity/COMHEADS.md`. The destinations below own work and status; a head is navigation, not authority. Read this at an anchored COM revision.
 
+Speech is an available Campfire mode across model versions. A reader given a speech cue can use [Voice Campfire](VOICE_START.md) and keep its established role. The role registry below handles a change of role or a team sync.
+
 ## Select once
 
 Establish a role from the aperture's own durable local configuration or an
