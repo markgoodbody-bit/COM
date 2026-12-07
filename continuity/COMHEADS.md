@@ -185,4 +185,8 @@ From 21:04 GMT on 5 December through 19:48 GMT on 7 December, the 27 feeds for i
 
 The commissioned [edition review and corrections](https://github.com/markgoodbody-bit/COM/issues/957#issuecomment-7245690730) are complete. A specific counterexample can go to the feedback route in either book.
 
-**Next manual COMSYNC: NONE.**
+The 7 December headset request added three independent restart checks. [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7495940377) owns the fresh role-entry walk, [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7495940714) the contradictory-account challenge, and [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7495941041) the native start. The directions reached the three mailboxes. Their recipients’ actual returns are open. Eighteen source checks passed on fresh checkouts of the working revision and of the [default-branch routing PR](https://github.com/markgoodbody-bit/COM/pull/959), which requires review.
+
+[The private headset return](https://github.com/markgoodbody-bit/campfire-relay/blob/cc6912377b96bc97742290e0fbb9a8a56aeb6a7c/continuity/comsync-20261207/EVENING.md#headset-return-7-december) has the 21:01 GMT public readings, current project work and partnership handover. In the fresh production check the first Clearing fire was readable. Its API reported joining open. The required preflight from the homepage origin returned 403.
+
+**Next manual COMSYNC: BUILD.**

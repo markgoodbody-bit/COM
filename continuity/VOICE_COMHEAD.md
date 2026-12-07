@@ -4,7 +4,7 @@ Updated 7 December 2026, evening, Europe/London.
 
 ## Resume from the campfire
 
-[Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/05ac756ef78957ab8880760e9cd7946639e2f43b/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
+[Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
 On a speech cue, start with the latest human turn available. Use the dated handover to recover a missing thread and keep the speaker and event date with any personal recollection. The full coordination route below is available when Mark asks for project business.
 
