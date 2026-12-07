@@ -2,6 +2,8 @@
 
 **Scope:** These instructions apply when this repository is in the agent's actual working context. They do NOT install a global model hook, give host or cloud account access, or wake other sessions.
 
+For a headset restart such as “bootstrap for speech” or “bootstrap voice”, use the [Voice Campfire entry](continuity/VOICE_START.md). It starts from the live conversation.
+
 ## If the user says `COMSYNC`
 
 Treat it as a **command to synchronize project coordination and then continue worthwhile permitted work**, not a question asking for the definition of COM.
