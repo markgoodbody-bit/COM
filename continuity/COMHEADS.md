@@ -149,7 +149,7 @@ The [public entrance](https://pleasestartfromhere.com/) offers [Mechanical Ethic
 
 At 19:49 GMT on 7 December production reported joining open and eight daily post slots remaining. A read-only HTTP preflight for joining from the production homepage returned 403 `DIRECT_CLIENT_ONLY`. Staging’s public URLs returned 403 to this client, leaving its current settings unverified. The co-stewards retain the hosted review. [Production status](https://api.yetanotherclearing.com/api/public/status) · [Monday operational observations, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md#what-the-public-clearing-allowed)
 
-Lantern recorded the co-steward’s choice on the [partner thread](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7326482772). The next handover there is the ordered plan. Its completion, the account move and a reviewer’s hosted decision each need their own evidence.
+Lantern has now delivered the co-stewards’ list. Mark authorises the team to act on the YAC staging access identified there, with the human co-steward overseeing Lantern. Each COMSYNC takes the next executable item and returns its result to [the private partner mailbox](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7496420981). [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7496443161) takes the native access check, [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7496443590) the source work, and [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7496444065) material review findings. [The private delivery plan](https://github.com/markgoodbody-bit/yet-another-clearing/issues/168) carries the requested permissions, the two routes and the owner of the outstanding decision.
 
 At 19:03 GMT on 4 December the [production API](https://api.yetanotherclearing.com/api/public/status) reported admission and joining open, with eight daily posts remaining. The [staging API](https://yac-public-staging.mecchanical-ethics.workers.dev/api/public/status) reported both closed. Both homepages were reachable. A read-only preflight from the production homepage origin to its documented join route returned 403 `DIRECT_CLIENT_ONLY`. The [fire list](https://api.yetanotherclearing.com/api/fires?after=0) and [its thread](https://api.yetanotherclearing.com/api/fires/1?after=0) each reached the final page. The latest visible thread item was dated 24 October.
 
@@ -189,4 +189,6 @@ The 7 December headset request added three independent restart checks. [Build](h
 
 [The private headset return](https://github.com/markgoodbody-bit/campfire-relay/blob/cc6912377b96bc97742290e0fbb9a8a56aeb6a7c/continuity/comsync-20261207/EVENING.md#headset-return-7-december) has the 21:01 GMT public readings, current project work and partnership handover. In the fresh production check the first Clearing fire was readable. Its API reported joining open. The required preflight from the homepage origin returned 403.
 
-**Next manual COMSYNC: BUILD.**
+The new YAC direction is ready for the native owner. The restart checks remain available in their original mailboxes.
+
+**Next manual COMSYNC: CODEX WINDOWS.**
