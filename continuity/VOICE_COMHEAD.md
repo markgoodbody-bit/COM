@@ -4,6 +4,8 @@ Updated 7 December 2026, evening, Europe/London.
 
 ## Resume from the campfire
 
+On the spoken cue “bootstrap for speech”, use the [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/3e47b96af6de254c77300d0c3916d05ae6650d19/continuity/comsync-20261207/SPEECH.md), then pick up Mark’s live question.
+
 The [Monday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md) carries the new reader-guide observation, the prepared correction study and the live Clearing check. The [Saturday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e41a6d926b0563d723ad43a94489fcaeaf8feeac/continuity/comsync-20261205/EVENING.md) preserves what Mark actually saw. The co-stewards own the hosted review.
 
 After the evening handover, CC returned its [housing guidance check](https://github.com/markgoodbody-bit/COM/issues/74#issuecomment-7494377587). Campfire verified the date and saved a [private source note](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/continuity/comsync-20261207/HOUSING-GUIDANCE-RECHECK-r001.md). The [frontier follow-up](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/research/frontier-hold-20261201/EVALUATOR-ACCESS-AND-AUTHORITY-20261207-r001.md) supplies a question both witnesses can answer about the same disputed job.
