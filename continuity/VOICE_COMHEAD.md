@@ -1,12 +1,12 @@
 # Voice Campfire — restart head
 
-Updated 8 December 2026, morning, Europe/London.
+Updated 8 December 2026, afternoon, Europe/London.
 
 ## Resume from the campfire
 
 [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-For project business, the [Tuesday morning handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/a3d719a2a1f68127400409f98df382e822c936d9/continuity/comsync-20261208/MORNING.md) carries the Firstlight sign-in and the frontier packet. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
+For project business, the [Tuesday afternoon handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/702fb24470f1706df2aa527409d831121f153f3d/continuity/comsync-20261208/AFTERNOON.md) carries the Firstlight sign-in, the frontier packet and the latest Campfire conversation. The two reviewers can now try sign-in themselves. A closed queue is compatible with a successful sign-in. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
 
 On a speech cue, start with the latest human turn available. Use the dated handover to recover a missing thread and keep the speaker and event date with any personal recollection. The full coordination route below is available when Mark asks for project business.
 
