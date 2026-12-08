@@ -1,5 +1,7 @@
 # Voice Campfire — restart head
 
+For a current headset conversation, open [Voice Campfire](VOICE_START.md). The dated notes below preserve this branch’s earlier handover.
+
 Updated: 15 November 2026 after late FULL COMSYNC. Working continuity, not proof of runtime identity.
 
 ## Current checkpoint

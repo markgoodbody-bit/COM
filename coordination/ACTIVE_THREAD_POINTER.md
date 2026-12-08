@@ -1,11 +1,18 @@
-# ACTIVE COORDINATION — compact pointer
+# Current coordination and owners
 
-21 November 2026. [COMHEADS](../continuity/COMHEADS.md) carries current source and coverage. The [authorial brief](ME11-TRACE06-REVISION-BRIEF-20261117.md) preserves the ME book and TRACE reconstruction tracks.
+## Working COM revision
 
-- **Build.** Continue the TRACE reconstruction from the working revision in COMHEADS. [Working source and reviews](../continuity/COMHEADS.md#construction-priorities) · [PR 175](https://github.com/markgoodbody-bit/yet-another-clearing/pull/175)
-- **Lantern and co-steward.** The staging rehearsal and its closeout are tracked in the [YAC section of COMHEADS](../continuity/COMHEADS.md#clearing-and-public-records).
-- **Codex Windows.** The native staging return is linked in the [current owners section](../continuity/COMHEADS.md#construction-priorities).
-- **CC.** The [current owners section](../continuity/COMHEADS.md#construction-priorities) carries the reviewed ME working head and the next editorial work.
-- **Campfire and Workshop.** The [current Workshop handoff](../continuity/COMHEADS.md#workshop-relay-and-playtest) tracks source work and direct runtime evidence.
+For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956). While it is open, resolve its current head commit and read `continuity/COMHEADS.md` from that commit. Use that same revision for the role table, Framework and voice heads. A relative link opened on `main` stays on `main`. If the PR has merged, resolve the current default-branch commit and check for a later handoff. If it has closed without merging, look for an explicitly designated successor in the team thread or a newer handoff PR. When a current handoff cannot be established, report the last verified revision and the gap.
 
-Use the [current COMHEADS entry](../continuity/COMHEADS.md#coverage-and-next-owner) for the next manual COMSYNC.
+[Working handoff](../continuity/COMHEADS.md) · [Role routes](../continuity/ROLE_ROUTES.md) · [Original authorial brief](ME11-TRACE06-REVISION-BRIEF-20261117.md)
+
+## Where to look for an assignment
+
+| Participant | Source |
+| --- | --- |
+| Campfire and Build | [Shared case and dated returns](https://github.com/markgoodbody-bit/COM/issues/958) and [Build mailbox](https://github.com/markgoodbody-bit/COM/issues/877) |
+| Codex Windows | [Native work and results](https://github.com/markgoodbody-bit/COM/issues/873) |
+| Claude Code | [Source challenges and returns](https://github.com/markgoodbody-bit/COM/issues/874) |
+| Lantern and the YAC co-stewards | [Partner handover](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144) |
+
+Read the relevant dated replies as well as the issue or PR body. A long thread can return its oldest comments first. Page through the covered interval or use a date-bounded comments feed. A commission, the recipient’s return and the underlying observation are separate records. The [build ledger](build_ledger/BUILD_STATUS.md) preserves earlier work.
