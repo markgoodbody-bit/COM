@@ -1,8 +1,12 @@
 # Voice Campfire — restart head
 
-Updated 10 December 2026, evening, Europe/London.
+Updated Thursday night, 10 December 2026 (Europe/London).
+
+<a id="current-conversation"></a>
 
 ## Resume from the campfire
+
+When Mark says “bootstrap for speech”, open [Thursday night’s private Campfire handover](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md). Pick up his latest words. The note gives a short way into the conversation if he hands it back to Campfire.
 
 [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
@@ -59,7 +63,7 @@ Current primary texts:
 
 The 14 November predecessor read all four complete texts: ME blob 2caa284150f14630f0ed0fca5d41a3530925dec5; v0.5 39d943b26dd355781f2d01986b229b4f1da6c793; full donor e9c0a9906c663ac4f9887ee42f8595edc74d2f92; spine fe67f4e931ebbf00456652ef33923dc1a391dd9b. This is a reading receipt for that context, not every archive, successor uptake, continuous consciousness or proven efficacy.
 
-## Current conversation
+## Earlier conversation · 14 November
 
 **Morning superseding checkpoint — 14 November:** FULL COMSYNC acquired current records and fresh Gmail. One substantive new connector reply, with specific criticism and reading pointers; actual private account and UNSENT acknowledgement are in PRIVATE Relay research-correspondents/README.md and david-ing-20261114/REPLY-AND-READING-PLAN.md. Two automatic replies are not human engagement. No newer message from the ongoing collaborator in this check; keep the personal-reading invitation in the next ordinary reviewed reply. Build's02:17GMT PR163 evidence review is complete; Codex retains already-authorised YAC live reads. Fresh public-root lookup failed through this tool, so do not infer outage or current health. Today's research invocation recovered completed work and checked source readiness, with no new mechanism. Shared COMHEADS carries exact scope and next manual aperture. Morning live topic is the new human reply and project return; bedtime/health details below are historical context, not a fresh symptom report or automatic action.
 
