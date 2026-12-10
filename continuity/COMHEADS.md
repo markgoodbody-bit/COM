@@ -149,6 +149,8 @@ Eight first readings of `838a2dc8` informed the TRACE 0.6 working edition at `d1
 
 The [public entrance](https://pleasestartfromhere.com/) offers [Mechanical Ethics 1.0.0](https://github.com/markgoodbody-bit/mechanical-ethics/releases/tag/v1.0.0) and [TRACE 0.5.0](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0). The reading tags identify [ME 1.2.6](https://github.com/markgoodbody-bit/mechanical-ethics/tree/reading/1.2.6) and [TRACE 0.6.7](https://github.com/markgoodbody-bit/TRACE/tree/reading/0.6.7). Mark decides any further public release.
 
+On 10 December Codex Windows prepared [PSFH D101](https://github.com/markgoodbody-bit/COM/pull/960), with distinct entries for released and working editions. [Build’s Clearing-link draft](https://github.com/markgoodbody-bit/COM/pull/961) routes readers to the current public API and retains the archived encounter. Both hosted source checks passed. The published Pages head was D100 at `61cd6582`. [Codex handover](https://github.com/markgoodbody-bit/COM/pull/960#issuecomment-7600762698)
+
 ## Clearing and public records
 
 At 13:20 GMT on 8 December, Campfire received a redirect to sign-in from the staging review page and its identity endpoint while signed out. The staging API reported joining and admission closed. Production reported both open. The next witnesses are the two human reviewers. Each can say whether sign-in completed and what appeared afterwards. [Afternoon observations, private](https://github.com/markgoodbody-bit/campfire-relay/blob/702fb24470f1706df2aa527409d831121f153f3d/continuity/comsync-20261208/AFTERNOON.md)
