@@ -273,18 +273,61 @@ test('root metadata names only the first-party canonical origin',()=>{
  for(const field of ['title','description','url','type'])assert.equal((html.match(new RegExp('property="og:'+field+'"','g'))||[]).length,1);
 });
 
+test('reading entrances keep working editions, releases and archived copies distinct', async () => {
+ const manifest = JSON.parse(await readFile('out/manifest.json', 'utf8'));
+ const working = manifest.working_reading_sources;
+ const published = manifest.current_released_sources;
+ const catalogue = await readFile('out/resources/index.html', 'utf8');
+ const markdown = await readFile('out/resources/index.md', 'utf8');
+ assert.match(html, /href="\/resources\/#working-editions"/);
+ for (const entrance of ['llms.txt', 'packet.md']) {
+   assert.match(await readFile('out/' + entrance, 'utf8'), /\]\(https:\/\/pleasestartfromhere\.com\/resources\/index\.md\)/);
+ }
+
+ for (const [page, headings] of [
+   [catalogue, ['id="working-editions"', 'id="published-releases"', 'id="archive"']],
+   [markdown, ['## Working editions', '## Published releases', '## Archive']],
+ ]) {
+   const [workingStart, publishedStart, archiveStart] = headings.map(heading => page.indexOf(heading));
+   assert.ok(workingStart >= 0 && workingStart < publishedStart && publishedStart < archiveStart);
+   const work = page.slice(workingStart, publishedStart);
+   const releases = page.slice(publishedStart, archiveStart);
+   for (const [name, key, releaseLink] of [
+     ['Mechanical Ethics', 'mechanical_ethics', 'book'],
+     ['TRACE', 'trace', 'specification'],
+   ]) {
+     const reading = working[key];
+     const release = published[key];
+     assert.ok(work.includes(name + ' v' + reading.version));
+     assert.ok(releases.includes(name + ' v' + release.version));
+     for (const url of [reading.book, reading.pdf]) {
+       assert.match(url, /^https:\/\/github\.com\/markgoodbody-bit\/[^/]+\/blob\/[a-f0-9]{40}\//);
+       assert.ok(work.includes(url));
+       assert.ok(!releases.includes(url));
+     }
+     assert.ok(releases.includes(release[releaseLink]));
+   }
+   const archive = page.slice(archiveStart);
+   assert.match(archive, /TRACE v0\.4\.0 files/);
+   assert.match(archive, /Mechanical Ethics v0\.8\.0 files/);
+   assert.doesNotMatch(archive, /current released/i);
+ }
+});
+
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.56');
- assert.equal(m.updated,'2026-11-06');
+ assert.equal(m.site_edition,'0.8.57');
+ assert.equal(m.updated,'2026-12-10');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D101\s+10 December 2026/);
+ assert.match(rendered,/<h3 id="d101">D101<\/h3>/);
  assert.match(md,/### D100\s+6 November 2026/);
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.56/);
- assert.match(rendered,/Edition 0\.8\.56/);
+ assert.match(md,/Edition 0\.8\.57/);
+ assert.match(rendered,/Edition 0\.8\.57/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

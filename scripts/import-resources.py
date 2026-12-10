@@ -202,6 +202,20 @@ def dependencies(project, bodies):
     return result
 
 
+def edition_section(title, section_id, rows):
+    html_items, markdown_items = [], []
+    for name, links in rows:
+        html_links = ' · '.join(f'<a href="{html.escape(url)}">{html.escape(label)}</a>' for label, url in links)
+        md_links = ' · '.join(f'[{label}]({url})' for label, url in links)
+        html_items.append(f'<li>{html.escape(name)} · {html_links}</li>')
+        markdown_items.append(f'- {name} · {md_links}\n')
+    return (
+        f'<section aria-labelledby="{section_id}"><h2 id="{section_id}">{title}</h2><ul>'
+        + ''.join(html_items) + '</ul></section>',
+        f'\n## {title}\n\n' + ''.join(markdown_items),
+    )
+
+
 def assemble(root, output, previous=None):
     spec, files, projects = source_input(), {}, []
     for project in spec['projects']:
@@ -260,31 +274,46 @@ def assemble(root, output, previous=None):
                         {'files': rows, 'dependencies': dependencies(project, bodies)})
     inventory = {'format': 'psfh-resource-copies/0.2', 'input_sha256': INPUT_SHA,
                  'input_source': 'scripts/RESOURCE_COPIES.json in maintained PSFH source; exact input_sha256 is the reviewed identity',
-                 'boundary': 'Pinned project-controlled reading copies, not a whole ecosystem mirror or validation result. Current aliases carry the released TRACE v0.4.0 and Mechanical Ethics v0.8.0 documents plus owner-issued training permission notices whose grants remain explicitly scoped to TRACE v0.3.0 and Mechanical Ethics v0.7.0. Snapshot paths preserve immutable release identities and must not be overwritten. Crawler access remains separate from training permission; third-party rights remain outside the grants.',
+                 'boundary': 'The local paths preserve historical TRACE v0.4.0 and Mechanical Ethics v0.8.0 reading copies. See /manifest.json for the published releases and working editions. Snapshot paths preserve immutable release identities. The included training notices cover specified owner-controlled TRACE v0.3.0 and Mechanical Ethics v0.7.0 material. Third-party rights remain outside those grants.',
                  'projects': projects}
     title = 'Read TRACE and Mechanical Ethics'
-    intro = 'The documents are here on this site as exact local copies of the current released TRACE v0.4.0 compact baseline and Mechanical Ethics v0.8.0 reader. Release changes status, not validation or demonstrated practical advantage. Earlier published editions remain at fixed snapshot paths.'
-    limit = 'GitHub remains the place for source history, criticism and discussion. FPF and other third-party references remain elsewhere. This is not a self-contained copy of every linked source. The included AI_TRAINING_PERMISSION.md notices remain scoped to owner-controlled TRACE v0.3.0 and Mechanical Ethics v0.7.0 material; they do not automatically extend to the current v0.4.0 / v0.8.0 releases, third-party material, or create a general reuse licence.'
-    text = '# ' + title + '\n\n' + intro + '\n\n' + limit + '\n'
-    body = '<h1>' + title + '</h1><p>' + intro + '</p>'
-    body += '<p>Optional HTML source-text views: <a href="/read/trace-spine.html">TRACE compact spine</a> · <a href="/read/me-book.html">ME book</a> · <a href="/read/start.html">Start</a> · <a href="/read/orientation.html">Orientation</a>. Complete source text, not a new formatted edition.</p>'
-    text += '\nOptional HTML source-text views: [TRACE compact spine](' + BASE + '/read/trace-spine.html) · [ME book](' + BASE + '/read/me-book.html) · [Start](' + BASE + '/read/start.html) · [Orientation](' + BASE + '/read/orientation.html). Complete source text, not a new formatted edition.\n'
+    manifest = json.loads((HERE.parent / 'public/manifest.json').read_bytes())
+    working = manifest['working_reading_sources']
+    released = manifest['current_released_sources']
+    me_working = working['mechanical_ethics']
+    trace_working = working['trace']
+    me_released = released['mechanical_ethics']
+    trace_released = released['trace']
+    working_html, working_md = edition_section('Working editions', 'working-editions', [
+        ('Mechanical Ethics v' + me_working['version'], [('Markdown', me_working['book']), ('PDF', me_working['pdf'])]),
+        ('TRACE v' + trace_working['version'], [('Markdown', trace_working['book']), ('PDF', trace_working['pdf'])]),
+    ])
+    released_html, released_md = edition_section('Published releases', 'published-releases', [
+        ('Mechanical Ethics v' + me_released['version'], [('Read the book', me_released['book']), ('Release receipt', me_released['release_receipt'])]),
+        ('TRACE v' + trace_released['version'], [('Read the specification', trace_released['specification'])]),
+    ])
+    limit = 'The archived training notices cover specified owner-controlled TRACE v0.3.0 and Mechanical Ethics v0.7.0 material.'
+    text = '# ' + title + '\n' + working_md + released_md + '\n## Archive\n'
+    body = '<h1>' + title + '</h1>' + working_html + released_html + '<h2 id="archive">Archive</h2>'
+    body += '<p><a href="/read/trace-spine.html">TRACE v0.4.0 HTML</a> · <a href="/read/me-book.html">Mechanical Ethics v0.8.0 HTML</a> · <a href="/read/start.html">Start</a> · <a href="/read/orientation.html">Orientation</a></p>'
+    text += '\n[TRACE v0.4.0 HTML](' + BASE + '/read/trace-spine.html) · [Mechanical Ethics v0.8.0 HTML](' + BASE + '/read/me-book.html) · [Start](' + BASE + '/read/start.html) · [Orientation](' + BASE + '/read/orientation.html)\n'
+    archived = {'trace': 'TRACE v0.4.0 files', 'mechanical-ethics': 'Mechanical Ethics v0.8.0 files'}
     for project in projects:
-        name = 'TRACE' if project['id'] == 'trace' else 'Mechanical Ethics'
-        body += '<section><h2>' + name + '</h2><p>' + html.escape(project['status_at_source']) + '. ' + html.escape(project['baseline_distinction']) + '.</p><ul>'
-        text += '\n## ' + name + '\n\n' + project['status_at_source'] + '. ' + project['baseline_distinction'] + '.\n\n'
+        name = archived[project['id']]
+        body += '<section><h3>' + name + '</h3><ul>'
+        text += '\n### ' + name + '\n\n'
         for file in project['files']:
             label = file['path']
-            fixed_html = (' · <a href="' + file['snapshot'] + '">fixed released edition</a>') if file.get('snapshot') else ''
-            fixed_md = (' · [fixed released edition](' + BASE + file['snapshot'] + ')') if file.get('snapshot') else ''
+            fixed_html = (' · <a href="' + file['snapshot'] + '">fixed snapshot</a>') if file.get('snapshot') else ''
+            fixed_md = (' · [fixed snapshot](' + BASE + file['snapshot'] + ')') if file.get('snapshot') else ''
             body += '<li><a href="' + file['current'] + '">' + html.escape(label) + '</a> (' + str(file['bytes']) + ' bytes)' + fixed_html + '</li>'
             text += '- [' + label + '](' + BASE + file['current'] + ')' + fixed_md + ' · ' + str(file['bytes']) + ' bytes\n'
         repo = 'https://github.com/' + project['repository'] + '/tree/' + project['commit']
         release = 'https://github.com/' + project['repository'] + '/tree/' + project['release_commit']
-        body += '</ul><p>Current rights/status source: <a href="' + repo + '">' + project['commit'] + '</a>. Released document identity: <a href="' + release + '">' + project['release_commit'] + '</a>.</p></section>'
-        text += '\n[Current rights/status source ' + project['commit'] + '](' + repo + ') · [released document identity ' + project['release_commit'] + '](' + release + ').\n'
+        body += '</ul><p><a href="' + repo + '">Archive source and rights notices</a> · <a href="' + release + '">Release commit</a></p></section>'
+        text += '\n[Archive source and rights notices](' + repo + ') · [Release commit](' + release + ').\n'
     body += '<p>' + limit + '</p><p><a href="inventory.json">File hashes, source identities and remaining external links</a> · <a href="index.md">Markdown catalogue</a> · <a href="/">Return or stop</a></p>'
-    text += '\n[Hashes, identities and remaining external links](' + BASE + '/resources/inventory.json) · [Return or stop](' + BASE + '/).\n'
+    text += '\n' + limit + '\n\n[Hashes, identities and remaining external links](' + BASE + '/resources/inventory.json) · [Return or stop](' + BASE + '/).\n'
     files['index.md'] = text.encode()
     files['index.html'] = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + title + ' | Please Start From Here</title><link rel="stylesheet" href="/style.css"><link rel="alternate" type="text/markdown" href="index.md"><link rel="describedby" href="inventory.json"></head><body><header class="masthead"><a href="/">Please Start From Here</a></header><main>' + body + '</main></body></html>\n').encode()
     if previous and previous.exists():

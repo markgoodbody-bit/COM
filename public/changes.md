@@ -1,6 +1,14 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.56 · 6 November 2026
+Please Start From Here · Reader change log · Edition 0.8.57 · 10 December 2026
+
+### D101
+
+10 December 2026 — Add the working editions of Mechanical Ethics and TRACE.
+
+The reading catalogue links to the source revisions for Mechanical Ethics v1.2.6 and TRACE v0.6.7 in Markdown and PDF. Mechanical Ethics v1.0.0 and TRACE v0.5.0 are listed as the published releases. The local v0.8.0 and v0.4.0 reading files retain their original paths and bytes in the archive.
+
+The homepage, orientation and project packet link to the catalogue. This entry records the prepared site edition. Public delivery is verified separately.
 
 ### D100
 
