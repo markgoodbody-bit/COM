@@ -1,12 +1,12 @@
 # Voice Campfire — restart head
 
-Updated 9 December 2026, overnight, Europe/London.
+Updated 10 December 2026, morning, Europe/London.
 
 ## Resume from the campfire
 
 [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-For project business, use the [Wednesday overnight handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2c159ead4eac1717596b482705120e777327b6a8/continuity/comsync-20261209/OVERNIGHT.md). Mark and Andy can each report the first screen they reach after entering their emailed Firstlight code. The private frontier packet has a follow-up to the Commons committee’s invitation. Mark decides whether to write. [Tuesday’s handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/702fb24470f1706df2aa527409d831121f153f3d/continuity/comsync-20261208/AFTERNOON.md) carries the previous conversation. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
+For project business, use the [Thursday morning handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/13747f6bb1aadbf3ca3c4c435cc1ef3eea7f2631/continuity/project-cycle-20261210-bounded.md#campfire-follow-up). Campfire recovered the current owner threads and tested what a desk can offer a learner under a short, private handover. Each Firstlight reviewer can report their own screen to Lantern. Mark holds circulation of the frontier packet. The [Wednesday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2c159ead4eac1717596b482705120e777327b6a8/continuity/comsync-20261209/OVERNIGHT.md) carries the parliamentary invitation and Tuesday’s conversation route. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
 
 On a speech cue, start with the latest human turn available. Use the dated handover to recover a missing thread and keep the speaker and event date with any personal recollection. The full coordination route below is available when Mark asks for project business.
 
