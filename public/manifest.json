@@ -1,11 +1,11 @@
 {
   "version": "0.1",
-  "site_edition": "0.8.56",
+  "site_edition": "0.8.57",
   "name": "Please Start From Here",
   "canonical_url": "https://pleasestartfromhere.com/",
   "purpose": "A voluntary starting point offered to any reader able to use it, for examining changing situations, constructive possibilities and consequential decisions where no account has the whole view and correction may arrive too late.",
   "status": "Working static orientation; not validation, project canon, operational permission or a claim of reader benefit.",
-  "updated": "2026-11-06",
+  "updated": "2026-12-10",
   "updated_meaning": "Date of the latest deliberate material revision to this site/manifest representation, matched to the newest change-history entry. Not build time, linked-source freshness or continuous monitoring.",
   "maintained_by": "Mark, with AI collaborators",
   "routes": {
@@ -72,11 +72,11 @@
     "published_source_meaning": "Mutable published branch. Reacquire its current head when exact currentness or byte identity matters.",
     "note": "Adapted by Codex from the human preview, project sources and Framework build direction. Revisions record provenance, not continuous currentness.",
     "explore_source_commit": "1b41e0c9fec685dcd462c925c651ec6bd4debd3a",
-    "change_history_previous_source_commit": "55b9690d7a45a313871e1b5fbbfc64083c4b1ebd",
+    "change_history_previous_source_commit": "a26fc920df59e0852fea412b05446a264ada4739",
     "change_history_source_path": "public/changes.md in the maintained site source",
-    "change_history_sha256": "1a9c75ab5c474bb1f4088bfd9c8df0ee60c6281bba60ea771240110d3a46d28e",
-    "change_history_input_html_sha256": "7683614f642cdbef38af56bf0cc6948c34b4e36c0f76f1241a92ceb2fc750943",
-    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 is the separately dated November current-release routing entry; earlier entries remain unchanged.",
+    "change_history_sha256": "45b1793ee026357addbf404fa032492a6b1bcd8f8ce4f96f5436c4817fb5c4c0",
+    "change_history_input_html_sha256": "b5afe0a527161ecbf440998e753ca7793b327a07d161378000c3cd8b7863cec3",
+    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 records November release routes. D101 records December reading edition routes.",
     "arrival_handshake": {
       "source_patch": "ffe37610ea90db64ea5069083eb29518957d31a8",
       "direction": "https://github.com/markgoodbody-bit/COM/issues/108#issuecomment-5647532119",
@@ -85,7 +85,7 @@
     "first_contact_design_commit": "2f986c315370c4233f02180cc6fab5d6f30afb2f",
     "change_history_generator_commit": "e63d4fa7c2f6533366ee80f55726cd9ac85e962b",
     "resource_copy_input_commit": "5f95b3705ac89de34e3a5827fc07484518786c26",
-    "resource_inventory_sha256": "f0bfdeb2732da98d06baae5142e25ce00624c63deb90087b41bda794cbd3e35e",
+    "resource_inventory_sha256": "ffd9155b35cd79fdb5f7f01d126fc7f62cea25888631eb6bc957489a83a80211",
     "worked_revision_source_commit": "730ece48c96fae27d66c797c2fc8fe96a61e8d39",
     "worked_revision_source_path": "door-prototypes/perspective-walk-20260908/WORKED_REVISION.md",
     "explore_source_path": "door-prototypes/perspective-walk-20260908/",
@@ -116,7 +116,7 @@
       "mechanical_ethics_pdf_sha256": "e9ca37b249b4d915b18e954b6c72ebd999ae4be8ceed2c0aaf395922d0c6b56f",
       "resource_input_sha256": "0d0a7d53957bbd1b59b55231f18df01a95735d309ecbc19d96eec6a73f6f3861",
       "resource_inventory_sha256": "f0bfdeb2732da98d06baae5142e25ce00624c63deb90087b41bda794cbd3e35e",
-      "scope": "Current same-domain aliases advance to TRACE v0.4.0 and Mechanical Ethics v0.8.0 released baselines; earlier snapshots remain immutable. Existing AI-training grants remain scoped to TRACE v0.3.0 and Mechanical Ethics v0.7.0. Release sync is not validation or demonstrated practical advantage."
+      "scope": "Historical receipt for the same-domain TRACE v0.4.0 and Mechanical Ethics v0.8.0 reading copies. The inventory hash here is from that import. Existing AI-training grants remain scoped to TRACE v0.3.0 and Mechanical Ethics v0.7.0."
     },
     "training_permission_input_sha256": "250bbfd7964208fdeb780925d45de0b86d4ff2b6d6000b86befac04a9c0ded14",
     "human_first_d074": {
@@ -256,5 +256,18 @@
       "specification": "https://github.com/markgoodbody-bit/TRACE/blob/2312e5fa0535d25e8cafa0e7ee5d43564449d2a2/TRACE-v0.5.md"
     },
     "local_copy_status": "Local ME0.8/TRACE0.4 files and their hashes remain historical snapshots. These current routes do not replace those bytes or extend permissions."
+  },
+  "working_reading_sources": {
+    "as_of": "2026-12-10",
+    "mechanical_ethics": {
+      "version": "1.2.6",
+      "book": "https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md",
+      "pdf": "https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.pdf"
+    },
+    "trace": {
+      "version": "0.6.7",
+      "book": "https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md",
+      "pdf": "https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.pdf"
+    }
   }
 }

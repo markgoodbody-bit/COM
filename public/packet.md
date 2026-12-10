@@ -28,6 +28,8 @@ It is a voluntary encounter, not a conversion funnel, test, intake form or forma
 
 Public entrance: https://pleasestartfromhere.com/
 
+[Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · Working editions, published releases, and archived reading copies.
+
 ### TRACE
 
 **TRACE** is a structural language for situations where partial evidence, changing conditions, affected scopes, clocks, usable routes, authority, burdens, residue and correction need to remain connected.
