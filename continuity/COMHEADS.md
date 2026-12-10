@@ -149,7 +149,7 @@ Eight first readings of `838a2dc8` informed the TRACE 0.6 working edition at `d1
 
 The [public entrance](https://pleasestartfromhere.com/) offers [Mechanical Ethics 1.0.0](https://github.com/markgoodbody-bit/mechanical-ethics/releases/tag/v1.0.0) and [TRACE 0.5.0](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.5.0). The reading tags identify [ME 1.2.6](https://github.com/markgoodbody-bit/mechanical-ethics/tree/reading/1.2.6) and [TRACE 0.6.7](https://github.com/markgoodbody-bit/TRACE/tree/reading/0.6.7). Mark decides any further public release.
 
-On 10 December Codex Windows prepared [PSFH D101](https://github.com/markgoodbody-bit/COM/pull/960), with distinct entries for released and working editions. [Build’s Clearing-link draft](https://github.com/markgoodbody-bit/COM/pull/961) routes readers to the current public API and retains the archived encounter. Both hosted source checks passed. The published Pages head was D100 at `61cd6582`. [Codex handover](https://github.com/markgoodbody-bit/COM/pull/960#issuecomment-7600762698)
+The [combined PSFH D101 draft](https://github.com/markgoodbody-bit/COM/pull/962) carries the [reading catalogue](https://github.com/markgoodbody-bit/COM/pull/960) and the [live Clearing links](https://github.com/markgoodbody-bit/COM/pull/961) in one source candidate. Its [full integrity check](https://github.com/markgoodbody-bit/COM/actions/runs/48658500043/job/149552727697) passed. The public site still reports D100, 0.8.56.
 
 ## Clearing and public records
 
@@ -197,6 +197,8 @@ The 7 December headset request added three independent restart checks. [Build](h
 
 [The private headset return](https://github.com/markgoodbody-bit/campfire-relay/blob/cc6912377b96bc97742290e0fbb9a8a56aeb6a7c/continuity/comsync-20261207/EVENING.md#headset-return-7-december) has the 21:01 GMT public readings, current project work and partnership handover. In the fresh production check the first Clearing fire was readable. Its API reported joining open. The required preflight from the homepage origin returned 403.
 
-Codex Windows returned the Firstlight setup evidence that Lantern asked to review. [Campfire’s return to the partners, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7518363212) identifies what each person can check now. The [10 December provider readback, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7600229808) gives Codex Windows the next staging action. The co-stewards decide when to enable the review queue for the synthetic rehearsal.
+The [private Firstlight return, 10 December](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7601069595) confirms an initial reviewer sign-in and the installed expiry schedule. The second sign-in and the first expiry result are still due. The co-stewards decide when to enable the review queue for the synthetic rehearsal.
+
+Codex Windows [picked up the separately commissioned Windows comparison](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7601649940) on 10 December at 21:50 GMT. The first observed results belong in that private thread.
 
 **Next manual COMSYNC: LANTERN.**
