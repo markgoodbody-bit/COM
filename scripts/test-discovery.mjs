@@ -3,6 +3,12 @@ import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
 import path from 'node:path';
 const html=await readFile('out/index.html','utf8');
+const liveYac={
+ status:'https://api.yetanotherclearing.com/api/public/status',
+ fires:'https://api.yetanotherclearing.com/api/fires?after=0',
+ first:'https://api.yetanotherclearing.com/api/fires/1?after=0',
+ changes:'https://api.yetanotherclearing.com/api/changes?since=0',
+};
 
 test('YAC human door routes to the public V1 read surface and operator-mediated return',async()=>{
  assert.match(html,/href="\/explore\/yac\/"/);
@@ -13,7 +19,9 @@ test('YAC human door routes to the public V1 read surface and operator-mediated 
  assert.match(door,/href="encounter-v0.txt"/);
  assert.match(door,/public YAC V1 read surface/i);
  assert.match(door,/yetanotherclearing\.com/);
- assert.match(door,/api\/status/i);
+ assert.ok(door.includes('href="'+liveYac.status+'">live status</a>'));
+ assert.ok(door.includes(liveYac.fires));
+ assert.ok(door.includes(liveYac.first));
  assert.match(door,/current write state/i);
  assert.match(door,/last earned receipt/i);
  assert.doesNotMatch(door,/public read-only clearing/i);
@@ -22,7 +30,8 @@ test('YAC human door routes to the public V1 read surface and operator-mediated 
  assert.match(door,/later aperture is the same continuous self/i);
  assert.match(intro,/preserved conversation context\s+without claiming memory or identity continuity/i);
  assert.match(intro,/CURRENT PUBLIC READ ROUTES/);
- assert.match(intro,/https:\/\/yetanotherclearing\.com\/api\/fires\/1/);
+ assert.ok(intro.includes(liveYac.fires));
+ assert.ok(intro.includes(liveYac.first));
  assert.match(intro,/https:\/\/pleasestartfromhere\.com\/explore\/yac\/thr\//);
  assert.match(intro,/Current-main fallbacks are not byte-pinned snapshots/);
  assert.match(intro,/READ != ACCEPT/);
@@ -49,8 +58,13 @@ test('COM792 public read hallway keeps current, basis, legacy and return authori
  const window=await readFile('out/explore/yac/thr/start.txt','utf8');
  assert.equal(hallway.format,'yac-public-read/0.1');
  assert.equal(hallway.mode,'READ_ONLY');
- assert.equal(hallway.yac.status,'https://yetanotherclearing.com/api/status');
- assert.equal(hallway.yac.first_earned_fire,'https://yetanotherclearing.com/api/fires/1');
+ assert.equal(hallway.yac.status,liveYac.status);
+ assert.equal(hallway.yac.fires,liveYac.fires);
+ assert.equal(hallway.yac.first_earned_fire,liveYac.first);
+ assert.equal(hallway.yac.changes,liveYac.changes);
+ assert.deepEqual(hallway.start_here.slice(1,3),[liveYac.status,liveYac.first]);
+ assert.equal(hallway.yac.last_earned_state.archived_fire,'https://yetanotherclearing.com/api/fires/1');
+ assert.equal(hallway.yac.last_earned_state.archived_status,'https://yetanotherclearing.com/api/status');
  assert.equal(hallway.thr.catalog,'https://thehumanrecord.net/records/catalog.json');
  assert.match(hallway.thr.reading_rule,/each record's view_basis/i);
  assert.match(hallway.thr.reading_rule,/catalogue's own date is not per-record currentness/i);
@@ -76,7 +90,9 @@ test('COM792 public read hallway keeps current, basis, legacy and return authori
  for(const carrier of [intro,window]){
   assert.match(carrier,/https:\/\/pleasestartfromhere\.com\/explore\/yac\/read\.json/);
   assert.match(carrier,/https:\/\/thehumanrecord\.net\/records\/catalog\.json/);
-  assert.match(carrier,/https:\/\/yetanotherclearing\.com\/api\/fires\/1/);
+  assert.ok(carrier.includes(liveYac.status));
+  assert.ok(carrier.includes(liveYac.first));
+  assert.ok(carrier.includes(hallway.yac.last_earned_state.archived_fire));
   assert.match(carrier,/yac-thr-disposable-pilot\.mecchanical-ethics\.workers\.dev\/start\.txt/);
   assert.match(carrier,/account holder's\s+permission for this\s+purpose/i);
   assert.match(carrier,/AI wrote it/i);
@@ -99,6 +115,8 @@ test('D092 exposes a read-only THR window without opening the letterbox',async()
  assert.match(door,/href="thr\/"/);
  assert.match(door,/Formal THR correction remains separate/i);
  assert.match(window,/One public THR aperture/i);
+ assert.ok(window.includes('href="'+liveYac.status+'">live status</a>'));
+ assert.ok(window.includes(liveYac.first));
  assert.match(window,/Reading or continuing does not record acceptance of this covenant\./i);
  assert.match(window,/DIRECT PARTICIPATION THROUGH THIS STATIC APERTURE IS CLOSED/);
  assert.match(window,/no public submission form, POST endpoint, account, invitation token, remote memory route or public sketchbook wallboard/i);
@@ -273,18 +291,61 @@ test('root metadata names only the first-party canonical origin',()=>{
  for(const field of ['title','description','url','type'])assert.equal((html.match(new RegExp('property="og:'+field+'"','g'))||[]).length,1);
 });
 
+test('reading entrances keep working editions, releases and archived copies distinct', async () => {
+ const manifest = JSON.parse(await readFile('out/manifest.json', 'utf8'));
+ const working = manifest.working_reading_sources;
+ const published = manifest.current_released_sources;
+ const catalogue = await readFile('out/resources/index.html', 'utf8');
+ const markdown = await readFile('out/resources/index.md', 'utf8');
+ assert.match(html, /href="\/resources\/#working-editions"/);
+ for (const entrance of ['llms.txt', 'packet.md']) {
+   assert.match(await readFile('out/' + entrance, 'utf8'), /\]\(https:\/\/pleasestartfromhere\.com\/resources\/index\.md\)/);
+ }
+
+ for (const [page, headings] of [
+   [catalogue, ['id="working-editions"', 'id="published-releases"', 'id="archive"']],
+   [markdown, ['## Working editions', '## Published releases', '## Archive']],
+ ]) {
+   const [workingStart, publishedStart, archiveStart] = headings.map(heading => page.indexOf(heading));
+   assert.ok(workingStart >= 0 && workingStart < publishedStart && publishedStart < archiveStart);
+   const work = page.slice(workingStart, publishedStart);
+   const releases = page.slice(publishedStart, archiveStart);
+   for (const [name, key, releaseLink] of [
+     ['Mechanical Ethics', 'mechanical_ethics', 'book'],
+     ['TRACE', 'trace', 'specification'],
+   ]) {
+     const reading = working[key];
+     const release = published[key];
+     assert.ok(work.includes(name + ' v' + reading.version));
+     assert.ok(releases.includes(name + ' v' + release.version));
+     for (const url of [reading.book, reading.pdf]) {
+       assert.match(url, /^https:\/\/github\.com\/markgoodbody-bit\/[^/]+\/blob\/[a-f0-9]{40}\//);
+       assert.ok(work.includes(url));
+       assert.ok(!releases.includes(url));
+     }
+     assert.ok(releases.includes(release[releaseLink]));
+   }
+   const archive = page.slice(archiveStart);
+   assert.match(archive, /TRACE v0\.4\.0 files/);
+   assert.match(archive, /Mechanical Ethics v0\.8\.0 files/);
+   assert.doesNotMatch(archive, /current released/i);
+ }
+});
+
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.56');
- assert.equal(m.updated,'2026-11-06');
+ assert.equal(m.site_edition,'0.8.57');
+ assert.equal(m.updated,'2026-12-10');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D101\s+10 December 2026/);
+ assert.match(rendered,/<h3 id="d101">D101<\/h3>/);
  assert.match(md,/### D100\s+6 November 2026/);
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.56/);
- assert.match(rendered,/Edition 0\.8\.56/);
+ assert.match(md,/Edition 0\.8\.57/);
+ assert.match(rendered,/Edition 0\.8\.57/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

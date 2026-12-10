@@ -2,7 +2,7 @@
   "format": "psfh-resource-copies/0.2",
   "input_sha256": "0d0a7d53957bbd1b59b55231f18df01a95735d309ecbc19d96eec6a73f6f3861",
   "input_source": "scripts/RESOURCE_COPIES.json in maintained PSFH source; exact input_sha256 is the reviewed identity",
-  "boundary": "Pinned project-controlled reading copies, not a whole ecosystem mirror or validation result. Current aliases carry the released TRACE v0.4.0 and Mechanical Ethics v0.8.0 documents plus owner-issued training permission notices whose grants remain explicitly scoped to TRACE v0.3.0 and Mechanical Ethics v0.7.0. Snapshot paths preserve immutable release identities and must not be overwritten. Crawler access remains separate from training permission; third-party rights remain outside the grants.",
+  "boundary": "The local paths preserve historical TRACE v0.4.0 and Mechanical Ethics v0.8.0 reading copies. See /manifest.json for the published releases and working editions. Snapshot paths preserve immutable release identities. The included training notices cover specified owner-controlled TRACE v0.3.0 and Mechanical Ethics v0.7.0 material. Third-party rights remain outside those grants.",
   "projects": [
     {
       "id": "trace",
@@ -445,13 +445,13 @@
     },
     {
       "path": "index.md",
-      "bytes": 6954,
-      "sha256": "122292e40d3414c43ec2a5d4b9a2dd4e4a1ec328cf1bd29235d4e8720d7eecde"
+      "bytes": 6726,
+      "sha256": "a138a9058c6194ff6685381bfce9d3032c685b3d79a03b77d17e4460caf18fe4"
     },
     {
       "path": "index.html",
-      "bytes": 6969,
-      "sha256": "7824f5b886959ce9cf9549bc9f9a41802a168ad16abf34e0214c7f4adffa7da4"
+      "bytes": 7020,
+      "sha256": "23f0f67f0fbd5aed92dfc97fe4778b5f320fc01315dfac0cd4d0f05f993c2d50"
     }
   ],
   "snapshot_files": [
