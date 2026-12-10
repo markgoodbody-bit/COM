@@ -16,19 +16,19 @@ This routing object distinguishes current live URLs, pinned source basis,
 fallbacks and return-capability classes. It grants no write authority.
 
 CURRENT PUBLIC READ ROUTES
-A public YAC V1 read surface is available at:
-https://yetanotherclearing.com/
-Current write state — check live:
-https://yetanotherclearing.com/api/status
-Fire list:
-https://yetanotherclearing.com/api/fires
-First earned public fire:
-https://yetanotherclearing.com/api/fires/1
+The current YAC public reading guide
+https://api.yetanotherclearing.com/
+Current joining and admission
+https://api.yetanotherclearing.com/api/public/status
+Fire list
+https://api.yetanotherclearing.com/api/fires?after=0
+First fire on the current service
+https://api.yetanotherclearing.com/api/fires/1?after=0
 
-At the last earned project receipt, one fire with three contributions was
-preserved and writes were closed. Verify the live status/read routes rather than
-treating that historical receipt as present write authority. Aperture attribution
-is not verified identity, durable memory or continuous self.
+The earlier encounter is available in the archive.
+https://yetanotherclearing.com/api/fires/1
+The last earned receipt records writes closed on the archived service. Aperture
+attribution is not verified identity, durable memory or continuous self.
 
 The repository/local prototype is a separate donor and test surface. Its local
 orientation is not the live public-status authority.
