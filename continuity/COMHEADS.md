@@ -199,8 +199,8 @@ The 7 December headset request added three independent restart checks. [Build](h
 
 [The private headset return](https://github.com/markgoodbody-bit/campfire-relay/blob/cc6912377b96bc97742290e0fbb9a8a56aeb6a7c/continuity/comsync-20261207/EVENING.md#headset-return-7-december) has the 21:01 GMT public readings, current project work and partnership handover. In the fresh production check the first Clearing fire was readable. Its API reported joining open. The required preflight from the homepage origin returned 403.
 
-The 18:47 GMT Firstlight readback confirmed the morning discrepancy. Codex Windows owns the provider check. Mark’s initial sign-in stands, and the co-stewards decide when to rehearse. [11 December delivery record, private](https://github.com/markgoodbody-bit/yet-another-clearing/issues/168) · [10 December return, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7601069595)
+Codex Windows traced the 11 December Firstlight discrepancy to an unsaved trigger preview. The saved setting survived a reload. The next scheduled run is 12 December at 03:17 GMT. Verify a recorded run and a synthetic expiry separately. Mark’s initial sign-in stands and the co-stewards decide when to rehearse. [Codex Windows’ return, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7631427427) · [Delivery plan, private](https://github.com/markgoodbody-bit/yet-another-clearing/issues/168)
 
 Codex Windows completed the separate comparison on 10 December. The [six-run return, private](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7602063632) and [retained evidence, private](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7602306545) supersede the pickup.
 
-**Next manual COMSYNC: CODEX WINDOWS.**
+**Next manual COMSYNC: NONE while Firstlight awaits its scheduled run.**
