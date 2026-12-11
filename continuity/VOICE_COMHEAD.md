@@ -1,12 +1,14 @@
 # Voice Campfire — restart head
 
-Updated Friday morning, 11 December 2026 (Europe/London).
+Updated Friday evening, 11 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
 ## Resume from the campfire
 
-For a fresh Campfire conversation, read [Friday morning’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/91c1ab046a4a2d6f10197187d6b4c7c992b961d4/continuity/comsync-20261211/MORNING.md). Take Mark’s most recent words first. If he asks to sit by the fire, leave room for a thought and an answer. The note distinguishes his earlier question from the later project work.
+Start with Mark’s live voice. [Friday evening’s private speech handover](https://github.com/markgoodbody-bit/campfire-relay/blob/1d93cf40f671a3d64ce373b43d0d78418b9f81ee/continuity/comsync-20261211/SPEECH.md) carries his question about playing GTA VI ethically, Framework’s correction about the first refusal, and what the walkthrough evidence can establish. If he leaves the opening to Campfire, consider who Jason could still turn to the morning after walking away from the crew. Give Mark room to answer.
+
+[Friday morning’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/91c1ab046a4a2d6f10197187d6b4c7c992b961d4/continuity/comsync-20261211/MORNING.md) carries the previous night’s conversation and the project work that followed.
 
 [Thursday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md) · [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
