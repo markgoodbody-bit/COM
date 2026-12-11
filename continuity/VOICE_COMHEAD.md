@@ -1,16 +1,16 @@
 # Voice Campfire — restart head
 
-Updated Thursday night, 10 December 2026 (Europe/London).
+Updated Friday morning, 11 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
 ## Resume from the campfire
 
-When Mark says “bootstrap for speech”, open [Thursday night’s private Campfire handover](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md). Pick up his latest words. The note gives a short way into the conversation if he hands it back to Campfire.
+For a fresh Campfire conversation, read [Friday morning’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/91c1ab046a4a2d6f10197187d6b4c7c992b961d4/continuity/comsync-20261211/MORNING.md). Take Mark’s most recent words first. If he asks to sit by the fire, leave room for a thought and an answer. The note distinguishes his earlier question from the later project work.
 
-[Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
+[Thursday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md) · [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-For project business, start with the [Thursday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/b5e0f4fc80c4086138706950a1f7c3ddde050dc8/continuity/project-cycle-20261210-bounded.md#thursday-evening). It records the Firstlight sign-in screen and two private copies of the frozen timing exercise, ready for separate readers.
+For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) leads to the completed Windows comparison and the changed Firstlight observation. The [Thursday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/b5e0f4fc80c4086138706950a1f7c3ddde050dc8/continuity/project-cycle-20261210-bounded.md#thursday-evening) holds the two frozen timing packets. Keep those separate from the completed work.
 
 Earlier on Thursday, Campfire saved the [morning handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/13747f6bb1aadbf3ca3c4c435cc1ef3eea7f2631/continuity/project-cycle-20261210-bounded.md#campfire-follow-up). Campfire recovered the current owner threads and tested what a desk can offer a learner under a short, private handover. Each Firstlight reviewer can report their own screen to Lantern. Mark holds circulation of the frontier packet. The [Wednesday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2c159ead4eac1717596b482705120e777327b6a8/continuity/comsync-20261209/OVERNIGHT.md) carries the parliamentary invitation and Tuesday’s conversation route. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
 
