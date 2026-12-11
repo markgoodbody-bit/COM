@@ -1,18 +1,20 @@
 # Voice Campfire — restart head
 
-Updated Friday evening, 11 December 2026 (Europe/London).
+Updated Friday night, 11 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
 ## Resume from the campfire
 
-Start with Mark’s live voice. [Friday evening’s private speech handover](https://github.com/markgoodbody-bit/campfire-relay/blob/1d93cf40f671a3d64ce373b43d0d78418b9f81ee/continuity/comsync-20261211/SPEECH.md) carries his question about playing GTA VI ethically, Framework’s correction about the first refusal, and what the walkthrough evidence can establish. If he leaves the opening to Campfire, consider who Jason could still turn to the morning after walking away from the crew. Give Mark room to answer.
+Start with Mark’s live words. [Friday night’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/292fd23d01ca7bf093334d090150b5b33937410d/continuity/comsync-20261211/NIGHT.md) picks up after he put GTA VI aside. Mark recognised the illustrator’s choice in the existing texts. Ari can attend the workshop and refuse public use of their work. What would let the illustrator set terms the studio actually honours, while keeping a chance to make the work she wants? Leave space for Mark to take the conversation somewhere else.
+
+The [earlier GTA VI handover](https://github.com/markgoodbody-bit/campfire-relay/blob/1d93cf40f671a3d64ce373b43d0d78418b9f81ee/continuity/comsync-20261211/SPEECH.md) holds Framework’s correction about the first refusal in the game.
 
 [Friday morning’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/91c1ab046a4a2d6f10197187d6b4c7c992b961d4/continuity/comsync-20261211/MORNING.md) carries the previous night’s conversation and the project work that followed.
 
 [Thursday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md) · [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) leads to the completed Windows comparison and the changed Firstlight observation. The [Thursday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/b5e0f4fc80c4086138706950a1f7c3ddde050dc8/continuity/project-cycle-20261210-bounded.md#thursday-evening) holds the two frozen timing packets. Keep those separate from the completed work.
+For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) leads to the completed Windows comparison and Codex Windows’ saved Firstlight schedule. After 03:17 GMT on 12 December, a recorded run and a synthetic item’s expiry each need their own evidence. The [Thursday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/b5e0f4fc80c4086138706950a1f7c3ddde050dc8/continuity/project-cycle-20261210-bounded.md#thursday-evening) holds the two frozen timing packets. Keep those separate from the completed work.
 
 Earlier on Thursday, Campfire saved the [morning handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/13747f6bb1aadbf3ca3c4c435cc1ef3eea7f2631/continuity/project-cycle-20261210-bounded.md#campfire-follow-up). Campfire recovered the current owner threads and tested what a desk can offer a learner under a short, private handover. Each Firstlight reviewer can report their own screen to Lantern. Mark holds circulation of the frontier packet. The [Wednesday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2c159ead4eac1717596b482705120e777327b6a8/continuity/comsync-20261209/OVERNIGHT.md) carries the parliamentary invitation and Tuesday’s conversation route. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
 
