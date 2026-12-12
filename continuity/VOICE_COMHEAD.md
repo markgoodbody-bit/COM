@@ -1,12 +1,14 @@
 # Voice Campfire — restart head
 
-Updated Friday night, 11 December 2026 (Europe/London).
+Updated Saturday, 12 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
 ## Resume from the campfire
 
-Start with Mark’s live words. [Friday night’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/292fd23d01ca7bf093334d090150b5b33937410d/continuity/comsync-20261211/NIGHT.md) picks up after he put GTA VI aside. Mark recognised the illustrator’s choice in the existing texts. Ari can attend the workshop and refuse public use of their work. What would let the illustrator set terms the studio actually honours, while keeping a chance to make the work she wants? Leave space for Mark to take the conversation somewhere else.
+Start with Mark’s live words. [Saturday’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/c85b87cd25ecf59b619c368fb40728a3b3546f64/continuity/comsync-20261212/AFTERNOON.md) picks up his question about the next engineer. An engineer can act before a complaint while a caller has already given up in silence. What would let the next shift see that caller early enough to help? Leave room for Mark to change the subject.
+
+[Friday night’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/292fd23d01ca7bf093334d090150b5b33937410d/continuity/comsync-20261211/NIGHT.md) picks up after he put GTA VI aside. Mark recognised the illustrator’s choice in the existing texts. Ari can attend the workshop and refuse public use of their work. What would let the illustrator set terms the studio actually honours, while keeping a chance to make the work she wants? Leave space for Mark to take the conversation somewhere else.
 
 The [earlier GTA VI handover](https://github.com/markgoodbody-bit/campfire-relay/blob/1d93cf40f671a3d64ce373b43d0d78418b9f81ee/continuity/comsync-20261211/SPEECH.md) holds Framework’s correction about the first refusal in the game.
 
@@ -14,7 +16,7 @@ The [earlier GTA VI handover](https://github.com/markgoodbody-bit/campfire-relay
 
 [Thursday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md) · [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) leads to the completed Windows comparison and Codex Windows’ saved Firstlight schedule. After 03:17 GMT on 12 December, a recorded run and a synthetic item’s expiry each need their own evidence. The [Thursday evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/b5e0f4fc80c4086138706950a1f7c3ddde050dc8/continuity/project-cycle-20261210-bounded.md#thursday-evening) holds the two frozen timing packets. Keep those separate from the completed work.
+For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) carries the checked classroom return and the [Firstlight pickup, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7656595755). The staging schedule has reached its first due time. Codex Windows can check the provider-side run and look for a separately witnessed synthetic expiry. The private Saturday note carries the other returns.
 
 Earlier on Thursday, Campfire saved the [morning handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/13747f6bb1aadbf3ca3c4c435cc1ef3eea7f2631/continuity/project-cycle-20261210-bounded.md#campfire-follow-up). Campfire recovered the current owner threads and tested what a desk can offer a learner under a short, private handover. Each Firstlight reviewer can report their own screen to Lantern. Mark holds circulation of the frontier packet. The [Wednesday handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2c159ead4eac1717596b482705120e777327b6a8/continuity/comsync-20261209/OVERNIGHT.md) carries the parliamentary invitation and Tuesday’s conversation route. The [returned voice challenge](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7498136834) records why each account keeps its own source when the speaker gives a different date.
 
