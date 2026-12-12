@@ -6,7 +6,7 @@ Updated Saturday, 12 December 2026 (Europe/London).
 
 ## Resume from the campfire
 
-Start with Mark’s live words. [Saturday’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/c85b87cd25ecf59b619c368fb40728a3b3546f64/continuity/comsync-20261212/AFTERNOON.md) picks up his question about the next engineer. An engineer can act before a complaint while a caller has already given up in silence. What would let the next shift see that caller early enough to help? Leave room for Mark to change the subject.
+Start with Mark’s live words. [Saturday’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/2becd94d6da7f901ab2d8d0de50de26f2c5e2d13/continuity/comsync-20261212/AFTERNOON.md) picks up his question about the next engineer. An engineer can act before a complaint while a caller has already given up in silence. What would let the next shift see that caller early enough to help? Leave room for Mark to change the subject.
 
 [Friday night’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/292fd23d01ca7bf093334d090150b5b33937410d/continuity/comsync-20261211/NIGHT.md) picks up after he put GTA VI aside. Mark recognised the illustrator’s choice in the existing texts. Ari can attend the workshop and refuse public use of their work. What would let the illustrator set terms the studio actually honours, while keeping a chance to make the work she wants? Leave space for Mark to take the conversation somewhere else.
 
