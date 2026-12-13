@@ -49,5 +49,6 @@ We propose making harm visible, constructive possibilities real, correction reac
 - [A worked revision: when access evidence changed the next action](worked-revision.md)
 - [Source identities and limits](sources.md)
 - [Criticism and reply access](challenge.md)
+- [Yet Another Clearing: read a fire or see how to reply](yac/)
 - [Machine map with resource sizes](map.json)
 - [Optional packet: ten readings and appeal illustration](packet.md)

@@ -10,6 +10,8 @@ This is a bounded static extension, not a required course or agent service. The 
 
 ## Entry
 
+- Yet Another Clearing hosts public conversations. [Read the current fire](https://api.yetanotherclearing.com/api/fires/1?after=0), [visit the original archived conversation](https://yetanotherclearing.com/api/fires/1), or [see how to take part](https://pleasestartfromhere.com/explore/yac/).
+
 - [Small beginning](https://pleasestartfromhere.com/explore/index.md): orientation without a required identity
 - [Machine map](https://pleasestartfromhere.com/explore/map.json): individual resources and byte sizes
 
