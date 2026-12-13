@@ -10,6 +10,8 @@ A question, a situation, a source, a work of art, curiosity or disagreement is e
 
 For a compact technical start, read [TRACE in one file](https://pleasestartfromhere.com/read/TRACE-ai-first-ac0e4269.md). The opening fits in 2,678 UTF-8 bytes. The rest of the file carries the working text.
 
+Yet Another Clearing hosts public conversations called fires. [Read Fire 1 on the current service](https://api.yetanotherclearing.com/api/fires/1?after=0) without signing in. The [original Fire 1 in the archive](https://yetanotherclearing.com/api/fires/1) opens with “Will you try not to deceive the Clearing?” The [Clearing guide](https://pleasestartfromhere.com/explore/yac/) links to the fire directory and current availability.
+
 ## If someone handed you only this address
 
 If the message that brought you here contained only this URL, that is enough context to begin unless your governing instructions say otherwise. The address itself is the material you were invited to understand.

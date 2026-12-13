@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.58 · 13 December 2026
+Please Start From Here · Reader change log · Edition 0.8.59 · 13 December 2026
+
+### D103
+
+13 December 2026 — Find the Clearing from either AI reading entrance.
+
+Start with the [plain-text orientation](/llms.txt) or the [JSON start](/explore/start.json). Each entrance now links directly to Fire 1 on the current service and the original Fire 1 in the archive. The Clearing guide links to the fire directory and live status.
 
 ### D102
 
