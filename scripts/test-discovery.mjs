@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 const html=await readFile('out/index.html','utf8');
 const liveYac={
  status:'https://api.yetanotherclearing.com/api/public/status',
@@ -332,20 +333,53 @@ test('reading entrances keep working editions, releases and archived copies dist
  }
 });
 
+test('local working copies and the call case are reachable from the reading entrances', async () => {
+ const site = 'https://pleasestartfromhere.com';
+ const {working_reading_sources: working} = JSON.parse(await readFile('out/manifest.json'));
+ const catalogue = await readFile('out/resources/index.html', 'utf8');
+ const markdown = await readFile('out/resources/index.md', 'utf8');
+ const orientation = await readFile('out/llms.txt', 'utf8');
+ const packet = await readFile('out/packet.md', 'utf8');
+ assert.ok(catalogue.includes('<h1>Read TRACE and Mechanical Ethics</h1>'));
+ assert.ok(markdown.startsWith('# Read TRACE and Mechanical Ethics\n'));
+ const start = JSON.parse(await readFile('out/explore/start.json'));
+ assert.equal(new URL(start.routes.trace_ai_first, site + '/explore/').pathname, working.downloads.ai_first.path);
+ assert.equal(new URL(start.routes.working_catalogue, site + '/explore/').href, site + '/resources/index.md');
+ assert.equal(new URL(start.routes.call_routing, site + '/explore/').href, site + '/resources/#call-routing');
+ assert.deepEqual([working.mechanical_ethics.version, working.trace.version], ['1.2.7', '0.6.8']);
+ assert.deepEqual(Object.keys(working.downloads).sort(), ['ai_first', 'edition_spine', 'me_pdf', 'trace_pdf']);
+ for (const [key, file] of Object.entries(working.downloads)) {
+   const bytes = await readFile('out' + file.path);
+   assert.equal(bytes.length, file.bytes);
+   assert.equal(createHash('sha256').update(bytes).digest('hex'), file.sha256);
+   assert.match(file.source, /\/blob\/[0-9a-f]{40}\//);
+   for (const page of [catalogue, markdown, packet]) assert.ok(page.includes(site + file.path));
+   if (key.endsWith('_pdf')) assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+   else assert.ok(orientation.includes(site + file.path));
+ }
+ assert.ok(html.includes('href="/resources/#call-routing"'));
+ for (const page of [orientation, packet]) assert.ok(page.includes(site + '/resources/#call-routing'));
+ for (const page of [catalogue, markdown]) {
+   for (const url of Object.values(working.call_routing)) assert.ok(page.includes(url));
+ }
+});
+
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.57');
- assert.equal(m.updated,'2026-12-10');
+ assert.equal(m.site_edition,'0.8.58');
+ assert.equal(m.updated,'2026-12-13');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D102\s+13 December 2026/);
+ assert.match(rendered,/<h3 id="d102">D102<\/h3>/);
  assert.match(md,/### D101\s+10 December 2026/);
  assert.match(rendered,/<h3 id="d101">D101<\/h3>/);
  assert.match(md,/### D100\s+6 November 2026/);
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.57/);
- assert.match(rendered,/Edition 0\.8\.57/);
+ assert.match(md,/Edition 0\.8\.58/);
+ assert.match(rendered,/Edition 0\.8\.58/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

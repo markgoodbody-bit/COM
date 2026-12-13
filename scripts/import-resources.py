@@ -284,17 +284,35 @@ def assemble(root, output, previous=None):
     trace_working = working['trace']
     me_released = released['mechanical_ethics']
     trace_released = released['trace']
-    working_html, working_md = edition_section('Working editions', 'working-editions', [
-        ('Mechanical Ethics v' + me_working['version'], [('Markdown', me_working['book']), ('PDF', me_working['pdf'])]),
-        ('TRACE v' + trace_working['version'], [('Markdown', trace_working['book']), ('PDF', trace_working['pdf'])]),
+    downloads = working['downloads']
+    working_books = []
+    for book_title, book, pdf in [('Mechanical Ethics', me_working, 'me_pdf'), ('TRACE', trace_working, 'trace_pdf')]:
+        working_books.append((book_title + ' v' + book['version'], [
+            ('Read PDF here', BASE + downloads[pdf]['path']), ('Read Markdown', book['book']),
+            ('PDF source', book['pdf']), ('Latest repository guide', book['repository_guide']),
+        ]))
+    working_html, working_md = edition_section('Working editions', 'working-editions', working_books)
+    ai_html, ai_md = edition_section('Compact TRACE for AI readers', 'ai-readers', [
+        ('AI-first working draft · 13 December snapshot', [
+            ('Read the single file', BASE + downloads['ai_first']['path']),
+            ('Source revision', downloads['ai_first']['source'])]),
+        ('Edition spine · TRACE v' + trace_working['version'] + ' r001', [
+            ('Read the numbered spine', BASE + downloads['edition_spine']['path']),
+            ('Source revision', downloads['edition_spine']['source'])]),
+    ])
+    case = working['call_routing']
+    case_html, case_md = edition_section('Which route carried the call?', 'call-routing', [
+        ('A test call gets through. Did the repaired group carry it, or did the fallback cover it?', [
+            ('Read the Mechanical Ethics case', case['mechanical_ethics']),
+            ('Follow the TRACE evidence', case['trace']), ('Try the Python replay', case['replay'])]),
     ])
     released_html, released_md = edition_section('Published releases', 'published-releases', [
         ('Mechanical Ethics v' + me_released['version'], [('Read the book', me_released['book']), ('Release receipt', me_released['release_receipt'])]),
         ('TRACE v' + trace_released['version'], [('Read the specification', trace_released['specification'])]),
     ])
     limit = 'The archived training notices cover specified owner-controlled TRACE v0.3.0 and Mechanical Ethics v0.7.0 material.'
-    text = '# ' + title + '\n' + working_md + released_md + '\n## Archive\n'
-    body = '<h1>' + title + '</h1>' + working_html + released_html + '<h2 id="archive">Archive</h2>'
+    text = '# ' + title + '\n' + working_md + ai_md + case_md + released_md + '\n## Archive\n'
+    body = '<h1>' + title + '</h1>' + working_html + ai_html + case_html + released_html + '<h2 id="archive">Archive</h2>'
     body += '<p><a href="/read/trace-spine.html">TRACE v0.4.0 HTML</a> · <a href="/read/me-book.html">Mechanical Ethics v0.8.0 HTML</a> · <a href="/read/start.html">Start</a> · <a href="/read/orientation.html">Orientation</a></p>'
     text += '\n[TRACE v0.4.0 HTML](' + BASE + '/read/trace-spine.html) · [Mechanical Ethics v0.8.0 HTML](' + BASE + '/read/me-book.html) · [Start](' + BASE + '/read/start.html) · [Orientation](' + BASE + '/read/orientation.html)\n'
     archived = {'trace': 'TRACE v0.4.0 files', 'mechanical-ethics': 'Mechanical Ethics v0.8.0 files'}

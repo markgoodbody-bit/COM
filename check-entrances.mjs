@@ -8,7 +8,7 @@ const start=JSON.parse(await readFile('public/explore/start.json','utf8'));
 const manifest=JSON.parse(await readFile('public/manifest.json','utf8'));
 assert.equal(manifest.current_released_sources.mechanical_ethics.book,start.routes.mechanical_ethics);
 assert.equal(manifest.current_released_sources.trace.specification,start.routes.trace);
-assert.equal(manifest.current_released_sources.as_of,'2026-11-06');
+assert.equal(manifest.current_released_sources.as_of,'2026-12-13');
 assert.match(page,/historical local edition/);
 const explore=JSON.parse(await readFile('public/explore/sources.json','utf8')).sources;
 const commitOf=url=>url.match(/\/blob\/([0-9a-f]{40})\//)[1];

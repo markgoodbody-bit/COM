@@ -16,10 +16,11 @@ import { writeReadingRooms } from './change-room.mjs';
 import { writeHumanMap } from './human-map.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
-assertRevisionDate(JSON.parse(await readFile(path.join(root, 'public/manifest.json'))), await readFile(path.join(root, 'public/changes.md'), 'utf8'));
+const sourceManifest = JSON.parse(await readFile(path.join(root, 'public/manifest.json'), 'utf8'));
+assertRevisionDate(sourceManifest, await readFile(path.join(root, 'public/changes.md'), 'utf8'));
 await verifyWorks(path.join(root, 'public'));
 // Discussion is an accepted editorial source, not a submission or live inbox.
-const discussionPins = JSON.parse(await readFile(path.join(root, 'public/manifest.json'), 'utf8')).provenance.discussion;
+const discussionPins = sourceManifest.provenance.discussion;
 const discussionFiles = [];
 for (const [name, key] of [['index.md', 'markdown_sha256'], ['index.html', 'html_sha256']]) {
   const bytes = await readFile(path.join(root, 'public/discussion', name));
@@ -114,6 +115,18 @@ await copyExplore();
 await writeHumanMap(path.join(root, 'public'), path.join(root, 'out'));
 await mkdir(path.join(root, 'out/discussion'), { recursive: true });
 for (const [name, bytes] of discussionFiles) await writeFile(path.join(root, 'out/discussion', name), bytes);
+await mkdir(path.join(root, 'out/read'), { recursive: true });
+for (const file of Object.values(sourceManifest.working_reading_sources.downloads)) {
+  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path)) {
+    throw new Error('Unexpected reading file path: ' + file.path);
+  }
+  const relative = file.path.slice(1);
+  const bytes = await readFile(path.join(root, 'public', relative));
+  if (bytes.length !== file.bytes || createHash('sha256').update(bytes).digest('hex') !== file.sha256) {
+    throw new Error('Reading copy differs from its source: ' + relative);
+  }
+  await writeFile(path.join(root, 'out', relative), bytes);
+}
 await writeViews(path.join(root, 'public'), path.join(root, 'out'));
 // Reviewed reader history is separately pinned; preserve its exact source bytes.
 for (const name of ['changes.md', 'changes.html']) {

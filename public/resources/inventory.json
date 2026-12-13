@@ -445,13 +445,13 @@
     },
     {
       "path": "index.md",
-      "bytes": 6726,
-      "sha256": "a138a9058c6194ff6685381bfce9d3032c685b3d79a03b77d17e4460caf18fe4"
+      "bytes": 8298,
+      "sha256": "8722af15cb9754a9ddf73f94af4046deba27200936b512c46b93c581db7537a7"
     },
     {
       "path": "index.html",
-      "bytes": 7020,
-      "sha256": "23f0f67f0fbd5aed92dfc97fe4778b5f320fc01315dfac0cd4d0f05f993c2d50"
+      "bytes": 8887,
+      "sha256": "5a0e6300a517cd0d760298b70147168aa3147a592734ca2dd0390f28ecb4bd1d"
     }
   ],
   "snapshot_files": [

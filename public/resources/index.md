@@ -2,8 +2,17 @@
 
 ## Working editions
 
-- Mechanical Ethics v1.2.6 · [Markdown](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.md) · [PDF](https://github.com/markgoodbody-bit/mechanical-ethics/blob/34e53ce2376d4d049efa38f46d079db43e8d0c50/working-editions/v1.2.6/ME-1.2.6.pdf)
-- TRACE v0.6.7 · [Markdown](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.md) · [PDF](https://github.com/markgoodbody-bit/TRACE/blob/cce754cf1ee5fee8a2c6f8970a1a2c424179c95b/editions/0.6.7/TRACE-0.6.7.pdf)
+- Mechanical Ethics v1.2.7 · [Read PDF here](https://pleasestartfromhere.com/read/ME-1.2.7.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [PDF source](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Latest repository guide](https://github.com/markgoodbody-bit/mechanical-ethics#read-mechanical-ethics)
+- TRACE v0.6.8 · [Read PDF here](https://pleasestartfromhere.com/read/TRACE-0.6.8.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF source](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Latest repository guide](https://github.com/markgoodbody-bit/TRACE#read-trace)
+
+## Compact TRACE for AI readers
+
+- AI-first working draft · 13 December snapshot · [Read the single file](https://pleasestartfromhere.com/read/TRACE-ai-first-ac0e4269.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/ac0e42695fd6a7e9ddfe98404e54e9b3fac22e35/working/ai-first/TRACE.md)
+- Edition spine · TRACE v0.6.8 r001 · [Read the numbered spine](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r001.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md)
+
+## Which route carried the call?
+
+- A test call gets through. Did the repaired group carry it, or did the fallback cover it? · [Read the Mechanical Ethics case](https://github.com/markgoodbody-bit/mechanical-ethics/blob/78915a048fca7d2581527a7cdfc03a4f909df161/casebook/09-which-route-carried-the-call.md) · [Follow the TRACE evidence](https://github.com/markgoodbody-bit/TRACE/blob/25577023ddf6efe23a43160d6baeeca66d79a4f3/examples/call-routing/README.md) · [Try the Python replay](https://github.com/markgoodbody-bit/TRACE/blob/25577023ddf6efe23a43160d6baeeca66d79a4f3/examples/call-routing/call_group_paths.py)
 
 ## Published releases
 
