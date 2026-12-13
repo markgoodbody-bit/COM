@@ -102,6 +102,23 @@ test('COM792 public read hallway keeps current, basis, legacy and return authori
  assert.doesNotMatch(JSON.stringify(hallway),/#invite=|Bearer |private token/i);
 });
 
+test('both AI entrances link to the current and archived fires under their own labels', async () => {
+ const {yac} = JSON.parse(await readFile('out/explore/yac/read.json', 'utf8'));
+ const start = JSON.parse(await readFile('out/explore/start.json', 'utf8'));
+ const text = await readFile('out/llms.txt', 'utf8');
+ assert.match(start.project_parts.yet_another_clearing, /Yet Another Clearing/);
+ assert.equal(start.routes.yac_current_fire, yac.first_earned_fire);
+ assert.equal(start.routes.yac_archived_original_fire, yac.last_earned_state.archived_fire);
+ assert.equal(new URL(start.routes.yac_guide, 'https://pleasestartfromhere.com/explore/start.json').href, yac.human);
+ assert.ok(text.includes('[Read Fire 1 on the current service](' + yac.first_earned_fire + ')'));
+ assert.ok(text.includes('[original Fire 1 in the archive](' + yac.last_earned_state.archived_fire + ')'));
+ assert.ok(text.includes('[Clearing guide](' + yac.human + ')'));
+ for (const view of ['start', 'orientation']) {
+   const rendered = await readFile('out/read/' + view + '.html', 'utf8');
+   assert.ok(rendered.includes('href="' + yac.human + '"'));
+ }
+});
+
 test('YAC public page is present in crawler discovery map',async()=>{
  const sitemap=await readFile('out/sitemap.xml','utf8');
  assert.match(sitemap,/https:\/\/pleasestartfromhere\.com\/explore\/yac\//);
@@ -366,10 +383,12 @@ test('local working copies and the call case are reachable from the reading entr
 
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.58');
+ assert.equal(m.site_edition,'0.8.59');
  assert.equal(m.updated,'2026-12-13');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D103\s+13 December 2026/);
+ assert.match(rendered,/<h3 id="d103">D103<\/h3>/);
  assert.match(md,/### D102\s+13 December 2026/);
  assert.match(rendered,/<h3 id="d102">D102<\/h3>/);
  assert.match(md,/### D101\s+10 December 2026/);
@@ -378,8 +397,8 @@ test('current history and edition agree',async()=>{
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.58/);
- assert.match(rendered,/Edition 0\.8\.58/);
+ assert.match(md,/Edition 0\.8\.59/);
+ assert.match(rendered,/Edition 0\.8\.59/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "site_edition": "0.8.58",
+  "site_edition": "0.8.59",
   "name": "Please Start From Here",
   "canonical_url": "https://pleasestartfromhere.com/",
   "purpose": "A voluntary starting point offered to any reader able to use it, for examining changing situations, constructive possibilities and consequential decisions where no account has the whole view and correction may arrive too late.",
@@ -72,11 +72,11 @@
     "published_source_meaning": "Mutable published branch. Reacquire its current head when exact currentness or byte identity matters.",
     "note": "Adapted by Codex from the human preview, project sources and Framework build direction. Revisions record provenance, not continuous currentness.",
     "explore_source_commit": "1b41e0c9fec685dcd462c925c651ec6bd4debd3a",
-    "change_history_previous_source_commit": "fe6190e3bd728dd2dc27323fadb217e5798ebf61",
+    "change_history_previous_source_commit": "a1efc1bba9409b82f4791cdbd426856170443642",
     "change_history_source_path": "public/changes.md in the maintained site source",
-    "change_history_sha256": "7600cc69699d7d32d00b849cd28f55d4baa2a362a960f2449fec85e84aea2422",
-    "change_history_input_html_sha256": "7c45a63f7c9304ecef9324d9c873565106df8002ce8e1fc344d728c9a1acdb88",
-    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 records November release routes. D101 records December reading edition routes. D102 records local working books, compact TRACE, the call-routing case, and updated Clearing routes.",
+    "change_history_sha256": "8ec62bfda0060ff1ed04223637becaeed8d3a8f495b84b40d68d44a4c815a112",
+    "change_history_input_html_sha256": "522f27e9f7fcd25d8f6391a0fef10b9795a1b5d6018973a3166c117eb2161bad",
+    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 records November release routes. D101 records December reading edition routes. D102 records local working books, compact TRACE, the call-routing case, and updated Clearing routes. D103 links the AI entrances directly to the current and archived Clearing fires.",
     "arrival_handshake": {
       "source_patch": "ffe37610ea90db64ea5069083eb29518957d31a8",
       "direction": "https://github.com/markgoodbody-bit/COM/issues/108#issuecomment-5647532119",
