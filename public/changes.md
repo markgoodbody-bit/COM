@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.61 · 13 December 2026
+Please Start From Here · Reader change log · Edition 0.8.62 · 13 December 2026
+
+### D106
+
+13 December 2026 — TRACE starts at the next decision.
+
+The short AI-first file and the numbered 0.6.8 spine r003 work from the moment a person can choose. Follow a private workshop offer in the short file or a timed recording session in the numbered spine. [Resources](/resources/)
 
 ### D105
 
