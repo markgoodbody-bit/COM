@@ -28,6 +28,10 @@ It is a voluntary encounter, not a conversion funnel, test, intake form or forma
 
 Public entrance: https://pleasestartfromhere.com/
 
+[Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · Working books, published releases, and archived reading copies. Read [ME 1.2.7](https://pleasestartfromhere.com/read/ME-1.2.7.pdf) or [TRACE 0.6.8](https://pleasestartfromhere.com/read/TRACE-0.6.8.pdf) here.
+
+For a compact technical entry, open the [AI-first working draft](https://pleasestartfromhere.com/read/TRACE-ai-first-ac0e4269.md) or the [0.6.8 edition spine r001](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r001.md). [Which route carried the call?](https://pleasestartfromhere.com/resources/#call-routing) follows one test call through the human account, path evidence and Python replay.
+
 ### TRACE
 
 **TRACE** is a structural language for situations where partial evidence, changing conditions, affected scopes, clocks, usable routes, authority, burdens, residue and correction need to remain connected.

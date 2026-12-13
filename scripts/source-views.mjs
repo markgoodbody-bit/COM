@@ -4,10 +4,10 @@ import path from 'node:path';
 import { SITE_EDITION } from './site-edition.mjs';
 const ORIGIN = 'https://pleasestartfromhere.com';
 export const VIEWS = [
-  { output: 'read/start.html', source: 'explore/start.json', title: 'Start: complete JSON source text', edition: 'Site Preview 0.8.25, worked relationship route (D066); not validation', sha256: 'ff2cbb54276aebd6ba93056ebf1235ca939179324db7eee55a29afda0385fb67' },
-  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.29, THR four-record currentness (D072); not validation', sha256: '09f3681e25172b8a3c7e3c5b9f0bdc3c36674198886e6e2b3b68c142ff53f426' },
-  { output: 'read/trace-spine.html', source: 'resources/trace/TRACE-SPINE.md', title: 'TRACE compact spine: complete Markdown source text', edition: 'TRACE v0.4.0 released compact baseline, source 6c68fae8cbc51d0ef1e77a18e220ceb7a1207025; local release sync, not validation', sha256: 'add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d' },
-  { output: 'read/me-book.html', source: 'resources/mechanical-ethics/MECHANICAL_ETHICS.md', title: 'Mechanical Ethics: complete Markdown source text', edition: 'Mechanical Ethics v0.8.0 released baseline, source e2ef746e931161cb70ac46a4eaa122442134e86b; local release sync, not validation', sha256: 'e3267c3e41e7fdfb44c9a9279250a1a7a38d5b9c389a594fef40cfea75fdbe76' },
+  { output: 'read/start.html', source: 'explore/start.json', title: 'Start: complete JSON source text', edition: 'Site Preview 0.8.58 (D102), working books and case routes', sha256: '8bdbd079b201f59c88e6b61fe0dc3d048dbef52eaaf6e853179e2fe6931270d0' },
+  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.58 (D102)', sha256: '7b2f53dda0437fed085fd669a0fe850d4caa45c4c29157bb1887d2332a809ebd' },
+  { output: 'read/trace-spine.html', source: 'resources/trace/TRACE-SPINE.md', title: 'TRACE compact spine: complete Markdown source text', edition: 'Archived TRACE v0.4.0 compact baseline, source 6c68fae8cbc51d0ef1e77a18e220ceb7a1207025', sha256: 'add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d' },
+  { output: 'read/me-book.html', source: 'resources/mechanical-ethics/MECHANICAL_ETHICS.md', title: 'Mechanical Ethics: complete Markdown source text', edition: 'Archived Mechanical Ethics v0.8.0, source e2ef746e931161cb70ac46a4eaa122442134e86b', sha256: 'e3267c3e41e7fdfb44c9a9279250a1a7a38d5b9c389a594fef40cfea75fdbe76' },
 ];
 export const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 export function escapeText(text) {
@@ -31,8 +31,8 @@ export function renderSource(view, bytes, links) {
   if (digest(bytes) !== view.sha256) throw Error('Source changed: ' + view.source);
   const raw = ORIGIN + '/' + view.source;
   const notice = {
-    'resources/trace/TRACE-SPINE.md': 'https://github.com/markgoodbody-bit/TRACE/blob/main/README.md#review-history-and-licence',
-    'resources/mechanical-ethics/MECHANICAL_ETHICS.md': 'https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/README.md#review-history-and-licence',
+    'resources/trace/TRACE-SPINE.md': 'https://github.com/markgoodbody-bit/TRACE/blob/main/README.md#limits-and-rights',
+    'resources/mechanical-ethics/MECHANICAL_ETHICS.md': 'https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/README.md#release-integrity-and-rights',
   }[view.source];
   const noticeLink = notice ? '<p>Repository notice: <a href="' + notice + '">Review, history and licence</a>.</p>' : '';
   const nav = links.map(([label, url]) => '<li><a href="' + escapeText(url) + '">' + escapeText(label) + '</a></li>').join('');

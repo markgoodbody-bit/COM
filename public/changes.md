@@ -1,6 +1,24 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.56 · 6 November 2026
+Please Start From Here · Reader change log · Edition 0.8.58 · 13 December 2026
+
+### D102
+
+13 December 2026 — Read the working books here and follow one call through both.
+
+The catalogue offers the full Mechanical Ethics 1.2.7 and TRACE 0.6.8 PDFs on this site. Each links back to its manuscript and source revision. The AI reading route offers a single-file working draft and the numbered TRACE 0.6.8 spine r001. The manifest records the source, length and SHA-256 hash of all four local copies.
+
+The call-routing case asks how an engineer could tell whether the repaired group carried a test call when a fallback can also answer. The catalogue links the human account, the TRACE evidence and a Python replay. The Clearing entrance points readers to its public status and conversation routes.
+
+Publication of this site edition is recorded separately. The formal book releases are Mechanical Ethics 1.0.0 and TRACE 0.5.0.
+
+### D101
+
+10 December 2026 — Add the working editions of Mechanical Ethics and TRACE.
+
+The reading catalogue links to the source revisions for Mechanical Ethics v1.2.6 and TRACE v0.6.7 in Markdown and PDF. Mechanical Ethics v1.0.0 and TRACE v0.5.0 are listed as the published releases. The local v0.8.0 and v0.4.0 reading files retain their original paths and bytes in the archive.
+
+The homepage, orientation and project packet link to the catalogue. This entry records the prepared site edition. Public delivery is verified separately.
 
 ### D100
 

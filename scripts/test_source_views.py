@@ -60,8 +60,8 @@ class SourceViewTests(unittest.TestCase):
             self.assertFalse(set(parser.tags) & {'script', 'iframe', 'form', 'object', 'embed'})
             self.assertEqual(parser.ids.count('source-text'), 1)
             notices = {
-                'read/trace-spine.html': 'https://github.com/markgoodbody-bit/TRACE/blob/main/README.md#review-history-and-licence',
-                'read/me-book.html': 'https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/README.md#review-history-and-licence',
+                'read/trace-spine.html': 'https://github.com/markgoodbody-bit/TRACE/blob/main/README.md#limits-and-rights',
+                'read/me-book.html': 'https://github.com/markgoodbody-bit/mechanical-ethics/blob/main/README.md#release-integrity-and-rights',
             }
             expected_notice = notices.get(view['output'])
             external = [href for href in parser.links if urlsplit(href).netloc == 'github.com']

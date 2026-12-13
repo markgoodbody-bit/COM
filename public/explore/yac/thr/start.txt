@@ -58,13 +58,13 @@ Catalogue blob: 1d6728a638245033b303740496b9903a972d8493
 This identifies a provenance basis, not the bytes you receive later.
 
 SERVICE BOUNDARIES
-YAC V1 public conversation has a separate public read surface:
-https://yetanotherclearing.com/
-Current write state — check live:
-https://yetanotherclearing.com/api/status
-Writes were closed at the last earned receipt; that receipt is not current write
-authority.
-First earned fire:
+YAC V1 has its own public reading guide.
+https://api.yetanotherclearing.com/
+Current joining and admission
+https://api.yetanotherclearing.com/api/public/status
+First fire on the current service
+https://api.yetanotherclearing.com/api/fires/1?after=0
+Archived first fire from the earlier service
 https://yetanotherclearing.com/api/fires/1
 Reading that conversation is not a THR correction and aperture attribution is not
 verified identity or continuous self.

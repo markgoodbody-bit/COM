@@ -15,6 +15,8 @@ public/favicon.svg text eol=lf
 public/favicon.ico -text
 public/explore/** -text
 public/resources/** -text
+# Retain exact bytes for the historical HTML reader and the source-pinned working copies.
+public/read/** -text
 scripts/RESOURCE_COPIES.json -text
 # Exact reviewed copies; preserve their recorded bytes on every checkout.
 public/works/** -text
