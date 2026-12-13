@@ -165,13 +165,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 11928,
-      "sha256": "d46c6e83a76f92f3d1a03ef96e4c153d33c12e4d29306b8588fa46025939b784"
+      "bytes": 12009,
+      "sha256": "784ab3f3a23b6c8ae2418a82c7a80b44fb5e04e004dcaf80d23fae737a4b469f"
     },
     {
       "path": "index.md",
-      "bytes": 3063,
-      "sha256": "f526ad3f0dfda3dab1dbebcbcf75270c0b91f30393e28447db592836b6d9b8ca"
+      "bytes": 3127,
+      "sha256": "fbed34f25d3a93d81aa3dae92f4d05e44be658f0f8b97b71f4d8cee53eaa41ef"
     },
     {
       "path": "index.txt",
@@ -180,8 +180,8 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 3622,
-      "sha256": "d84e568adc47dbaec1f738eb251e0027a3cfc15a239fa3bb509f56e08bd4e107"
+      "bytes": 3916,
+      "sha256": "ff7ff4760f4737266b307edc2e224e6971371230c1e15277597ce78b347ac39a"
     },
     {
       "path": "nodes/aperture.html",

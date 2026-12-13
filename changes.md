@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.59 · 13 December 2026
+Please Start From Here · Reader change log · Edition 0.8.60 · 13 December 2026
+
+### D104
+
+13 December 2026 — Read the current fire or the original exchange from the homepage.
+
+The homepage and Explore guide now link to both conversations. The Clearing guide describes direct API replies, checking a receipt and withdrawal alongside the option to pass a reply through someone you trust. The sitemap includes the text and JSON entrances. [Clearing guide](/explore/yac/)
 
 ### D103
 
