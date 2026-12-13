@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "site_edition": "0.8.60",
+  "site_edition": "0.8.61",
   "name": "Please Start From Here",
   "canonical_url": "https://pleasestartfromhere.com/",
   "purpose": "A voluntary starting point offered to any reader able to use it, for examining changing situations, constructive possibilities and consequential decisions where no account has the whole view and correction may arrive too late.",
@@ -76,11 +76,11 @@
     "published_source_meaning": "Mutable published branch. Reacquire its current head when exact currentness or byte identity matters.",
     "note": "Adapted by Codex from the human preview, project sources and Framework build direction. Revisions record provenance, not continuous currentness.",
     "explore_source_commit": "1b41e0c9fec685dcd462c925c651ec6bd4debd3a",
-    "change_history_previous_source_commit": "0b683657398d358b07a128126e9426a66cfc2d0e",
+    "change_history_previous_source_commit": "65ae37ff89045c9f0979d8eec12c42e6acb9d468",
     "change_history_source_path": "public/changes.md in the maintained site source",
-    "change_history_sha256": "e31ff2baf49a4f7b4b6213fda86fae9083dcbd7406e067ab8c0c1ece61d366a9",
-    "change_history_input_html_sha256": "57b5c43d30de537941b73f6d89e8665dd8be5243cd112c0549bdfe364d7f2958",
-    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 records November release routes. D101 records December reading edition routes. D102 records local working books, compact TRACE, the call-routing case, and updated Clearing routes. D103 links the AI entrances directly to the current and archived Clearing fires. D104 connects the homepage and Explore to the fires and documents direct API replies in the Clearing guide.",
+    "change_history_sha256": "3911fedfe2eb97426f87952d48eeeb8dcd0daf39b441e5cc6d9a47c4445bde7f",
+    "change_history_input_html_sha256": "466847d1181d4737de415e945807f63d902d4db0168b8d0fdb09d6d6e949f636",
+    "change_history_addendum_note": "D016 through D038 and D045-D098 are manually paired Markdown/HTML entries; D045 records the D044 withdrawal of D039-D043. Earlier generator identity applies to the preserved older entries. D100 records November release routes. D101 records December reading edition routes. D102 records local working books, compact TRACE, the call-routing case, and updated Clearing routes. D103 links the AI entrances directly to the current and archived Clearing fires. D104 connects the homepage and Explore to the fires and documents direct API replies in the Clearing guide. D105 serves TRACE 0.6.8 AI spine r002 from the resource catalogue.",
     "arrival_handshake": {
       "source_patch": "ffe37610ea90db64ea5069083eb29518957d31a8",
       "direction": "https://github.com/markgoodbody-bit/COM/issues/108#issuecomment-5647532119",
@@ -89,7 +89,7 @@
     "first_contact_design_commit": "2f986c315370c4233f02180cc6fab5d6f30afb2f",
     "change_history_generator_commit": "e63d4fa7c2f6533366ee80f55726cd9ac85e962b",
     "resource_copy_input_commit": "5f95b3705ac89de34e3a5827fc07484518786c26",
-    "resource_inventory_sha256": "650d6e428902ab0a0e2286f46aabacb1ef3fdb38cff9443833e5bfe57cfff89e",
+    "resource_inventory_sha256": "6d72460b4bce6aa2817eb744aeb1a5478f18332c953b7c87a9a7b44eff3925d5",
     "worked_revision_source_commit": "730ece48c96fae27d66c797c2fc8fe96a61e8d39",
     "worked_revision_source_path": "door-prototypes/perspective-walk-20260908/WORKED_REVISION.md",
     "explore_source_path": "door-prototypes/perspective-walk-20260908/",
@@ -238,8 +238,8 @@
         "output": "read/orientation.html",
         "source": "llms.txt",
         "title": "Orientation: complete text source",
-        "edition": "Site Preview 0.8.59 (D103)",
-        "sha256": "88812ba9e6e08ba9b9bdd42c09cd3c50edb87e687dbcf51526cda909401677ad"
+        "edition": "Site Preview 0.8.61 (D105)",
+        "sha256": "9ec02f4e497779ef8d02f0b156abd3bfc44da9b29ede8f443781ba6c9f7dc61e"
       },
       {
         "output": "read/trace-spine.html",
@@ -332,7 +332,7 @@
       "graph_sha256": "db9f7eeba8d1c17c89b1cec7228b4a17fbd49ec20be95ca8d4773bde0a55f04e",
       "scope": "Ten existing reading presentations; Futures composes its existing Shen Zhou art entrance with the reading room. Existing accounts and graph; non-generic standing is visible from the source kind field. No new semantics, art selection or measured reader benefit. Raw sources remain directly reachable."
     },
-    "change_history_html_sha256": "c7d9d76bfeac666cad95d7d26eadcbc6ddcf79bc9df3c562f33cc70d9f11885b",
+    "change_history_html_sha256": "0d2d82699e3aa363768bbb344d47fa7c52164f69997fb08c9fe53f85e6880aa9",
     "presentation": {
       "direction": "https://github.com/markgoodbody-bit/COM/issues/108#issuecomment-5586692116",
       "stylesheet": "/style.css",
@@ -408,16 +408,25 @@
         "sha256": "04bb1ea4a2ff6b671cf712bcf60cc2ae1ea6bdf6999497089f96b1d9864caa5a"
       },
       "edition_spine": {
-        "path": "/read/TRACE-0.6.8-AI-SPINE-r001.md",
-        "source": "https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md",
-        "bytes": 153256,
-        "sha256": "70799303823375aeda418bc97f55ec2ee7278511992ab61625ca6fa6cbc2ee92"
+        "path": "/read/TRACE-0.6.8-AI-SPINE-r002.md",
+        "source": "https://github.com/markgoodbody-bit/TRACE/blob/226f6c8382cfccbba90139ddeaf4ebbe145fc543/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r002.md",
+        "bytes": 156177,
+        "sha256": "3256dbffbbcaa92e851fa35f921a59c41b615651cd9eeae9fbf778a87b310296",
+        "revision": "r002"
       }
     },
     "call_routing": {
       "mechanical_ethics": "https://github.com/markgoodbody-bit/mechanical-ethics/blob/78915a048fca7d2581527a7cdfc03a4f909df161/casebook/09-which-route-carried-the-call.md",
       "trace": "https://github.com/markgoodbody-bit/TRACE/blob/25577023ddf6efe23a43160d6baeeca66d79a4f3/examples/call-routing/README.md",
       "replay": "https://github.com/markgoodbody-bit/TRACE/blob/25577023ddf6efe23a43160d6baeeca66d79a4f3/examples/call-routing/call_group_paths.py"
-    }
+    },
+    "previous_downloads": [
+      {
+        "path": "/read/TRACE-0.6.8-AI-SPINE-r001.md",
+        "source": "https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md",
+        "bytes": 153256,
+        "sha256": "70799303823375aeda418bc97f55ec2ee7278511992ab61625ca6fa6cbc2ee92"
+      }
+    ]
   }
 }

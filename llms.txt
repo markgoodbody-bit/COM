@@ -54,7 +54,7 @@ This file follows an emerging llms.txt convention, not a ratified standard or a 
 The current released sources are [TRACE v0.5.0](https://github.com/markgoodbody-bit/TRACE/blob/2312e5fa0535d25e8cafa0e7ee5d43564449d2a2/TRACE-v0.5.md) and [Mechanical Ethics v1.0.0](https://github.com/markgoodbody-bit/mechanical-ethics/blob/e97a2aa97360c39d10857fdbf82d058ac77099aa/working-editions/v1.0/ME10_DEV4R_CORR2_Source_Preserved_Master.md). The [ME release receipt](https://github.com/markgoodbody-bit/mechanical-ethics/blob/e97a2aa97360c39d10857fdbf82d058ac77099aa/RELEASE_v1.0.0.md) supersedes the preserved manuscript’s earlier draft labels.
 
 - [Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · ME 1.2.7 and TRACE 0.6.8 in Markdown and PDF, published releases, and archived copies.
-- [TRACE 0.6.8 edition spine r001](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r001.md) · The numbered spine for this edition.
+- [TRACE 0.6.8 edition spine r002](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r002.md) · The numbered spine for this edition.
 - [Which route carried the call?](https://pleasestartfromhere.com/resources/#call-routing) · A synthetic handover case with a human account, technical evidence and a Python replay.
 
 Local TRACE v0.4.0 and Mechanical Ethics v0.8.0 copies below are historical snapshots, not the current releases.
