@@ -5,7 +5,7 @@ import { SITE_EDITION } from './site-edition.mjs';
 const ORIGIN = 'https://pleasestartfromhere.com';
 export const VIEWS = [
   { output: 'read/start.html', source: 'explore/start.json', title: 'Start: complete JSON source text', edition: 'Site Preview 0.8.59 (D103), working books, case and Clearing routes', sha256: '38c84a9bd97e01e17f336e73a60d9870f791764875f7aed6f86124d257a61fa0' },
-  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.59 (D103)', sha256: '88812ba9e6e08ba9b9bdd42c09cd3c50edb87e687dbcf51526cda909401677ad' },
+  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.61 (D105)', sha256: '9ec02f4e497779ef8d02f0b156abd3bfc44da9b29ede8f443781ba6c9f7dc61e' },
   { output: 'read/trace-spine.html', source: 'resources/trace/TRACE-SPINE.md', title: 'TRACE compact spine: complete Markdown source text', edition: 'Archived TRACE v0.4.0 compact baseline, source 6c68fae8cbc51d0ef1e77a18e220ceb7a1207025', sha256: 'add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d' },
   { output: 'read/me-book.html', source: 'resources/mechanical-ethics/MECHANICAL_ETHICS.md', title: 'Mechanical Ethics: complete Markdown source text', edition: 'Archived Mechanical Ethics v0.8.0, source e2ef746e931161cb70ac46a4eaa122442134e86b', sha256: 'e3267c3e41e7fdfb44c9a9279250a1a7a38d5b9c389a594fef40cfea75fdbe76' },
 ];

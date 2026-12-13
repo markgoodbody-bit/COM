@@ -3,7 +3,7 @@ import { readFile, readdir, lstat, mkdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 
-export const INVENTORY_SHA256 = '650d6e428902ab0a0e2286f46aabacb1ef3fdb38cff9443833e5bfe57cfff89e';
+export const INVENTORY_SHA256 = '6d72460b4bce6aa2817eb744aeb1a5478f18332c953b7c87a9a7b44eff3925d5';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 function safe(relative) {
   if (!/^[a-zA-Z0-9._/-]+$/.test(relative) || relative.split('/').some(p => ['', '.', '..'].includes(p))) throw new Error('Unsafe resource path');

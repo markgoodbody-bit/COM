@@ -398,6 +398,15 @@ test('local working copies and the call case are reachable from the reading entr
    if (key.endsWith('_pdf')) assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
    else assert.ok(orientation.includes(site + file.path));
  }
+ const spine = working.downloads.edition_spine;
+ for (const page of [catalogue, markdown]) {
+   assert.ok(page.includes('Edition spine · TRACE v' + working.trace.version + ' ' + spine.revision));
+ }
+ const previous = working.previous_downloads.find(file => file.path.endsWith('TRACE-0.6.8-AI-SPINE-r001.md'));
+ assert.ok(previous);
+ const archived = await readFile('out' + previous.path);
+ assert.equal(archived.length, previous.bytes);
+ assert.equal(createHash('sha256').update(archived).digest('hex'), previous.sha256);
  assert.ok(html.includes('href="/resources/#call-routing"'));
  for (const page of [orientation, packet]) assert.ok(page.includes(site + '/resources/#call-routing'));
  for (const page of [catalogue, markdown]) {
@@ -407,10 +416,12 @@ test('local working copies and the call case are reachable from the reading entr
 
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.60');
+ assert.equal(m.site_edition,'0.8.61');
  assert.equal(m.updated,'2026-12-13');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D105\s+13 December 2026/);
+ assert.match(rendered,/<h3 id="d105">D105<\/h3>/);
  assert.match(md,/### D104\s+13 December 2026/);
  assert.match(rendered,/<h3 id="d104">D104<\/h3>/);
  assert.match(md,/### D103\s+13 December 2026/);
@@ -423,8 +434,8 @@ test('current history and edition agree',async()=>{
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.60/);
- assert.match(rendered,/Edition 0\.8\.60/);
+ assert.match(md,/Edition 0\.8\.61/);
+ assert.match(rendered,/Edition 0\.8\.61/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

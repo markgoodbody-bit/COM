@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.60 · 13 December 2026
+Please Start From Here · Reader change log · Edition 0.8.61 · 13 December 2026
+
+### D105
+
+13 December 2026 — Read the revised TRACE 0.6.8 AI spine.
+
+Revision r002 carries a person’s original aim through a change of plan, names what a record can miss and gives a reader a test for conflicting premises. The worked edition and its source are linked in Resources. [Resources](/resources/)
 
 ### D104
 

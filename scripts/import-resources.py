@@ -296,7 +296,7 @@ def assemble(root, output, previous=None):
         ('AI-first working draft · 13 December snapshot', [
             ('Read the single file', BASE + downloads['ai_first']['path']),
             ('Source revision', downloads['ai_first']['source'])]),
-        ('Edition spine · TRACE v' + trace_working['version'] + ' r001', [
+        ('Edition spine · TRACE v' + trace_working['version'] + ' ' + downloads['edition_spine']['revision'], [
             ('Read the numbered spine', BASE + downloads['edition_spine']['path']),
             ('Source revision', downloads['edition_spine']['source'])]),
     ])

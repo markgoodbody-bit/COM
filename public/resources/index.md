@@ -8,7 +8,7 @@
 ## Compact TRACE for AI readers
 
 - AI-first working draft · 13 December snapshot · [Read the single file](https://pleasestartfromhere.com/read/TRACE-ai-first-ac0e4269.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/ac0e42695fd6a7e9ddfe98404e54e9b3fac22e35/working/ai-first/TRACE.md)
-- Edition spine · TRACE v0.6.8 r001 · [Read the numbered spine](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r001.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r001.md)
+- Edition spine · TRACE v0.6.8 r002 · [Read the numbered spine](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r002.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/226f6c8382cfccbba90139ddeaf4ebbe145fc543/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r002.md)
 
 ## Which route carried the call?
 
