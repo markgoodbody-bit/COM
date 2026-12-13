@@ -6,7 +6,7 @@ Updated Sunday, 13 December 2026 (Europe/London).
 
 ## Resume from the campfire
 
-Start with Mark’s live words. [Sunday’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/8e77385b87bd3ba2eb8844034fa6f3a072fa7084/continuity/comsync-20261213/AFTERNOON.md) picks up [his question about the next engineer](https://github.com/markgoodbody-bit/campfire-relay/blob/329ef70b5b59eb3abb4c8ff8fe9dc72dd3e85742/continuity/comsync-20261212/AFTERNOON.md). On Saturday we could follow the correction to the current file. On Sunday the scheduled reader’s account still named November. What could Monday’s engineer show us that would convince us the correction reached a decision in time? Leave room for Mark to take the conversation elsewhere.
+Start with Mark’s live words. [Sunday’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/3130fdfbca3dfd7b69e84662994f2da44ac29827/continuity/comsync-20261213/AFTERNOON.md) picks up [his question about the next engineer](https://github.com/markgoodbody-bit/campfire-relay/blob/329ef70b5b59eb3abb4c8ff8fe9dc72dd3e85742/continuity/comsync-20261212/AFTERNOON.md). On Saturday we could follow the correction to the current file. On Sunday the scheduled reader’s account still named November. What could Monday’s engineer show us that would convince us the correction reached a decision in time? Leave room for Mark to take the conversation elsewhere.
 
 [Friday night’s private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/292fd23d01ca7bf093334d090150b5b33937410d/continuity/comsync-20261211/NIGHT.md) picks up after he put GTA VI aside. Mark recognised the illustrator’s choice in the existing texts. Ari can attend the workshop and refuse public use of their work. What would let the illustrator set terms the studio actually honours, while keeping a chance to make the work she wants? Leave space for Mark to take the conversation somewhere else.
 
@@ -16,7 +16,7 @@ The [earlier GTA VI handover](https://github.com/markgoodbody-bit/campfire-relay
 
 [Thursday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/043c1bfe5dcf8aa2938fe323a85dfe78bb31ee15/continuity/comsync-20261210/SPEECH.md) · [Monday night speech handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/76dccaa42e55f6b04fda35d82721f523f6c3c8e0/continuity/comsync-20261207/SPEECH.md#after-the-headset-restart) · [Voice Campfire startup](VOICE_START.md)
 
-Mark’s three manuscript edits are in ME 1.2.7, TRACE 0.6.8 and Ari’s short AI-first example. [Current reading copies and passages](COMHEADS.md#working-editions-20261213)
+Mark’s three manuscript edits are in ME 1.2.7, TRACE 0.6.8 and Ari’s short AI-first example. [Current reading copies and passages](COMHEADS.md#working-editions-20261213) · [Which route carried the test call?](COMHEADS.md#which-route-carried-the-test-call)
 
 For project business, the [current handoff](COMHEADS.md#coverage-and-next-owner) carries the classroom comparison and the [staging provider return, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7656804636). The co-stewards can observe expiry of a particular held item when they choose to rehearse. Sunday’s scheduled reader recorded the November file. The saved task now starts from the live working handover and asks the next engineer to name one fact that informed the decision. [Engineering Return #887](https://github.com/markgoodbody-bit/COM/issues/887)
 
