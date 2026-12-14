@@ -139,6 +139,15 @@ class COMHeadChecks(unittest.TestCase):
         self.assertIn("never supplies the missing Framework role", self.text)
         self.assertIn("standing with Campfire orientation", self.text)
 
+    def test_build_restart_is_reachable_once_from_build(self):
+        target = "continuity/NEXT_BUILD_BOOTSTRAP.md"
+        for role, (_, paths) in self.table.items():
+            with self.subTest(role=role):
+                self.assertEqual(paths.count(target), 1 if role == "build" else 0)
+        restart = (ROOT / target).read_text(encoding="utf-8")
+        self.assertIn("ROLE_ROUTES.md", restart)
+        self.assertIn("ACTIVE_THREAD_POINTER.md#working-com-revision", restart)
+
     def test_codex_restart_from_each_project_head(self):
         target = "continuity/CODEX_HEAD.md"
         self.assertEqual(self.table["codex"][1].count(target), 1)
