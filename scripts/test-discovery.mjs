@@ -3,7 +3,70 @@ import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {execFile, execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
+import {createServer} from 'node:http';
+import {promisify} from 'node:util';
+import {createPreviewServer} from './serve.mjs';
 const html=await readFile('out/index.html','utf8');
+
+test('a Windows checkout preserves the replay hash', {skip: !existsSync('.git')}, async () => {
+  const {spine_replay: replay} = JSON.parse(await readFile('out/manifest.json')).working_reading_sources;
+  const bytes = execFileSync('git', ['-c', 'core.autocrlf=true', 'cat-file', '--filters', ':public' + replay.path]);
+  assert.equal(bytes.length, replay.bytes);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), replay.sha256);
+});
+
+test('live check catches stale entrances and reading files even when the manifest is correct', async t => {
+  const {working_reading_sources: reading} = JSON.parse(await readFile('out/manifest.json'));
+  const preview = await createPreviewServer();
+  const faults = new Map();
+  const server = createServer((req, res) => {
+    const fault = faults.get(req.url);
+    if (fault) return fault(res);
+    preview.emit('request', req, res);
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => server.close(resolve)));
+  const verify = () => promisify(execFile)(process.execPath, ['scripts/verify-live-d070.mjs'], {
+    env: {...process.env, PSFH_LIVE_ORIGIN: 'http://127.0.0.1:' + server.address().port, PSFH_VERIFY_ATTEMPTS: '1'},
+    timeout: 30000,
+  });
+  await verify();
+
+  // All the downloads still work. Only the links offered to arriving readers change.
+  const start = await readFile('out/explore/start.json', 'utf8');
+  const earlier = reading.previous_downloads.findLast(file => file.path.startsWith('/read/TRACE-ai-first-'));
+  const oldStart = start.replace(reading.downloads.ai_first.path, earlier.path);
+  const archiveOnly = html.replaceAll('/resources/#working-editions', '/resources/#archive');
+  assert.notEqual(archiveOnly, html);
+  assert.notEqual(oldStart, start);
+  faults.set('/', res => res.end(archiveOnly));
+  faults.set('/explore/start.json', res => res.end(oldStart));
+  await assert.rejects(verify(), error => {
+    assert.equal(error.code, 1);
+    assert.ok(error.stderr.includes('public:/: sha256'));
+    assert.ok(error.stderr.includes('public:/explore/start.json: sha256'));
+    return true;
+  });
+  faults.clear();
+
+  const current = reading.downloads.edition_spine.path;
+  const stale = await readFile('out' + reading.previous_downloads[0].path);
+  faults.set(current, res => res.end(stale));
+  faults.set(reading.previous_downloads[0].path, res => res.writeHead(404).end());
+  faults.set(reading.working_manuscript.path, res => res.end('<html>Try again</html>'));
+  faults.set(reading.spine_replay.path, res => res.end(Buffer.alloc(reading.spine_replay.bytes)));
+  const short = reading.downloads.ai_first.path;
+  faults.set(short, res => res.writeHead(302, {Location: short + '?same-bytes'}).end());
+  faults.set('/resources/', res => res.end('Earlier catalogue'));
+  faults.set('/resources/index.md', res => res.end('Earlier Markdown catalogue'));
+  await assert.rejects(verify(), error => {
+    assert.equal(error.code, 1);
+    for (const route of faults.keys()) assert.ok(error.stderr.includes(route + ':'), route);
+    return true;
+  });
+});
 const liveYac={
  status:'https://api.yetanotherclearing.com/api/public/status',
  fires:'https://api.yetanotherclearing.com/api/fires?after=0',
@@ -339,7 +402,12 @@ test('reading entrances keep working editions, releases and archived copies dist
  const published = manifest.current_released_sources;
  const catalogue = await readFile('out/resources/index.html', 'utf8');
  const markdown = await readFile('out/resources/index.md', 'utf8');
- assert.match(html, /href="\/resources\/#working-editions"/);
+ // A valid link elsewhere on the page cannot stand in for either invitation.
+ const links = [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+ for (const label of ['Working books and PDFs', 'Working editions of Mechanical Ethics and TRACE']) {
+   const addresses = links.filter(([, , text]) => text === label).map(([, href]) => href);
+   assert.deepEqual(addresses, ['/resources/#working-editions'], label);
+ }
  for (const entrance of ['llms.txt', 'packet.md']) {
    assert.match(await readFile('out/' + entrance, 'utf8'), /\]\(https:\/\/pleasestartfromhere\.com\/resources\/index\.md\)/);
  }
@@ -376,17 +444,21 @@ test('reading entrances keep working editions, releases and archived copies dist
 
 test('local working copies and the call case are reachable from the reading entrances', async () => {
  const site = 'https://pleasestartfromhere.com';
- const {working_reading_sources: working} = JSON.parse(await readFile('out/manifest.json'));
+ const {working_reading_sources: working, routes} = JSON.parse(await readFile('out/manifest.json'));
  const catalogue = await readFile('out/resources/index.html', 'utf8');
  const markdown = await readFile('out/resources/index.md', 'utf8');
  const orientation = await readFile('out/llms.txt', 'utf8');
  const packet = await readFile('out/packet.md', 'utf8');
  assert.ok(catalogue.includes('<h1>Read TRACE and Mechanical Ethics</h1>'));
  assert.ok(markdown.startsWith('# Read TRACE and Mechanical Ethics\n'));
- const start = JSON.parse(await readFile('out/explore/start.json'));
- assert.equal(new URL(start.routes.trace_ai_first, site + '/explore/').pathname, working.downloads.ai_first.path);
- assert.equal(new URL(start.routes.working_catalogue, site + '/explore/').href, site + '/resources/index.md');
- assert.equal(new URL(start.routes.call_routing, site + '/explore/').href, site + '/resources/#call-routing');
+ assert.equal(routes.human_reading, '/');
+ assert.equal(routes.reader_start, '/explore/start.json');
+ const startUrl = site + routes.reader_start;
+ assert.ok(html.includes('href="' + startUrl + '"'));
+ const start = JSON.parse(await readFile('out' + routes.reader_start));
+ assert.equal(new URL(start.routes.trace_ai_first, startUrl).href, site + working.downloads.ai_first.path);
+ assert.equal(new URL(start.routes.working_catalogue, startUrl).href, site + '/resources/index.md');
+ assert.equal(new URL(start.routes.call_routing, startUrl).href, site + '/resources/#call-routing');
  assert.deepEqual([working.mechanical_ethics.version, working.trace.version], ['1.2.8', '0.6.8']);
  assert.deepEqual(Object.keys(working.downloads).sort(), ['ai_first', 'edition_spine', 'me_pdf', 'trace_pdf']);
  for (const [key, file] of Object.entries(working.downloads)) {

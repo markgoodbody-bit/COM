@@ -42,6 +42,10 @@ test('actual build files and directory indexes are delivered, without enabling w
     assert.equal((await fetch(base + '/bad%ZZ')).status, 400);
     const pdf = await fetch(base + '/resources/mechanical-ethics/MECHANICAL_ETHICS.pdf', { method: 'HEAD' });
     assert.equal(pdf.headers.get('content-type'), 'application/pdf');
+    const replay = await fetch(base + '/examples/hold_coverage.py', { method: 'HEAD' });
+    assert.equal(replay.status, 200);
+    assert.equal(replay.headers.get('content-type'), 'text/plain; charset=utf-8');
+    assert.equal(replay.headers.get('x-content-type-options'), 'nosniff');
     console.log('Exact preview build files checked:', checked);
   } finally { await new Promise(resolve => server.close(resolve)); }
 });

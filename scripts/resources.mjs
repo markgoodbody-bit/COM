@@ -5,6 +5,23 @@ import path from 'node:path';
 
 export const INVENTORY_SHA256 = '2cb17d1a81480dcbcd94c2ba77974b7c3d18424781b7f9b19f216c06cc27cde6';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
+export const REPLAY_PATH = '/examples/hold_coverage.py';
+
+// Use one set of pinned paths for the offline build and the live check.
+export function readingFiles(reading) {
+  const files = [...Object.values(reading.downloads), ...reading.previous_downloads,
+    reading.spine_replay, reading.working_manuscript];
+  const paths = new Set();
+  for (const file of files) {
+    if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && file.path !== REPLAY_PATH) {
+      throw new Error('Unexpected reading file path: ' + file.path);
+    }
+    if (paths.has(file.path)) throw new Error('Duplicate reading file: ' + file.path);
+    paths.add(file.path);
+  }
+  return files;
+}
+
 function safe(relative) {
   if (!/^[a-zA-Z0-9._/-]+$/.test(relative) || relative.split('/').some(p => ['', '.', '..'].includes(p))) throw new Error('Unsafe resource path');
   return relative;
