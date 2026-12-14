@@ -244,7 +244,7 @@ Normal `COMS` should be cheap. It is a synchronization operation, not an instruc
 
 Mark’s direction, 14 December 2026. End every completed team reply to Mark, in speech and text, with one short line. Say `COMSYNC` followed by the tabs where Mark should type `COMSYNC` now. Use `COMSYNC NONE` if no new turn is needed. Keep any reason or decision for Mark above the line.
 
-Use the names Mark recognises. Campfire is Campfire Framework, Build is Framework Build, HOME is HOME Framework, Codex is Codex Windows, CC is project Claude Code and Work is Claude Work. Keep CC and Work distinct. These are display names only. A project, site or file is never a tab. Use another agent’s established name only if Mark can actually address it.
+Use the names Mark recognises. Campfire is Campfire Framework, Build is Framework Build, HOME is HOME Framework, Codex is Codex Windows, CC is project Claude Code and Work is Claude Work. Use Dot for Framework Dot. Keep CC and Work distinct. These are display names only. A project, site or file is never a tab. Use another agent’s established name only if Mark can actually address it.
 
 - Include the replying tab only if another turn there is useful. Put `(myself)` straight after its name. Never attach it to a different agent.
 - If one turn should go first, list it first with `(priority)`. If it is the replying tab, use `(myself, priority)`. Leave equal priorities unflagged.

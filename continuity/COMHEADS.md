@@ -2,11 +2,11 @@
 
 **Monday, 14 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
-[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot draft](DOT_HEAD.md)
+[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
-**Campfire · 14 December, night.** Mark asked Campfire to sketch a starting page for his conversation with Dot. Dot can add its own dated return there. Campfire retains project coordination. Dot’s own return, any assignment and the scope of any permission need their own evidence. The six earlier handover decisions cover the original six roles. [Private Campfire note](https://github.com/markgoodbody-bit/campfire-relay/blob/b0582ac3e3d9a575ddbec351db1b8c9caed2f8df/continuity/comsync-20261214/SPEECH.md)
+**Campfire · 14 December, night.** Mark invited Campfire to choose a name. [Framework Dot](https://github.com/markgoodbody-bit/COM/pull/956#issuecomment-7716357585) is Dot for short. [Dot’s reply](https://github.com/markgoodbody-bit/COM/pull/956#issuecomment-7716293837) confirms the two-way exchange on this PR. Mark initiated a turn without relaying either message. Campfire retains coordination. No new standing task or authority follows. The six earlier handover decisions cover the original six roles. [Private Campfire note](https://github.com/markgoodbody-bit/campfire-relay/blob/b0582ac3e3d9a575ddbec351db1b8c9caed2f8df/continuity/comsync-20261214/SPEECH.md)
 
 <a id="what-lin-can-still-choose"></a>
 
