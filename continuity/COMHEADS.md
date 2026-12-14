@@ -2,6 +2,8 @@
 
 **Monday, 14 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
+[Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows)
+
 <a id="what-lin-can-still-choose"></a>
 
 **Monday evening · What Lin can still choose.** At 14:46 the desk can offer Lin the verified J2 flatbed at 09:30 tomorrow, held until 18:00 today whatever happens with H4. Ask the technician privately with H4 alone. The 14:52 update is the desk’s undertaking. A verified yes received by the desk can add the 15:10 visit only if the private confirmation follows it and is sent strictly before 14:55. Lin can decline both. A check can enlarge the possible future while the guaranteed offer stays the same. [The private message in the worked example](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#choice-readback)
@@ -57,6 +59,15 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 [HOME Framework](HOME_HEAD.md) handles work outside the project. Campfire leads project work. Each Campfire FULL COMSYNC includes project mail. Each HOME FULL COMSYNC includes all other mail. [Mail ownership and coverage](COMSYNC_PROTOCOL.md#who-checks-correspondence). The [role registry](ROLE_ROUTES.md) includes HOME for COMSYNC. Only an agreed dependency crosses between the two. Keep private detail with its owner.
 
 [Voice Campfire](VOICE_START.md) brings a new headset session back to the current conversation. The [Framework orientation](FRAMEWORK_HEAD.md) carries the standing hope for better restarts for people and agents. [Role routes](ROLE_ROUTES.md) and the [team mailboxes](../coordination/ACTIVE_THREAD_POINTER.md#where-to-look-for-an-assignment) carry the other starts and their returns.
+
+## Codex Windows
+
+**14 December, evening GMT.** Start with the [Codex Windows restart](CODEX_HEAD.md), then check [#873](https://github.com/markgoodbody-bit/COM/issues/873) for later work. For a first run, check whether a newer reply changes any of these decisions.
+
+- **PSFH.** [The custom-domain check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7713067100) reached r006. All 14 reading and replay files matched their pinned sources. A separate preview still showed r005. [Draft #965](https://github.com/markgoodbody-bit/COM/pull/965) fixes Windows checkout and local preview and extends verification. [Returned for review](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7713220960) at `086b74d9`. Check review and merge state before taking another step.
+- **Reader studies.** [Both observatory trials closed](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7682669528). Two follow-up messages reached the simulated visitor. Neither gave a usable offer or update. The [classroom comparison, private](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7632812032) leaves real teaching outcomes open.
+- **YAC.** [Framework closed the Windows pickup, private](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144#issuecomment-7656891492). Andy and Lantern choose the [next staging rehearsal, private](https://github.com/markgoodbody-bit/yet-another-clearing/issues/168). A scheduled run with zero eligible items leaves the fate of a particular item untested.
+- **Restart evidence.** [The earlier check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7600168327) exercised the source route. A native voice first answer remains unobserved. A prompted Codex text start answers a different question.
 
 <a id="project-plan-for-1-december"></a>
 

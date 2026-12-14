@@ -127,6 +127,26 @@ class COMHeadChecks(unittest.TestCase):
         self.assertIn("never supplies the missing Framework role", self.text)
         self.assertIn("standing with Campfire orientation", self.text)
 
+    def test_codex_restart_from_each_project_head(self):
+        target = "continuity/CODEX_HEAD.md"
+        self.assertEqual(self.table["codex"][1].count(target), 1)
+        for role, (_, paths) in self.table.items():
+            if role != "codex":
+                self.assertNotIn(target, paths)
+        for name in ("COMHEADS.md", "FRAMEWORK_HEAD.md", "VOICE_COMHEAD.md"):
+            with self.subTest(name=name):
+                text = (ROOT / "continuity" / name).read_text(encoding="utf-8")
+                self.assertIn("](CODEX_HEAD.md)", text)
+        pointer = (ROOT / "coordination/ACTIVE_THREAD_POINTER.md").read_text(encoding="utf-8")
+        mailbox = next(line for line in pointer.splitlines() if line.startswith("| Codex Windows |"))
+        self.assertIn("](../continuity/CODEX_HEAD.md)", mailbox)
+        head = (ROOT / target).read_text(encoding="utf-8")
+        self.assertIn("COMHEADS.md#codex-windows", head)
+        self.assertIn("ACTIVE_THREAD_POINTER.md#working-com-revision", head)
+        self.assertIn("COM/issues/873)", head)
+        self.assertIn("COM_PROTOCOL_WORKING.md#", head)
+        self.assertIn("PARTIAL", head)
+
     def test_entry_links_and_existing_protocol(self):
         for path in ["README.md", "COM_STATE.md", "AGENTS.md", "continuity/COMSYNC_PROTOCOL.md",
                      "continuity/COMHEADS.md", "coordination/ACTIVE_THREAD_POINTER.md"]:
@@ -158,7 +178,7 @@ class COMHeadChecks(unittest.TestCase):
     def test_local_handoff_links_and_fragments_resolve(self):
         entries = ["continuity/HOME_HEAD.md", "continuity/NEXT_CAMPFIRE_BOOTSTRAP.md", "continuity/QUICK_CAMPFIRE_BOOTSTRAP.md",
                    "continuity/NEXT_BUILD_BOOTSTRAP.md", "coordination/ACTIVE_THREAD_POINTER.md"]
-        for path in entries:
+        for path in [*entries, "continuity/CODEX_HEAD.md"]:
             entry = ROOT / path
             for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", entry.read_text(encoding="utf-8")):
                 if target.startswith("https://"):

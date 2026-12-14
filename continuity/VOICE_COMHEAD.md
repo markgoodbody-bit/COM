@@ -6,6 +6,8 @@ Updated Monday, 14 December 2026 (Europe/London).
 
 ## Resume from the campfire
 
+If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
+
 Start with Mark’s live words. If we come back to hope, the desk can offer Lin tomorrow’s scanner now and still find out whether today is possible. The desk owes the update at 14:52. Lin has until 18:00 today to take tomorrow’s visit. Even a good answer about today leaves that choice with Lin.
 
 For work outside the project Mark can select [HOME Framework](HOME_HEAD.md). Keep the current role when he switches to speech. Campfire keeps the project conversation. On FULL COMSYNC Campfire checks project mail and HOME checks all other mail, each in its own tab.
