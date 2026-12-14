@@ -3,6 +3,7 @@ import { readFile, lstat, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { REPLAY_PATH } from './resources.mjs';
 
 const types = new Map([
   ['.html', 'text/html; charset=utf-8'], ['.css', 'text/css; charset=utf-8'],
@@ -27,7 +28,8 @@ export async function createPreviewServer(root = path.resolve(import.meta.dirnam
       if (entry.isSymbolicLink()) throw new Error('Preview refuses linked entries');
       if (entry.isDirectory()) { await collect(file, relative + '/'); continue; }
       if (!entry.isFile()) throw new Error('Preview refuses non-file entries');
-      const type = types.get(path.extname(entry.name));
+      // Only the published replay is a readable source file.
+      const type = '/' + relative === REPLAY_PATH ? 'text/plain; charset=utf-8' : types.get(path.extname(entry.name));
       if (!type) throw new Error('Unrecognised public artifact type: ' + relative);
       const bytes = await readFile(file), info = await lstat(file);
       const item = { bytes, type, modified: info.mtime.toUTCString(),

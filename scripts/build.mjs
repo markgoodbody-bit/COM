@@ -5,7 +5,7 @@ import path from 'node:path';
 import ts from 'typescript';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { copyResources } from './resources.mjs';
+import { copyResources, readingFiles } from './resources.mjs';
 import { writeViews, VIEWS } from './source-views.mjs';
 import { SITE_EDITION, assertRevisionDate } from './site-edition.mjs';
 import { applyHouseStyle } from './house-style.mjs';
@@ -115,11 +115,7 @@ await copyExplore();
 await writeHumanMap(path.join(root, 'public'), path.join(root, 'out'));
 await mkdir(path.join(root, 'out/discussion'), { recursive: true });
 for (const [name, bytes] of discussionFiles) await writeFile(path.join(root, 'out/discussion', name), bytes);
-const reading = sourceManifest.working_reading_sources;
-for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay, reading.working_manuscript]) {
-  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && file.path !== '/examples/hold_coverage.py') {
-    throw new Error('Unexpected reading file path: ' + file.path);
-  }
+for (const file of readingFiles(sourceManifest.working_reading_sources)) {
   const relative = file.path.slice(1);
   const bytes = await readFile(path.join(root, 'public', relative));
   if (bytes.length !== file.bytes || createHash('sha256').update(bytes).digest('hex') !== file.sha256) {

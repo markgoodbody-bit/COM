@@ -1,5 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
+import {readingFiles} from './resources.mjs';
 
 const origin=(process.env.PSFH_LIVE_ORIGIN || 'https://pleasestartfromhere.com').replace(/\/$/,'');
 const inventoryPath=process.argv[2] || 'out/resources/inventory.json';
@@ -28,8 +29,16 @@ for(const project of inventory.projects || []){
   }
 }
 
-for(const path of ['/manifest.json','/resources/inventory.json','/llms.txt','/packet.md','/changes.md']){
-  const local=await readFile('out'+path);
+// Take expectations from the reviewed build. A stale host can serve a
+// self-consistent older manifest and an older set of reading copies.
+const manifest=await readFile('out/manifest.json');
+const reading=readingFiles(JSON.parse(manifest).working_reading_sources);
+for(const file of reading){
+  targets.push({label:'reading:'+file.path,path:file.path,expected:file.sha256,size:file.bytes});
+}
+targets.push({label:'public:/manifest.json',path:'/manifest.json',expected:sha256(manifest)});
+for(const path of ['/resources/','/resources/index.md','/resources/inventory.json','/llms.txt','/packet.md','/changes.md']){
+  const local=await readFile('out'+(path==='/resources/' ? '/resources/index.html' : path));
   targets.push({label:'public:'+path,path,expected:sha256(local)});
 }
 
@@ -40,15 +49,20 @@ for(let attempt=1; attempt<=attempts; attempt++){
     try{
       const response=await fetch(origin+target.path,{
         cache:'no-store',
+        redirect:'manual',
+        signal:AbortSignal.timeout(15000),
         headers:{'cache-control':'no-cache','pragma':'no-cache'}
       });
-      if(!response.ok){
+      if(response.status!==200){
         errors.push(`${target.label}: HTTP ${response.status}`);
+        await response.body?.cancel();
         continue;
       }
       const bytes=Buffer.from(await response.arrayBuffer());
       const actual=sha256(bytes);
-      if(actual!==target.expected){
+      if(target.size!==undefined && bytes.length!==target.size){
+        errors.push(`${target.label}: bytes ${bytes.length} != ${target.size}`);
+      }else if(actual!==target.expected){
         errors.push(`${target.label}: sha256 ${actual} != ${target.expected}`);
       }
     }catch(error){
@@ -56,7 +70,7 @@ for(let attempt=1; attempt<=attempts; attempt++){
     }
   }
   if(errors.length===0){
-    console.log(`LIVE_PSFH_D070_VERIFIED targets=${targets.length} attempt=${attempt}`);
+    console.log(`LIVE_PSFH_D070_VERIFIED targets=${targets.length} attempt=${attempt} reading_files=${reading.length}`);
     process.exit(0);
   }
   lastErrors=errors;

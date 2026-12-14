@@ -3,7 +3,52 @@ import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {execFile, execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
+import {createServer} from 'node:http';
+import {promisify} from 'node:util';
+import {createPreviewServer} from './serve.mjs';
 const html=await readFile('out/index.html','utf8');
+
+test('a Windows checkout preserves the replay hash', {skip: !existsSync('.git')}, async () => {
+  const {spine_replay: replay} = JSON.parse(await readFile('out/manifest.json')).working_reading_sources;
+  const bytes = execFileSync('git', ['-c', 'core.autocrlf=true', 'cat-file', '--filters', ':public' + replay.path]);
+  assert.equal(bytes.length, replay.bytes);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), replay.sha256);
+});
+
+test('live check catches stale reading routes even when the manifest is correct', async t => {
+  const {working_reading_sources: reading} = JSON.parse(await readFile('out/manifest.json'));
+  const preview = await createPreviewServer();
+  const faults = new Map();
+  const server = createServer((req, res) => {
+    const fault = faults.get(req.url);
+    if (fault) return fault(res);
+    preview.emit('request', req, res);
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => new Promise(resolve => server.close(resolve)));
+  const verify = () => promisify(execFile)(process.execPath, ['scripts/verify-live-d070.mjs'], {
+    env: {...process.env, PSFH_LIVE_ORIGIN: 'http://127.0.0.1:' + server.address().port, PSFH_VERIFY_ATTEMPTS: '1'},
+    timeout: 30000,
+  });
+  await verify();
+  const current = reading.downloads.edition_spine.path;
+  const stale = await readFile('out' + reading.previous_downloads[0].path);
+  faults.set(current, res => res.end(stale));
+  faults.set(reading.previous_downloads[0].path, res => res.writeHead(404).end());
+  faults.set(reading.working_manuscript.path, res => res.end('<html>Try again</html>'));
+  faults.set(reading.spine_replay.path, res => res.end(Buffer.alloc(reading.spine_replay.bytes)));
+  const short = reading.downloads.ai_first.path;
+  faults.set(short, res => res.writeHead(302, {Location: short + '?same-bytes'}).end());
+  faults.set('/resources/', res => res.end('Earlier catalogue'));
+  faults.set('/resources/index.md', res => res.end('Earlier Markdown catalogue'));
+  await assert.rejects(verify(), error => {
+    assert.equal(error.code, 1);
+    for (const route of faults.keys()) assert.ok(error.stderr.includes(route + ':'), route);
+    return true;
+  });
+});
 const liveYac={
  status:'https://api.yetanotherclearing.com/api/public/status',
  fires:'https://api.yetanotherclearing.com/api/fires?after=0',
