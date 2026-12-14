@@ -2,7 +2,7 @@
 
 **Monday, 14 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
-[Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows)
+[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows)
 
 <a id="what-lin-can-still-choose"></a>
 

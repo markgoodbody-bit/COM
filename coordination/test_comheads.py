@@ -93,6 +93,18 @@ class COMHeadChecks(unittest.TestCase):
                      "continuity/TEAM_OPERATING_MODEL.md", "coordination/ACTIVE_THREAD_POINTER.md"):
             self.assertIn("HOME_HEAD.md", (ROOT / path).read_text(encoding="utf-8"))
 
+    def test_home_restart_is_visible_before_project_history(self):
+        for name in ("COMHEADS.md", "FRAMEWORK_HEAD.md", "VOICE_START.md", "VOICE_COMHEAD.md"):
+            with self.subTest(name=name):
+                head = (ROOT / "continuity" / name).read_text(encoding="utf-8")
+                opening = "\n".join(head.splitlines()[:12])
+                self.assertIn("](HOME_HEAD.md#start-in-home)", opening)
+        home = (ROOT / "continuity/HOME_HEAD.md").read_text(encoding="utf-8")
+        self.assertIn("## Start in HOME\n", home)
+        self.assertIn("`HOME_`", home)
+        for cue in ("headset", "bootstrap voice", "bootstrap for speech", "voice Campfire"):
+            self.assertEqual(select(self.table, cue), "unassigned")
+
     def test_mail_owners_have_separate_full_sync_coverage(self):
         protocol = (ROOT / "continuity/COMSYNC_PROTOCOL.md").read_text(encoding="utf-8")
         self.assertIn("Each Campfire FULL COMSYNC includes project mail.", protocol)

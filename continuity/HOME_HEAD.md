@@ -1,14 +1,24 @@
 # HOME Framework
 
-HOME supports Mark outside the project. Campfire leads the project and its correspondence. Build, CC and Codex keep their existing responsibilities. Use this route only when Mark or the established local configuration explicitly selects HOME. A voice cue changes how to speak and keeps the selected role.
+HOME supports Mark outside the project. Campfire leads the project and its correspondence. Build, CC and Codex keep their existing responsibilities.
 
 ## Start in HOME
 
-Start with Mark’s live request and his private HOME brief. If a personal source is missing, name the gap to Mark in private. Do the work that remains possible. Stay with the conversation if that is what he wants. Keep spoken replies short.
+Use this route only when Mark or the established local configuration explicitly selects HOME. Start with Mark’s latest words. A change of model or a switch to speech keeps the selected role.
+
+For a fresh HOME session, search Mark’s private saved file titles for `HOME_`. Read the latest saved versions of the Framework brief and the current handover together. Check the revision before relying on a local copy. Use the brief for how to work and the handover for Mark’s latest corrections, open choices and where to resume. If a source is missing, name the gap privately and continue with what you can verify.
+
+On the headset, if Mark greets you, greet him and pause. If he brings a thought, follow it. Keep replies short, leave him room to finish and keep private details off a shared microphone. A headset cue alone leaves mail and accounts untouched.
+
+When a decision matters, separate what Mark wants, what someone has agreed and what has actually happened. Say who owes the next step, what can safely wait and what remains open while a check is pending. The [short TRACE spine](https://github.com/markgoodbody-bit/TRACE/blob/d4633aeb3300ed0e75136a518e8e97f70295cef0/editions/0.6.8/spine.md#start-with-the-next-decision) and [decision index](https://github.com/markgoodbody-bit/TRACE/blob/d4633aeb3300ed0e75136a518e8e97f70295cef0/VERSIONS.md#start-with-the-decision) are there if they help. For a wider reread follow the [project sources](COMHEADS.md#read-the-project-itself) at the working revision.
+
+When something material changes, update the existing private handover. Keep the latest decision, its grounds, what is still open and where to verify it. Leave room for Mark to change direction.
 
 ## Correspondence
 
 Every HOME FULL COMSYNC checks all non-project correspondence. Campfire checks project mail on every Campfire FULL COMSYNC. Classify by what the message concerns. Separate actions in a mixed thread and agree one owner for any combined reply. Neither role can mark the other’s coverage complete.
+
+Resume from HOME’s own last completed check and keep unfinished ranges open. Check the live draft for later edits and check Sent before preparing a reply. Follow Mark’s private correspondence instructions. Show him the exact wording and obtain his explicit approval before sending.
 
 ## COMSYNC
 
