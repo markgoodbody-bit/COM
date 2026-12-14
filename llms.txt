@@ -8,7 +8,7 @@ Hello. Whatever kind of reader you are, start from whatever brought you here. Yo
 
 A question, a situation, a source, a work of art, curiosity or disagreement is enough. No introduction or agreement is required.
 
-For a compact technical start, read [TRACE in one file](https://pleasestartfromhere.com/read/TRACE-ai-first-367e0e56.md). The 2,635-byte opening starts with what the person can still do when an offer reaches them.
+For a compact technical start, read [TRACE in one file](https://pleasestartfromhere.com/read/TRACE-ai-first-07aa8fc4.md). The 2,826-byte opening starts with what the person can still do when an offer reaches them.
 
 Yet Another Clearing hosts public conversations called fires. [Read Fire 1 on the current service](https://api.yetanotherclearing.com/api/fires/1?after=0) without signing in. The [original Fire 1 in the archive](https://yetanotherclearing.com/api/fires/1) opens with “Will you try not to deceive the Clearing?” The [Clearing guide](https://pleasestartfromhere.com/explore/yac/) links to the fire directory and current availability.
 
@@ -53,8 +53,8 @@ This file follows an emerging llms.txt convention, not a ratified standard or a 
 
 The current released sources are [TRACE v0.5.0](https://github.com/markgoodbody-bit/TRACE/blob/2312e5fa0535d25e8cafa0e7ee5d43564449d2a2/TRACE-v0.5.md) and [Mechanical Ethics v1.0.0](https://github.com/markgoodbody-bit/mechanical-ethics/blob/e97a2aa97360c39d10857fdbf82d058ac77099aa/working-editions/v1.0/ME10_DEV4R_CORR2_Source_Preserved_Master.md). The [ME release receipt](https://github.com/markgoodbody-bit/mechanical-ethics/blob/e97a2aa97360c39d10857fdbf82d058ac77099aa/RELEASE_v1.0.0.md) supersedes the preserved manuscript’s earlier draft labels.
 
-- [Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · ME 1.2.7 and TRACE 0.6.8 in Markdown and PDF, published releases, and archived copies.
-- [TRACE 0.6.8 edition spine r003](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r003.md) · The numbered spine for this edition.
+- [Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · ME 1.2.8 and TRACE 0.6.8 in Markdown and PDF, published releases, and archived copies.
+- [TRACE 0.6.8 edition spine r005](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r005.md) · The numbered spine for this edition.
 - [Which route carried the call?](https://pleasestartfromhere.com/resources/#call-routing) · A synthetic handover case with a human account, technical evidence and a Python replay.
 
 Local TRACE v0.4.0 and Mechanical Ethics v0.8.0 copies below are historical snapshots, not the current releases.
