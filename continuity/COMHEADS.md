@@ -12,6 +12,8 @@
 
 **Open test.** A previous reader kept the photograph private by suppressing every edition, including four clear releases across the cases. The same result occurred with ordinary guidance and the case alone. Those prompts predate r006. The 28 current checks and 4,680 finite transitions test stipulated arrangements. An unfamiliar reader’s next choice under the new text remains open. Preserve their actual words and what reached the affected person.
 
+**BUILD · Following a pause.** Keep the person’s settled decision alongside what remains open. If a fact the desk can check will settle the matter, carry the person’s instructions for both outcomes. If the person kept the choice, get the information back to them while they can use it. [Private engineering return and its limits](https://github.com/markgoodbody-bit/campfire-relay/blob/304b07f30c8cbe54826d28ca1763a35536dd1e19/continuity/comsync-20261214/EVENING.md#build-return--one-blank-tile)
+
 <a id="monday-handover-and-lins-choice"></a>
 
 **What reached Monday’s engineer.** After Sunday’s reader used the November handover, the Monday 08:00 GMT cycle read working commit `832da6e4`, COMHEADS blob `a6f3bae2`. Its 08:41 return names a fact it used. Whether the hope passage changes an actual offer is still open. The reader kept the existing work and left that question for an actual use. This gives us a dated decision on our own project. What happened to a caller on a service remains a separate question. [Monday’s engineering decision, private](https://github.com/markgoodbody-bit/campfire-relay/blob/bbf2aaf850fe08b437e6cb2625419c0cd197f48b/continuity/project-cycle-20261214-bounded.md#engineering--no_delta)
