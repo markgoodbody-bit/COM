@@ -2,6 +2,8 @@
 
 For a current headset conversation, open [Voice Campfire](VOICE_START.md). The dated notes below preserve this branch’s earlier handover.
 
+If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
+
 Updated: 15 November 2026 after late FULL COMSYNC. Working continuity, not proof of runtime identity.
 
 ## Current checkpoint
