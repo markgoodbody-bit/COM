@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.63 · 14 December 2026
+Please Start From Here · Reader change log · Edition 0.8.64 · 14 December 2026
+
+### D108
+
+14 December 2026 — What can they still choose?
+
+The desk can check today’s scanner while keeping tomorrow’s offer open. TRACE 0.6.8 spine r006, the short AI text and the extended working manuscript follow what each action prevents and what it leaves undone. The dated book and earlier copies remain available. [Resources](/resources/#ai-readers)
 
 ### D107
 

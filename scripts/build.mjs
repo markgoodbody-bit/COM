@@ -116,7 +116,7 @@ await writeHumanMap(path.join(root, 'public'), path.join(root, 'out'));
 await mkdir(path.join(root, 'out/discussion'), { recursive: true });
 for (const [name, bytes] of discussionFiles) await writeFile(path.join(root, 'out/discussion', name), bytes);
 const reading = sourceManifest.working_reading_sources;
-for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay]) {
+for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay, reading.working_manuscript]) {
   if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && file.path !== '/examples/hold_coverage.py') {
     throw new Error('Unexpected reading file path: ' + file.path);
   }

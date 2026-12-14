@@ -305,6 +305,10 @@ def assemble(root, output, previous=None):
         ('Edition spine · TRACE v' + trace_working['version'] + ' ' + downloads['edition_spine']['revision'], [
             ('Read the numbered spine', BASE + downloads['edition_spine']['path']),
             ('Source revision', downloads['edition_spine']['source'])]),
+        ('What can they still choose?', [
+            ('Read the working manuscript with the r006 extension', BASE + working['working_manuscript']['path']),
+            ('Source revision', working['working_manuscript']['source']),
+            ('Try the three examples', working['choice_examples'])]),
     ])
     case = working['call_routing']
     case_html, case_md = edition_section('Which route carried the call?', 'call-routing', [
