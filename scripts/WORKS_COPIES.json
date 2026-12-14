@@ -3,6 +3,7 @@
   "status": "Maintained presentation inventory; source review is historical, not approval of later layout changes.",
   "verification_ceiling": "files and reviewed_files are declarations in this same record. Their agreement and the offline copier's byte checks establish consistency with declared pins, not independent verification against source_review. Changes to source_review, either inventory or the copied assets require renewed comparison with the pinned source tree; prior review does not verify later changes.",
   "changed_from_review": [
+    "works/edmonia-lewis/index.html adds named text links to both existing museum files. Photographs, captions, alt text and source records are unchanged.",
     "works/index.html: homepage return, explicit selection scope, and publication wrapper treatment",
     "all six works/**/index.html pages: remove noindex and unpublished/local-review wrapper labels only",
     "Five dedicated work pages: artwork before heading/navigation, skip-to-account target; shelf.css adds whole-frame viewport fit. Prose, source links and image bytes retained. Source basis before this rearrangement: 0f627f2357d74de6b1556e25f5e4a0be5c9a7c57. Optional end-of-account routes return to the collection, reading map or opening.",
@@ -256,8 +257,8 @@
       "sha256": "6b7b753c436953a694e8d46ccd06d0b6367a3b708039d773d3f8e3f74c0bc3d1"
     },
     "works/edmonia-lewis/index.html": {
-      "bytes": 2533,
-      "sha256": "eb2dd8450061e9977bf07906cb7b354b7237e9c9c42547b896d1aa3f8efd8cbe"
+      "bytes": 2651,
+      "sha256": "edaf2b1a38cbd8ffc77fb1d95c571fa4a21244824a27d1f21656775e48c1efe9"
     },
     "art/lewis.json": {
       "bytes": 1017,

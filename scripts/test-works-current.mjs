@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { WORKS_D080, verifyWorks } from './works.mjs';
 
@@ -46,4 +47,24 @@ test('D080 dedicated work pages use one active gallery grammar', async () => {
   assert.equal((cleopatra.match(/<figure>/g) ?? []).length, 2);
   const homer = await readFile('public/works/winslow-homer/index.html', 'utf8');
   assert.match(homer, /Project response, not artist intention/);
+});
+
+test('Lewis text links keep each museum view when images are omitted', async () => {
+  const page = await readFile('out/works/edmonia-lewis/index.html', 'utf8');
+  const work = JSON.parse(await readFile('out/art/lewis.json'));
+  const photos = JSON.parse(await readFile('out/art/lewis-images.json'));
+  assert.match(page, /Two photographs of one sculpture\./);
+  assert.equal(photos.length, 2);
+  const text = page.replace(/<img\b[^>]*>/g, '');
+  const links = [...text.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)];
+  for (const n of [1, 2]) {
+    const photo = photos[n - 1];
+    const label = 'Museum view ' + n;
+    assert.equal(photo.source.object_id, work.object_id);
+    assert.equal(photo.source.view_id, 'SAAM-1994.17_' + n);
+    const href = '../../art/' + photo.parent_file;
+    assert.deepEqual(links.filter(m => m[2] === label).map(m => m[1]), [href], label);
+    const file = await readFile('out/art/' + photo.parent_file);
+    assert.equal(createHash('sha256').update(file).digest('hex'), photo.source.sha256, label);
+  }
 });
