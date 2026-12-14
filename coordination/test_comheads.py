@@ -37,7 +37,7 @@ class COMHeadChecks(unittest.TestCase):
 
     def test_exact_roles_and_unique_aliases(self):
         self.assertEqual(set(self.table),
-                         {"framework", "campfire", "campfire-framework", "build", "codex", "cc", "unassigned"})
+                         {"framework", "campfire", "campfire-framework", "home", "build", "codex", "cc", "unassigned"})
         labels = [label for aliases, _ in self.table.values() for label in aliases]
         self.assertEqual(len(labels), len(set(labels)))
 
@@ -69,6 +69,38 @@ class COMHeadChecks(unittest.TestCase):
                                 ("Campfire Framework", "campfire-framework"),
                                 (" CLAUDE\t__CODE ", "cc")]:
             self.assertEqual(select(self.table, label), expected)
+
+    def test_home_is_distinct_and_explicit(self):
+        for label in ("HOME", " Home Framework ", "FRAMEWORK_HOME", "home-framework"):
+            self.assertEqual(select(self.table, label), "home")
+        for label in ("homework", "home two", "FROM: HOME", "campfire home", "go home"):
+            self.assertEqual(select(self.table, label), "unassigned")
+        self.assertEqual(self.table["home"][1], [
+            "continuity/HOME_HEAD.md", "coordination/ACTIVE_THREAD_POINTER.md",
+            "continuity/TEAM_OPERATING_MODEL.md"])
+        for role, (_, paths) in self.table.items():
+            if role != "home":
+                self.assertNotIn("continuity/HOME_HEAD.md", paths)
+
+    def test_home_handover_stays_private(self):
+        head = (ROOT / "continuity/HOME_HEAD.md").read_text(encoding="utf-8")
+        self.assertIn("working-com-revision", head)
+        self.assertIn("ROLE_ROUTES.md", head)
+        self.assertIn("COMHEADS.md", head)
+        self.assertNotRegex(head.lower(), r"mail[.]google|/campfire-relay/|chatgpt[.]com/library|https?://[^ ]+/inbox")
+        for path in ("continuity/COMHEADS.md", "continuity/COMSYNC_PROTOCOL.md",
+                     "continuity/FRAMEWORK_HEAD.md", "continuity/VOICE_COMHEAD.md",
+                     "continuity/TEAM_OPERATING_MODEL.md", "coordination/ACTIVE_THREAD_POINTER.md"):
+            self.assertIn("HOME_HEAD.md", (ROOT / path).read_text(encoding="utf-8"))
+
+    def test_mail_owners_have_separate_full_sync_coverage(self):
+        protocol = (ROOT / "continuity/COMSYNC_PROTOCOL.md").read_text(encoding="utf-8")
+        self.assertIn("Each Campfire FULL COMSYNC includes project mail.", protocol)
+        self.assertIn("Each HOME FULL COMSYNC includes all other mail.", protocol)
+        self.assertIn("A scheduled project check cannot advance HOME coverage.", protocol)
+        self.assertIn("one owner per action", protocol)
+        self.assertIn("HOME FULL COMSYNC checks all non-project correspondence",
+                      (ROOT / "continuity/HOME_HEAD.md").read_text(encoding="utf-8"))
 
     def test_no_recursive_or_historical_loading_route(self):
         for _, paths in self.table.values():
@@ -124,7 +156,7 @@ class COMHeadChecks(unittest.TestCase):
                     self.assertIn("VOICE_COMHEAD.md", entry)
 
     def test_local_handoff_links_and_fragments_resolve(self):
-        entries = ["continuity/NEXT_CAMPFIRE_BOOTSTRAP.md", "continuity/QUICK_CAMPFIRE_BOOTSTRAP.md",
+        entries = ["continuity/HOME_HEAD.md", "continuity/NEXT_CAMPFIRE_BOOTSTRAP.md", "continuity/QUICK_CAMPFIRE_BOOTSTRAP.md",
                    "continuity/NEXT_BUILD_BOOTSTRAP.md", "coordination/ACTIVE_THREAD_POINTER.md"]
         for path in entries:
             entry = ROOT / path

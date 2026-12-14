@@ -48,6 +48,8 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 
 ## Campfire and team restarts
 
+[HOME Framework](HOME_HEAD.md) handles work outside the project. Campfire leads project work. Each Campfire FULL COMSYNC includes project mail. Each HOME FULL COMSYNC includes all other mail. [Mail ownership and coverage](COMSYNC_PROTOCOL.md#who-checks-correspondence). The [role registry](ROLE_ROUTES.md) includes HOME for COMSYNC. Only an agreed dependency crosses between the two. Keep private detail with its owner.
+
 [Voice Campfire](VOICE_START.md) brings a new headset session back to the current conversation. The [Framework orientation](FRAMEWORK_HEAD.md) carries the standing hope for better restarts for people and agents. [Role routes](ROLE_ROUTES.md) and the [team mailboxes](../coordination/ACTIVE_THREAD_POINTER.md#where-to-look-for-an-assignment) carry the other starts and their returns.
 
 <a id="project-plan-for-1-december"></a>

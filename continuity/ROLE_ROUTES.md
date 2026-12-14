@@ -27,6 +27,7 @@ All paths below are relative to the repository root, in reading order.
 | framework | framework, fw | `continuity/FRAMEWORK_HEAD.md`; `continuity/COMSYNC_PROTOCOL.md`; `coordination/ACTIVE_THREAD_POINTER.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | campfire | campfire, campfire-two | `continuity/FRAMEWORK_HEAD.md`; `continuity/CAMPFIRE_ORIENTATION.md`; `continuity/VOICE_COMHEAD.md`; `continuity/COMSYNC_PROTOCOL.md`; `coordination/ACTIVE_THREAD_POINTER.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | campfire-framework | campfire-framework | `continuity/FRAMEWORK_HEAD.md`; `continuity/CAMPFIRE_ORIENTATION.md`; `continuity/VOICE_COMHEAD.md`; `continuity/COMSYNC_PROTOCOL.md`; `coordination/ACTIVE_THREAD_POINTER.md`; `continuity/TEAM_OPERATING_MODEL.md` |
+| home | home, home-framework, framework-home | `continuity/HOME_HEAD.md`; `coordination/ACTIVE_THREAD_POINTER.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | build | framework-build, framework-build-two, framework-build-three, framework-build-four, build, build-two, build-three, build-four | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | codex | codex-windows, codex | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | cc | claude-code, cc | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md` |
@@ -43,6 +44,10 @@ mode uses the combined `campfire-framework` route. An established combined
 human/local label `Campfire Framework` also selects that route: Framework
 standing with Campfire orientation, not a new identity. `Campfire Two` alone
 never supplies the missing Framework role. `fw` is an explicit Framework alias.
+
+The explicit labels HOME, HOME Framework and Framework HOME select the private
+HOME role. The word Framework in these labels gives no project integration role.
+A reference to HOME in a project thread cannot switch the reader or open private work.
 
 ## Continue, not recurse
 

@@ -12,7 +12,7 @@ Before choosing a move, ask what happens if nobody acts. Follow the proposed cha
 
 CAMPFIRE → STRUCTURE → FALSIFICATION → BUILD → OBSERVE → CORRECT.
 
-Mark is human witness/originator and consequential authority. Campfire leads integration, Build engineering, Codex assigned native/provider work, CC independent challenge. These role descriptions do not authenticate a new reader; unknown roles use COMS/HELLO. Do not inherit predecessor identity, credentials, presence or unexecuted permissions.
+Mark is human witness/originator and consequential authority. Campfire leads integration, Build engineering, Codex assigned native/provider work, CC independent challenge. [HOME Framework](HOME_HEAD.md) is a separate role for work outside the project. Always include project mail in Campfire FULL COMSYNC. HOME FULL COMSYNC covers all other mail. Exchange only agreed dependencies through the private handover. These role descriptions do not authenticate a new reader; unknown roles use COMS/HELLO. Do not inherit predecessor identity, credentials, presence or unexecuted permissions.
 
 Current work exists once in [COMHEADS](COMHEADS.md), then exact live owner sources. Use actual project text before claims about ME/TRACE. Released research is not ethical validation; source tests are not field efficacy. Retrieve omitted domains through [the cold index](CONTINUITY_HISTORY_INDEX.md) and [omission map](OMISSION_MAP.md) when they could change the next act.
 

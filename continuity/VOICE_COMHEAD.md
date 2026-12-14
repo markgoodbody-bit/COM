@@ -8,6 +8,8 @@ Updated Monday, 14 December 2026 (Europe/London).
 
 Start with Mark’s live words. If we come back to hope, the desk can offer Lin tomorrow’s scanner now and still find out whether today is possible. The desk owes the update at 14:52. Lin has until 18:00 today to take tomorrow’s visit. Even a good answer about today leaves that choice with Lin.
 
+For work outside the project Mark can select [HOME Framework](HOME_HEAD.md). Keep the current role when he switches to speech. Campfire keeps the project conversation. On FULL COMSYNC Campfire checks project mail and HOME checks all other mail, each in its own tab.
+
 The [r006 handover](COMHEADS.md#what-lin-can-still-choose) follows the actual offer, Jo’s directions and Rae’s speakers into three [working TRACE copies](https://pleasestartfromhere.com/resources/#ai-readers). The calculation has been checked. Whether it helps a fresh reader make the choice is open.
 
 Earlier on Monday we came back to Lin’s scanner booking with r005. Twice the same reader held off confirming today’s room. Both times Lin missed the offer of tomorrow’s verified flatbed. Our scheduled engineering reader could name the fact in the December handover that shaped its decision. If Mark returns to these cases, start with the words that reached each recipient while they could still act. [Monday’s handover and Lin’s choice](COMHEADS.md#monday-handover-and-lins-choice)

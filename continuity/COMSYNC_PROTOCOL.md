@@ -1,5 +1,7 @@
 > For Campfire, resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). Read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md) at that commit. For a whole-project request follow [the substantive sources](COMHEADS.md#read-the-project-itself).
 
+> [HOME Framework](HOME_HEAD.md) has its own private restart. A project sync uses the shared discovery rule and carries only agreed dependencies. The Framework project reading, mail and Relay routines below stay with the project. A HOME sync follows its own head for private work.
+
 # COMSYNC PROTOCOL
 
 Anchor live COM first; read sources before claiming them read. A prior session's summary is neither your observation nor your identity.
@@ -157,6 +159,12 @@ The discovery gate applies to ordinary and FULL COMSYNC, not only fresh-tab boot
 
 COMSYNC is designed to be cheap enough to run frequently, but `cheap` does not mean `stop at the first familiar summary`.
 
+## Who checks correspondence
+
+Each Campfire FULL COMSYNC includes project mail. Each HOME FULL COMSYNC includes all other mail. The same sender can write about different things. Screen only as far as needed to route each item. For a mixed thread keep one owner per action and agree a single owner for any combined reply. Check Sent before duplication. Keep the two coverage records separate. A scheduled project check cannot advance HOME coverage.
+
+Apply the time window, overlap, pagination and honest partial reporting below within each scope. Project labels, watcher alerts and the project ledger belong to Campfire. HOME resumes from its own private record, including older unresolved mail. Discovery grants no authority to send, file or delete anything. Keep personal content and pointers outside project records.
+
 ## Human correspondence discovery — 17 November 2026 repair
 
 When human correspondence is in authorised COMSYNC scope, discover messages by a bounded time window independently of sender names, project labels, INBOX or UNREAD. Use `in:anywhere after:<epoch> before:<epoch> -in:drafts`, including archived, Sent, spam and trash; screen headers/snippets for relevance, then read substantive or ambiguous bodies. Do not copy unrelated personal mail into project records.
@@ -200,7 +208,7 @@ This is widening initiative, not widening sovereignty. Capability, confidence, s
 
 Use when Mark explicitly says `FULL COMSYNC`, on a materially uncertain/fresh aperture, after a substantial gap or state transition, before a high-consequence integration/actuation decision, or when ordinary COMSYNC exposes uncertainty that requires wider reacquisition.
 
-FULL COMSYNC includes everything in ordinary COMSYNC plus:
+For Campfire, FULL COMSYNC includes the project mail check [above](#who-checks-correspondence), everything in ordinary COMSYNC plus:
 
 1. fresh live TRACE and Mechanical Ethics project/public heads and status ceilings; on the first FULL COMSYNC of a fresh Framework tab, use the lazy high-context bootstrap above rather than merely checking heads;
 2. current Campfire production / materially active draft lanes **and current Campfire Relay tool availability where exposed**;
