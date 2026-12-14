@@ -4,6 +4,8 @@ Mark uses “bootstrap for speech”, “bootstrap voice”, “bootstrap voice 
 
 If HOME is already selected, use the [HOME restart](HOME_HEAD.md#start-in-home) for both speech and text. Keep its handover in Mark’s private saved files. A headset cue alone selects no role.
 
+Close every spoken reply to Mark with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Say the agent names and flags naturally, or “COMSYNC none”.
+
 ## Come back to the conversation
 
 1. Start with Mark’s most recent words in the current text or voice conversation. For a Campfire handover, open the [working Voice head](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/VOICE_COMHEAD.md#resume-from-the-campfire). Only an authorised Campfire session follows its private speech notes. [PR 956](https://github.com/markgoodbody-bit/COM/pull/956) identifies the working revision. If it has closed, use the [successor rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision).

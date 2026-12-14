@@ -4,6 +4,8 @@
 
 For a headset restart such as “bootstrap for speech” or “bootstrap voice”, use the [Voice Campfire entry](continuity/VOICE_START.md). It starts from the live conversation.
 
+End every reply to Mark in speech and text with the [COMSYNC closing line](COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
 ## If the user says `COMSYNC`
 
 Treat it as a **command to synchronize project coordination and then continue worthwhile permitted work**, not a question asking for the definition of COM.

@@ -148,6 +148,37 @@ class COMHeadChecks(unittest.TestCase):
         self.assertIn("ROLE_ROUTES.md", restart)
         self.assertIn("ACTIVE_THREAD_POINTER.md#working-com-revision", restart)
 
+    def test_same_revision_includes_assignments_and_reply_rule(self):
+        pointer = (ROOT / "coordination/ACTIVE_THREAD_POINTER.md").read_text(encoding="utf-8")
+        start = pointer.split("## Working COM revision", 1)[1].split("\n## ", 1)[0]
+        for item in ("this pointer", "Build restart", "COM_PROTOCOL_WORKING.md"):
+            self.assertIn(item, start)
+        rules = (ROOT / "COM_PROTOCOL_WORKING.md").read_text(encoding="utf-8")
+        self.assertIn("### COMSYNC closing line", rules)
+        self.assertIn("COMSYNC Build (myself, priority), CC", rules)
+        self.assertIn("COMSYNC NONE", rules)
+        self.assertNotIn("Next COMSYNC: <one named aperture>", rules)
+        for name in ("NEXT_BUILD_BOOTSTRAP.md", "VOICE_START.md", "CODEX_HEAD.md", "HOME_HEAD.md"):
+            with self.subTest(name=name):
+                entry = (ROOT / "continuity" / name).read_text(encoding="utf-8")
+                self.assertIn("COM_PROTOCOL_WORKING.md#comsync-closing-line", entry)
+
+    def test_standing_work_reaches_the_project_roles(self):
+        pointer = (ROOT / "coordination/ACTIVE_THREAD_POINTER.md").read_text(encoding="utf-8")
+        restart = (ROOT / "continuity/NEXT_BUILD_BOOTSTRAP.md").read_text(encoding="utf-8")
+        for anchor in ("#please-start-from-here", "#the-human-record", "#project-priorities"):
+            self.assertIn("ACTIVE_THREAD_POINTER.md" + anchor, restart)
+        for role in ("build", "codex", "cc"):
+            self.assertIn("coordination/ACTIVE_THREAD_POINTER.md", self.table[role][1])
+        priorities = pointer.split("## Project priorities\n", 1)[1].split("\n## ", 1)[0]
+        self.assertLess(priorities.index("Direct requests"), priorities.index("Please Start From Here"))
+        self.assertLess(priorities.index("Please Start From Here"), priorities.index("The Human Record"))
+        for text in ("Codex Windows", "project CC", "both projects", "Work and HOME", "specific need"):
+            self.assertIn(text, priorities)
+        for label in ("Work", "Claude Work"):
+            self.assertEqual(select(self.table, label), "unassigned")
+        self.assertEqual(select(self.table, "HOME"), "home")
+
     def test_codex_restart_from_each_project_head(self):
         target = "continuity/CODEX_HEAD.md"
         self.assertEqual(self.table["codex"][1].count(target), 1)

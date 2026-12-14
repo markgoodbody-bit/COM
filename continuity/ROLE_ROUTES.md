@@ -9,6 +9,8 @@ The working handoff lives in `continuity/COMHEADS.md`. The destinations below ow
 
 Speech is an available Campfire mode across model versions. A reader given a speech cue can use [Voice Campfire](VOICE_START.md) and keep its established role. The role registry below handles a change of role or a team sync.
 
+End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
 ## Select once
 
 Establish a role from the aperture's own durable local configuration or an

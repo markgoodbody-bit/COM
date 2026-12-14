@@ -4,6 +4,10 @@ A fresh session can reach the [working COM handover](https://github.com/markgood
 
 For an established HOME session, start with the [HOME restart](HOME_HEAD.md#start-in-home) in text or speech.
 
+[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Project priorities](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities) · [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line)
+
+**14 December, evening.** Build can use spare capacity for Please Start From Here, then The Human Record, with Codex Windows and project CC available for both. Direct work and commitments take precedence. Work and HOME may give occasional feedback. Involve them only for a specific need.
+
 ## Codex Windows
 
 [Start Codex Windows](CODEX_HEAD.md) using the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). While [PR 956](https://github.com/markgoodbody-bit/COM/pull/956) is open, read the [Windows handover on its working branch](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md#codex-windows) at the resolved PR head. Check [#873](https://github.com/markgoodbody-bit/COM/issues/873) for subsequent decisions.
