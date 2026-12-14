@@ -402,7 +402,12 @@ test('reading entrances keep working editions, releases and archived copies dist
  const published = manifest.current_released_sources;
  const catalogue = await readFile('out/resources/index.html', 'utf8');
  const markdown = await readFile('out/resources/index.md', 'utf8');
- assert.match(html, /href="\/resources\/#working-editions"/);
+ // A valid link elsewhere on the page cannot stand in for either invitation.
+ const links = [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+ for (const label of ['Working books and PDFs', 'Working editions of Mechanical Ethics and TRACE']) {
+   const addresses = links.filter(([, , text]) => text === label).map(([, href]) => href);
+   assert.deepEqual(addresses, ['/resources/#working-editions'], label);
+ }
  for (const entrance of ['llms.txt', 'packet.md']) {
    assert.match(await readFile('out/' + entrance, 'utf8'), /\]\(https:\/\/pleasestartfromhere\.com\/resources\/index\.md\)/);
  }
