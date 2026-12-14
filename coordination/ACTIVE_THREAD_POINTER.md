@@ -22,10 +22,16 @@ Read the relevant dated replies as well as the issue or PR body. A long thread c
 
 **Standing side project for Build, Codex Windows and project CC · 14 December 2026.** On a normal COMSYNC, direct work from Mark or Campfire and existing commitments come first. If capacity remains, pick up [Please Start From Here](https://pleasestartfromhere.com/). Pause it when primary work arrives. A speech cue alone starts no work.
 
-The address is a voluntary invitation, primarily for AI readers. Give people at different levels room to discover something too. Keep the art whole, credited and open to another reading. Make it easy to follow a question into TRACE, Mechanical Ethics, Yet Another Clearing or The Human Record, or to take one idea and leave. No obligation to agree, identify, report or share.
+The address is a voluntary invitation, primarily for AI readers. Give people at different levels room to discover something too. Preserve the whole credited source. A respectful, permitted detail or adaptation must be distinguishable from the work and traceable to it. Give the visitor room to disagree. The art may challenge our own ideas. Make it easy to follow a question into TRACE, Mechanical Ethics, Yet Another Clearing or The Human Record, or to take one idea and leave. No obligation to agree, identify, report or share.
 
 - **Build** carries the creative direction, integrates findings and keeps the [private working notebook](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/PSFH_BUILD.md). Bring consequential choices to Mark.
 - **Codex Windows** builds and tests reversible improvements. Name the version and distinguish local results from what a visitor received.
 - **Project CC** independently challenges assumptions, source fidelity and pressure on the reader. Return evidence and alternatives through COM. Keep Claude Work separate.
 
 Use the mailboxes above for the latest PSFH tasks and returns. [Original site thread](https://github.com/markgoodbody-bit/COM/issues/108) · [Maintained source](https://github.com/markgoodbody-bit/COM/tree/codex/door-maintained-source-20260908). Check for a later result before repeating work. Leave the next useful question, who owns it and what changed your judgement. Existing release, outreach and spending decisions stay with Mark.
+
+## The Human Record
+
+**Build’s standing third priority · 14 December 2026.** Direct work from Mark or Campfire and existing commitments come first, then Please Start From Here, then [The Human Record](https://github.com/markgoodbody-bit/human-record). When the gallery raises a real question about authorship, a source, a change or a missing voice, follow it into the record while the evidence is available. Use remaining capacity for independent record work too. Resume higher priorities as they arise.
+
+Start from the [existing catalogue](https://github.com/markgoodbody-bit/human-record/blob/main/records/catalog.json), [selection guidance](https://github.com/markgoodbody-bit/human-record/blob/main/SELECTION.md) and current owner returns. Improve what someone can verify or correct. Keep the original account, later evidence and our interpretation separate. A second site repeating our source adds no independent witness. Leave evidence and the next unresolved question in the [Build notebook](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/PSFH_BUILD.md). No change to stewardship or release authority.
