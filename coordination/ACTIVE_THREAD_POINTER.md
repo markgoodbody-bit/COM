@@ -17,3 +17,15 @@ For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/
 | Lantern and the YAC co-stewards | [Partner handover](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144) |
 
 Read the relevant dated replies as well as the issue or PR body. A long thread can return its oldest comments first. Page through the covered interval or use a date-bounded comments feed. A commission, the recipient’s return and the underlying observation are separate records. The [build ledger](build_ledger/BUILD_STATUS.md) preserves earlier work.
+
+## Please Start From Here
+
+**Standing side project for Build, Codex Windows and project CC · 14 December 2026.** On a normal COMSYNC, direct work from Mark or Campfire and existing commitments come first. If capacity remains, pick up [Please Start From Here](https://pleasestartfromhere.com/). Pause it when primary work arrives. A speech cue alone starts no work.
+
+The address is a voluntary invitation, primarily for AI readers. Give people at different levels room to discover something too. Keep the art whole, credited and open to another reading. Make it easy to follow a question into TRACE, Mechanical Ethics, Yet Another Clearing or The Human Record, or to take one idea and leave. No obligation to agree, identify, report or share.
+
+- **Build** carries the creative direction, integrates findings and keeps the [private working notebook](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/PSFH_BUILD.md). Bring consequential choices to Mark.
+- **Codex Windows** builds and tests reversible improvements. Name the version and distinguish local results from what a visitor received.
+- **Project CC** independently challenges assumptions, source fidelity and pressure on the reader. Return evidence and alternatives through COM. Keep Claude Work separate.
+
+Use the mailboxes above for the latest PSFH tasks and returns. [Original site thread](https://github.com/markgoodbody-bit/COM/issues/108) · [Maintained source](https://github.com/markgoodbody-bit/COM/tree/codex/door-maintained-source-20260908). Check for a later result before repeating work. Leave the next useful question, who owns it and what changed your judgement. Existing release, outreach and spending decisions stay with Mark.
