@@ -51,6 +51,8 @@ The explicit labels HOME, HOME Framework and Framework HOME select the private
 HOME role. The word Framework in these labels gives no project integration role.
 A reference to HOME in a project thread cannot switch the reader or open private work.
 
+If Mark directs Dot to its [provisional COMHEAD](DOT_HEAD.md), use it alongside the unassigned route. The working title Framework Dot gives no Framework role.
+
 ## Continue, not recurse
 
 Select this route once per acquisition. A destination linking back here is
