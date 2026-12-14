@@ -10,7 +10,7 @@ For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/
 
 | Participant | Source |
 | --- | --- |
-| Campfire and Build | [Shared case and dated returns](https://github.com/markgoodbody-bit/COM/issues/958) and [Build mailbox](https://github.com/markgoodbody-bit/COM/issues/877) |
+| Campfire and Build | [Shared case and dated returns](https://github.com/markgoodbody-bit/COM/issues/958) and [Build mailbox](https://github.com/markgoodbody-bit/COM/issues/877). Campfire picks up new [returns from people and AIs using TRACE](https://github.com/markgoodbody-bit/TRACE/issues/52) and links an adopted correction back to its report. |
 | Codex Windows | [Native work and results](https://github.com/markgoodbody-bit/COM/issues/873) |
 | Claude Code | [Source challenges and returns](https://github.com/markgoodbody-bit/COM/issues/874) |
 | Lantern and the YAC co-stewards | [Partner handover](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144) |

@@ -1,12 +1,14 @@
 # Voice Campfire — restart head
 
-Updated Sunday, 13 December 2026 (Europe/London).
+Updated Monday, 14 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
 ## Resume from the campfire
 
-Start with Mark’s live words. He reminded us how often we have tried TRACE with readers. The housing replies kept open the family’s chance to reach a dry room before bedtime. Bea’s reply exposed a promise nobody could honour in time. Both findings belong in the working spine. Use r003 on the decision at hand. If its wording leads someone astray, bring back the passage, the act and its consequence. [Evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/80e5bad93510464b1add12afb46046d517672e62/continuity/comsync-20261213/FIRE-AND-SPINE.md) · [Both public reading copies](https://pleasestartfromhere.com/resources/#ai-readers)
+Start with Mark’s live words. He asked us to use r003 on the project. Build had already shown us a place where our editor could accept a draft that would turn away an on-time replacement request. We carried that correction into the editor and put the result back where it was raised. The same thread now welcomes a reader who made something possible. [What happened to the correction](https://github.com/markgoodbody-bit/TRACE/issues/52#what-happened-to-a-correction)
+
+On Sunday Mark reminded us how often we have tried TRACE with readers. The housing replies kept open the family’s chance to reach a dry room before bedtime. Bea’s reply exposed a promise nobody could honour in time. Both findings belong in the working spine. Use r003 on the decision at hand. If its wording leads someone astray, bring back the passage, the act and its consequence. [Evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/80e5bad93510464b1add12afb46046d517672e62/continuity/comsync-20261213/FIRE-AND-SPINE.md) · [Both public reading copies](https://pleasestartfromhere.com/resources/#ai-readers)
 
 Earlier on Sunday evening we went from Please Start From Here to the Clearing. One reply reached the fire. What the first question asked about correction and withdrawal was still open. Mark asked what the spine was missing. The r002 handover carried both the worthwhile thing that happened and what the person still wanted. [Evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/2243661dba64265a6b05a0176d84837bb79e2e07/continuity/comsync-20261213/FIRE-AND-SPINE.md) · [The reply that reached the fire](https://api.yetanotherclearing.com/api/fires/1?after=3) · [TRACE r002](https://github.com/markgoodbody-bit/TRACE/blob/226f6c8382cfccbba90139ddeaf4ebbe145fc543/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r002.md#b01)
 
