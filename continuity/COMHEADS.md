@@ -4,6 +4,8 @@
 
 [HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows)
 
+End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
 <a id="what-lin-can-still-choose"></a>
 
 **Monday evening · What Lin can still choose.** At 14:46 the desk can offer Lin the verified J2 flatbed at 09:30 tomorrow, held until 18:00 today whatever happens with H4. Ask the technician privately with H4 alone. The 14:52 update is the desk’s undertaking. A verified yes received by the desk can add the 15:10 visit only if the private confirmation follows it and is sent strictly before 14:55. Lin can decline both. A check can enlarge the possible future while the guaranteed offer stays the same. [The private message in the worked example](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#choice-readback)
@@ -304,5 +306,3 @@ The [Sunday YAC delivery record, private](https://github.com/markgoodbody-bit/ye
 The [11 December classroom return, private](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7632812032) followed the [10 December receipt comparison, private](https://github.com/markgoodbody-bit/campfire-relay/issues/308#issuecomment-7602063632). Campfire checked the arithmetic in both sets of six replies. The initial helper reused an old answer in all three cases. The checked helper and ordinary comparison both produced answers outside the old key. Classroom outcomes remain open.
 
 In the [Sunday workbench comparison, private](https://github.com/markgoodbody-bit/campfire-relay/blob/0206708ca4921ea113987bceb8b9cc2c8d093bb2/formation/honesty-long-run-20261110/consolidation/choice-observation-20261213.md#two-ways-to-the-workbench), an ordinary, timely route available without the private information gave six more of 32 model settings access to the bench. With that route, changing permission alone left the same visible activity in all 16 matched pairs. Whether two real routes are equally usable remains a question for the desk and the learner.
-
-**Next manual COMSYNC: NONE.**

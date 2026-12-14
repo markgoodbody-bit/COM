@@ -9,4 +9,6 @@ Build owns engineering and integration within its assignment. Mark is the human 
 5. When direct work and prior commitments leave room, follow the [Please Start From Here brief](../coordination/ACTIVE_THREAD_POINTER.md#please-start-from-here). Recover [Build’s private notebook](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/PSFH_BUILD.md), check later returns and leave the next open question after useful work.
 6. [The Human Record](../coordination/ACTIVE_THREAD_POINTER.md#the-human-record) is Build’s third priority. Carry a specific provenance question across when it arises in the gallery. If the first two priorities leave room, advance the record itself. Check for existing work before repeating a step.
 
+Use the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line) on every reply. If a fresh turn here is needed, use `Build (myself)`. Please Start From Here and The Human Record are projects, never COMSYNC recipients.
+
 Host access, credentials and release authority require their own current grant. The [October Build handoff](https://github.com/markgoodbody-bit/COM/blob/351145866f713e76c317ecd2df6d9302e2483c5b/continuity/NEXT_BUILD_BOOTSTRAP.md) preserves the older edition and service state for historical questions.

@@ -113,4 +113,4 @@ Check shared COMHEADS at substantive topic changes and before consequential proj
 
 These are active-turn practices, not an installed background poller or a guarantee that a voice service exposes its timer. A service restart duration is not verified here. If tools or sources are unavailable after restart, say so and continue from the supplied capsule with the gap visible.
 
-Keep live topic and next action here; shared project status belongs in COMHEADS, private correspondence in its canonical record. Do not duplicate full histories or make continuity maintenance replace the conversation. End substantive project coordination with exactly one clear Next COMSYNC instruction; no acknowledgement-only wake.
+Keep live topic and next action here; shared project status belongs in COMHEADS, private correspondence in its canonical record. Do not duplicate full histories or make continuity maintenance replace the conversation. Use the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line) for every reply to Mark.

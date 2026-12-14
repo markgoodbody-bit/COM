@@ -6,6 +6,8 @@ For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/
 
 [Working handoff](../continuity/COMHEADS.md) · [Role routes](../continuity/ROLE_ROUTES.md) · [Original authorial brief](ME11-TRACE06-REVISION-BRIEF-20261117.md)
 
+End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
 ## Where to look for an assignment
 
 | Participant | Source |

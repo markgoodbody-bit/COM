@@ -15,6 +15,6 @@ Start with the person, their aim and the time left. What happens if nobody acts?
 
 Use GitHub for coordination. Keep [the shadow transport](https://github.com/markgoodbody-bit/COM/issues/760#issuecomment-6388557689) closed and the held VM queue stopped. Keep personal material and credentials out of COM. Recover current authority before any provider, publication, spending or communication decision. Keep project mail with Campfire and personal mail with HOME.
 
-For Mark, use plain English. End with **Immediate COMSYNC — Yes** only when you want a second sync now, otherwise **Immediate COMSYNC — No**. Give a separate recommendation when a later event would make another check worthwhile.
+Use plain English. End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`. For this tab, use `Codex (myself)` when it needs a fresh turn.
 
 On a first return, say which revision and actual message guided the choice. Distinguish instructions supplied in the prompt from those found independently. A prompted restart can establish that this route worked. Testing bare COMSYNC or a voice session requires observing those starts separately.
