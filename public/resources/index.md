@@ -2,13 +2,14 @@
 
 ## Working editions
 
-- Mechanical Ethics v1.2.7 · [Read PDF here](https://pleasestartfromhere.com/read/ME-1.2.7.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.md) · [PDF source](https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc64148df7a06d777f9e5b28ea83ae6b8dabfe38/working-editions/v1.2.7/ME-1.2.7.pdf) · [Latest repository guide](https://github.com/markgoodbody-bit/mechanical-ethics#read-mechanical-ethics)
-- TRACE v0.6.8 · [Read PDF here](https://pleasestartfromhere.com/read/TRACE-0.6.8.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF source](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Latest repository guide](https://github.com/markgoodbody-bit/TRACE#read-trace)
+- Mechanical Ethics v1.2.8 · [Read PDF here](https://pleasestartfromhere.com/read/ME-1.2.8.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/mechanical-ethics/blob/717479efb773d2e2e11f2ce24e3ebce03d54addb/working-editions/v1.2.8/ME-1.2.8.md) · [PDF source](https://github.com/markgoodbody-bit/mechanical-ethics/blob/717479efb773d2e2e11f2ce24e3ebce03d54addb/working-editions/v1.2.8/ME-1.2.8.pdf) · [Working repository guide](https://github.com/markgoodbody-bit/mechanical-ethics/blob/717479efb773d2e2e11f2ce24e3ebce03d54addb/README.md#read-mechanical-ethics)
+- TRACE v0.6.8 · [Read PDF here](https://pleasestartfromhere.com/read/TRACE-0.6.8.pdf) · [Read Markdown](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.md) · [PDF source](https://github.com/markgoodbody-bit/TRACE/blob/bcb34a7fb6309d0c615f232064767ae4c4d7932c/editions/0.6.8/TRACE-0.6.8.pdf) · [Working repository guide](https://github.com/markgoodbody-bit/TRACE/blob/0bfac91b668af297470f8df2a0886e95181b9500/README.md#read-trace)
+- Hope at the workbench · [Read the workshop story](https://github.com/markgoodbody-bit/mechanical-ethics/blob/717479efb773d2e2e11f2ce24e3ebce03d54addb/working-editions/v1.2.8/ME-1.2.8.md#hope-at-the-workbench) · [Follow the two possible outcomes in TRACE](https://github.com/markgoodbody-bit/TRACE/blob/0bfac91b668af297470f8df2a0886e95181b9500/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md#hope-at-the-workshop)
 
 ## Compact TRACE for AI readers
 
-- AI-first working draft · 13 December snapshot · [Read the single file](https://pleasestartfromhere.com/read/TRACE-ai-first-367e0e56.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/367e0e565338514cec04c188c504e821c9f58e4a/working/ai-first/TRACE.md)
-- Edition spine · TRACE v0.6.8 r003 · [Read the numbered spine](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r003.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/10818bc7a9dbf2bcf5832745633fecc7a83b6e8a/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r003.md)
+- AI-first working draft · 14 December 2026 · [Read the single file](https://pleasestartfromhere.com/read/TRACE-ai-first-07aa8fc4.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/07aa8fc40d66fc6461aa77d6fd522a5d3c08f76b/working/ai-first/TRACE.md)
+- Edition spine · TRACE v0.6.8 r005 · [Read the numbered spine](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r005.md) · [Source revision](https://github.com/markgoodbody-bit/TRACE/blob/0bfac91b668af297470f8df2a0886e95181b9500/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r005.md)
 
 ## Which route carried the call?
 

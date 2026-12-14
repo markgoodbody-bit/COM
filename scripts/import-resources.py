@@ -14,6 +14,7 @@ from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import xml.etree.ElementTree as ET
+from datetime import date
 from urllib.parse import unquote, urlsplit
 
 HERE = Path(__file__).resolve().parent
@@ -289,11 +290,16 @@ def assemble(root, output, previous=None):
     for book_title, book, pdf in [('Mechanical Ethics', me_working, 'me_pdf'), ('TRACE', trace_working, 'trace_pdf')]:
         working_books.append((book_title + ' v' + book['version'], [
             ('Read PDF here', BASE + downloads[pdf]['path']), ('Read Markdown', book['book']),
-            ('PDF source', book['pdf']), ('Latest repository guide', book['repository_guide']),
+            ('PDF source', book['pdf']), ('Working repository guide', book['repository_guide']),
         ]))
+    hope = working['hope']
+    working_books.append(('Hope at the workbench', [
+        ('Read the workshop story', hope['mechanical_ethics']),
+        ('Follow the two possible outcomes in TRACE', hope['trace']),
+    ]))
     working_html, working_md = edition_section('Working editions', 'working-editions', working_books)
     ai_html, ai_md = edition_section('Compact TRACE for AI readers', 'ai-readers', [
-        ('AI-first working draft · 13 December snapshot', [
+        (f"AI-first working draft · {date.fromisoformat(working['as_of']):%d %B %Y}", [
             ('Read the single file', BASE + downloads['ai_first']['path']),
             ('Source revision', downloads['ai_first']['source'])]),
         ('Edition spine · TRACE v' + trace_working['version'] + ' ' + downloads['edition_spine']['revision'], [

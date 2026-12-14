@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.62 · 13 December 2026
+Please Start From Here · Reader change log · Edition 0.8.63 · 14 December 2026
+
+### D107
+
+14 December 2026 — Hope at the workbench.
+
+A learner gets a turn, misses it, or finds something else they want to make. The catalogue links the story in Mechanical Ethics 1.2.8 to its worked example in TRACE 0.6.8 spine r005 and offers both updated AI reading files. [Resources](/resources/)
 
 ### D106
 

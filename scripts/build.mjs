@@ -115,10 +115,9 @@ await copyExplore();
 await writeHumanMap(path.join(root, 'public'), path.join(root, 'out'));
 await mkdir(path.join(root, 'out/discussion'), { recursive: true });
 for (const [name, bytes] of discussionFiles) await writeFile(path.join(root, 'out/discussion', name), bytes);
-await mkdir(path.join(root, 'out/read'), { recursive: true });
 const reading = sourceManifest.working_reading_sources;
-for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? [])]) {
-  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path)) {
+for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay]) {
+  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && file.path !== '/examples/hold_coverage.py') {
     throw new Error('Unexpected reading file path: ' + file.path);
   }
   const relative = file.path.slice(1);
@@ -126,7 +125,9 @@ for (const file of [...Object.values(reading.downloads), ...(reading.previous_do
   if (bytes.length !== file.bytes || createHash('sha256').update(bytes).digest('hex') !== file.sha256) {
     throw new Error('Reading copy differs from its source: ' + relative);
   }
-  await writeFile(path.join(root, 'out', relative), bytes);
+  const target = path.join(root, 'out', relative);
+  await mkdir(path.dirname(target), { recursive: true });
+  await writeFile(target, bytes);
 }
 await writeViews(path.join(root, 'public'), path.join(root, 'out'));
 // Reviewed reader history is separately pinned; preserve its exact source bytes.

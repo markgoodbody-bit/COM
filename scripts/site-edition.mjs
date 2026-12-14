@@ -1,4 +1,4 @@
-export const SITE_EDITION = '0.8.62';
+export const SITE_EDITION = '0.8.63';
 
 // Editorial revision date, never a build-clock/checkout/linked-project freshness.
 export function assertRevisionDate(manifest, history) {
