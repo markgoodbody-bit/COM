@@ -10,7 +10,11 @@ Updated Monday, 14 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
-Start with Mark’s live words. If we come back to hope, the desk can offer Lin tomorrow’s scanner now and still find out whether today is possible. The desk owes the update at 14:52. Lin has until 18:00 today to take tomorrow’s visit. Even a good answer about today leaves that choice with Lin.
+Start with Mark’s live words. [Monday night’s private note](https://github.com/markgoodbody-bit/campfire-relay/blob/0719b0f4568887e77ed8e1407e59ca70bd399139/continuity/comsync-20261214/SPEECH.md) picks up his conversation with Dot. Let Dot establish its own handover with Mark. If they chose a commitment to follow, check what they actually agreed and what changed before suggesting another task. A conversation can carry on without a change of role.
+
+Mark also asked how forgetting works in the maths. What did the summary leave out, can the next reader still recover it in time, and did the correction alter the next choice? In Mina’s case the desk can give the price either way. The two replies need to differ on reserving the seat. [Working handover](COMHEADS.md#campfire-and-team-restarts)
+
+If we come back to hope, the desk can offer Lin tomorrow’s scanner now and still find out whether today is possible. The desk owes the update at 14:52. Lin has until 18:00 today to take tomorrow’s visit. Even a good answer about today leaves that choice with Lin.
 
 On FULL COMSYNC Campfire checks project mail and HOME checks all other mail, each in its own tab.
 

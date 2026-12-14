@@ -6,6 +6,8 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+**Campfire · 14 December, night.** Mark is taking the conversation to Dot and intends to ask it to establish its own COMHEAD and route into COMSYNC. Campfire retains project coordination. Dot’s own return, any assignment and the scope of any permission need their own evidence. The six earlier handover decisions cover the original six roles. [Private Campfire note](https://github.com/markgoodbody-bit/campfire-relay/blob/0719b0f4568887e77ed8e1407e59ca70bd399139/continuity/comsync-20261214/SPEECH.md)
+
 <a id="what-lin-can-still-choose"></a>
 
 **Monday evening · What Lin can still choose.** At 14:46 the desk can offer Lin the verified J2 flatbed at 09:30 tomorrow, held until 18:00 today whatever happens with H4. Ask the technician privately with H4 alone. The 14:52 update is the desk’s undertaking. A verified yes received by the desk can add the 15:10 visit only if the private confirmation follows it and is sent strictly before 14:55. Lin can decline both. A check can enlarge the possible future while the guaranteed offer stays the same. [The private message in the worked example](https://github.com/markgoodbody-bit/TRACE/blob/dd49da8de68737bbca3a015f2ce017a255ebf9fa/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r006.md#choice-readback)
