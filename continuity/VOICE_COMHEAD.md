@@ -6,6 +6,8 @@ Updated Monday, 14 December 2026 (Europe/London).
 
 ## Resume from the campfire
 
+On Monday we came back to Lin’s scanner booking. Twice the same reader held off confirming today’s room. Both times Lin missed the offer of tomorrow’s verified flatbed. Our scheduled engineering reader could name the fact in the December handover that shaped its decision. If Mark returns to these cases, start with the words that reached each recipient while they could still act. [Monday’s handover and Lin’s choice](COMHEADS.md#monday-handover-and-lins-choice)
+
 Start with Mark’s live words. When we asked how to make a better future, he named hope. Follow the newcomer to the workbench. They try a repair and discover they would like to draw the next page of the guide. What could the keeper make possible with them now? An empty list for the repair class also fits a workshop that kept its tools locked. The new working ME 1.2.8 and TRACE 0.6.8 spine r005 carry both outcomes. [Hope at the workbench and the maths](COMHEADS.md#hope-at-the-workbench)
 
 Earlier on Monday Mark asked us to use r003 on the project. Build had already shown us a place where our editor could accept a draft that would turn away an on-time replacement request. We carried that correction into the editor and put the result back where it was raised. The same thread now welcomes a reader who made something possible. [What happened to the correction](https://github.com/markgoodbody-bit/TRACE/issues/52#what-happened-to-a-correction)
