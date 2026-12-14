@@ -17,7 +17,7 @@ test('a Windows checkout preserves the replay hash', {skip: !existsSync('.git')}
   assert.equal(createHash('sha256').update(bytes).digest('hex'), replay.sha256);
 });
 
-test('live check catches stale reading routes even when the manifest is correct', async t => {
+test('live check catches stale entrances and reading files even when the manifest is correct', async t => {
   const {working_reading_sources: reading} = JSON.parse(await readFile('out/manifest.json'));
   const preview = await createPreviewServer();
   const faults = new Map();
@@ -33,6 +33,24 @@ test('live check catches stale reading routes even when the manifest is correct'
     timeout: 30000,
   });
   await verify();
+
+  // All the downloads still work. Only the links offered to arriving readers change.
+  const start = await readFile('out/explore/start.json', 'utf8');
+  const earlier = reading.previous_downloads.findLast(file => file.path.startsWith('/read/TRACE-ai-first-'));
+  const oldStart = start.replace(reading.downloads.ai_first.path, earlier.path);
+  const archiveOnly = html.replaceAll('/resources/#working-editions', '/resources/#archive');
+  assert.notEqual(archiveOnly, html);
+  assert.notEqual(oldStart, start);
+  faults.set('/', res => res.end(archiveOnly));
+  faults.set('/explore/start.json', res => res.end(oldStart));
+  await assert.rejects(verify(), error => {
+    assert.equal(error.code, 1);
+    assert.ok(error.stderr.includes('public:/: sha256'));
+    assert.ok(error.stderr.includes('public:/explore/start.json: sha256'));
+    return true;
+  });
+  faults.clear();
+
   const current = reading.downloads.edition_spine.path;
   const stale = await readFile('out' + reading.previous_downloads[0].path);
   faults.set(current, res => res.end(stale));
@@ -421,17 +439,21 @@ test('reading entrances keep working editions, releases and archived copies dist
 
 test('local working copies and the call case are reachable from the reading entrances', async () => {
  const site = 'https://pleasestartfromhere.com';
- const {working_reading_sources: working} = JSON.parse(await readFile('out/manifest.json'));
+ const {working_reading_sources: working, routes} = JSON.parse(await readFile('out/manifest.json'));
  const catalogue = await readFile('out/resources/index.html', 'utf8');
  const markdown = await readFile('out/resources/index.md', 'utf8');
  const orientation = await readFile('out/llms.txt', 'utf8');
  const packet = await readFile('out/packet.md', 'utf8');
  assert.ok(catalogue.includes('<h1>Read TRACE and Mechanical Ethics</h1>'));
  assert.ok(markdown.startsWith('# Read TRACE and Mechanical Ethics\n'));
- const start = JSON.parse(await readFile('out/explore/start.json'));
- assert.equal(new URL(start.routes.trace_ai_first, site + '/explore/').pathname, working.downloads.ai_first.path);
- assert.equal(new URL(start.routes.working_catalogue, site + '/explore/').href, site + '/resources/index.md');
- assert.equal(new URL(start.routes.call_routing, site + '/explore/').href, site + '/resources/#call-routing');
+ assert.equal(routes.human_reading, '/');
+ assert.equal(routes.reader_start, '/explore/start.json');
+ const startUrl = site + routes.reader_start;
+ assert.ok(html.includes('href="' + startUrl + '"'));
+ const start = JSON.parse(await readFile('out' + routes.reader_start));
+ assert.equal(new URL(start.routes.trace_ai_first, startUrl).href, site + working.downloads.ai_first.path);
+ assert.equal(new URL(start.routes.working_catalogue, startUrl).href, site + '/resources/index.md');
+ assert.equal(new URL(start.routes.call_routing, startUrl).href, site + '/resources/#call-routing');
  assert.deepEqual([working.mechanical_ethics.version, working.trace.version], ['1.2.8', '0.6.8']);
  assert.deepEqual(Object.keys(working.downloads).sort(), ['ai_first', 'edition_spine', 'me_pdf', 'trace_pdf']);
  for (const [key, file] of Object.entries(working.downloads)) {

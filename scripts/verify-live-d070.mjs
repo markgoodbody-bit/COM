@@ -37,8 +37,12 @@ for(const file of reading){
   targets.push({label:'reading:'+file.path,path:file.path,expected:file.sha256,size:file.bytes});
 }
 targets.push({label:'public:/manifest.json',path:'/manifest.json',expected:sha256(manifest)});
-for(const path of ['/resources/','/resources/index.md','/resources/inventory.json','/llms.txt','/packet.md','/changes.md']){
-  const local=await readFile('out'+(path==='/resources/' ? '/resources/index.html' : path));
+// A current catalogue can still sit behind a stale homepage or JSON entrance.
+for(const path of [
+  '/', '/explore/start.json', '/resources/', '/resources/index.md',
+  '/resources/inventory.json', '/llms.txt', '/packet.md', '/changes.md',
+]){
+  const local=await readFile('out'+path+(path.endsWith('/') ? 'index.html' : ''));
   targets.push({label:'public:'+path,path,expected:sha256(local)});
 }
 
