@@ -1,4 +1,6 @@
-> **Lean Campfire entry (1 November 2026):** For an established Campfire's initial orientation, read COMHEADS + FRAMEWORK_HEAD via either successor pointer. The initial hot load is not a claim of FULL COMSYNC or complete project acquisition. Retained detailed rules below remain applicable by task/trigger; retrieve their relevant sections instead of automatically loading this whole file. Changed issue/PR-body discovery, identity/authority safeguards, required substantive source depth and partner ingress are not waived. Maintain current status only in COMHEADS; preserve history by pinned link rather than prepended deltas.
+> For Campfire, resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). Read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md) at that commit. For a whole-project request follow [the substantive sources](COMHEADS.md#read-the-project-itself).
+
+> [HOME Framework](HOME_HEAD.md) has its own private restart. A project sync uses the shared discovery rule and carries only agreed dependencies. The Framework project reading, mail and Relay routines below stay with the project. A HOME sync follows its own head for private work.
 
 # COMSYNC PROTOCOL
 
@@ -17,8 +19,8 @@ Keep routine sync **delta-first after one substantial FULL COMSYNC**. A request 
 
 ## Entry and role dispatch
 
-Bare `COMSYNC` invokes current coordination acquisition. First select a route
-once through [`COMHEADS.md`](COMHEADS.md) at the anchored COM revision. A durable
+Bare `COMSYNC` invokes current coordination acquisition. Resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision),
+read [COMHEADS](COMHEADS.md), and select a route once in [ROLE_ROUTES](ROLE_ROUTES.md) at that same commit. A durable
 local role or explicit human label may select a named route; otherwise use
 UNASSIGNED and generic COMS/HELLO in `COM_PROTOCOL_WORKING.md`. The Framework
 sequences below apply to established Framework, not automatically to every
@@ -157,6 +159,12 @@ The discovery gate applies to ordinary and FULL COMSYNC, not only fresh-tab boot
 
 COMSYNC is designed to be cheap enough to run frequently, but `cheap` does not mean `stop at the first familiar summary`.
 
+## Who checks correspondence
+
+Each Campfire FULL COMSYNC includes project mail. Each HOME FULL COMSYNC includes all other mail. The same sender can write about different things. Screen only as far as needed to route each item. For a mixed thread keep one owner per action and agree a single owner for any combined reply. Check Sent before duplication. Keep the two coverage records separate. A scheduled project check cannot advance HOME coverage.
+
+Apply the time window, overlap, pagination and honest partial reporting below within each scope. Project labels, watcher alerts and the project ledger belong to Campfire. HOME resumes from its own private record, including older unresolved mail. Discovery grants no authority to send, file or delete anything. Keep personal content and pointers outside project records.
+
 ## Human correspondence discovery — 17 November 2026 repair
 
 When human correspondence is in authorised COMSYNC scope, discover messages by a bounded time window independently of sender names, project labels, INBOX or UNREAD. Use `in:anywhere after:<epoch> before:<epoch> -in:drafts`, including archived, Sent, spam and trash; screen headers/snippets for relevance, then read substantive or ambiguous bodies. Do not copy unrelated personal mail into project records.
@@ -200,7 +208,7 @@ This is widening initiative, not widening sovereignty. Capability, confidence, s
 
 Use when Mark explicitly says `FULL COMSYNC`, on a materially uncertain/fresh aperture, after a substantial gap or state transition, before a high-consequence integration/actuation decision, or when ordinary COMSYNC exposes uncertainty that requires wider reacquisition.
 
-FULL COMSYNC includes everything in ordinary COMSYNC plus:
+For Campfire, FULL COMSYNC includes the project mail check [above](#who-checks-correspondence), everything in ordinary COMSYNC plus:
 
 1. fresh live TRACE and Mechanical Ethics project/public heads and status ceilings; on the first FULL COMSYNC of a fresh Framework tab, use the lazy high-context bootstrap above rather than merely checking heads;
 2. current Campfire production / materially active draft lanes **and current Campfire Relay tool availability where exposed**;
