@@ -60,6 +60,8 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 
 [Voice Campfire](VOICE_START.md) brings a new headset session back to the current conversation. The [Framework orientation](FRAMEWORK_HEAD.md) carries the standing hope for better restarts for people and agents. [Role routes](ROLE_ROUTES.md) and the [team mailboxes](../coordination/ACTIVE_THREAD_POINTER.md#where-to-look-for-an-assignment) carry the other starts and their returns.
 
+[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Please Start From Here](../coordination/ACTIVE_THREAD_POINTER.md#please-start-from-here) is the standing side project for Build, Codex Windows and project CC when direct work leaves room. See the latest returns before repeating a step.
+
 ## Codex Windows
 
 **14 December, evening GMT.** Start with the [Codex Windows restart](CODEX_HEAD.md), then check [#873](https://github.com/markgoodbody-bit/COM/issues/873) for later work. For a first run, check whether a newer reply changes any of these decisions.
