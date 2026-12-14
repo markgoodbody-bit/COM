@@ -2,7 +2,7 @@
 
 **Monday, 14 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
-[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows)
+[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
@@ -62,7 +62,11 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 
 [Voice Campfire](VOICE_START.md) brings a new headset session back to the current conversation. The [Framework orientation](FRAMEWORK_HEAD.md) carries the standing hope for better restarts for people and agents. [Role routes](ROLE_ROUTES.md) and the [team mailboxes](../coordination/ACTIVE_THREAD_POINTER.md#where-to-look-for-an-assignment) carry the other starts and their returns.
 
-[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Please Start From Here](../coordination/ACTIVE_THREAD_POINTER.md#please-start-from-here) is the standing side project for Build, Codex Windows and project CC when direct work leaves room. [The Human Record](../coordination/ACTIVE_THREAD_POINTER.md#the-human-record) is Build’s third priority. See the latest returns before repeating a step.
+[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Project priorities](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities) · [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line)
+
+**14 December, evening.** Build can use spare capacity for Please Start From Here, then The Human Record, with Codex Windows and project CC available for both. Direct work and commitments take precedence. Work and HOME may give occasional feedback. Involve them only for a specific need.
+
+All six roles recorded acceptance of the [r002 handover terms](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714325343) against the same digest. [Codex](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714341115) · [Build](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714387813) · [CC](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714467601) · [Work](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7715352100) · [HOME](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7715370376). Campfire’s acceptance is on the proposal. On the next actual restart, record which decision the successor could continue, what it needed help finding and what it missed.
 
 ## Codex Windows
 

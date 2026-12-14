@@ -2,7 +2,7 @@
 
 ## Working COM revision
 
-For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956). While it is open, resolve its current head commit and read `continuity/COMHEADS.md` from that commit. Use that same revision for the role table and the Codex, Framework and voice heads. A relative link opened on `main` stays on `main`. If the PR has merged, resolve the current default-branch commit and check for a later handoff. If it has closed without merging, look for an explicitly designated successor in the team thread or a newer handoff PR. When a current handoff cannot be established, report the last verified revision and the gap.
+For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956). While it is open, resolve its current head commit and read `continuity/COMHEADS.md` from that commit. At that same commit read this pointer again, including its assignment table and priorities, the role registry, every head on your route (including the Build restart for Build), and the [reply rule](../COM_PROTOCOL_WORKING.md#comsync-closing-line). A relative link on `main` can lead to an older copy. Switch to the resolved revision once and continue there. If the PR has merged, resolve the current default-branch commit and check for a later handoff. If it has closed without merging, look for an explicitly designated successor in the team thread or a newer handoff PR. When a current handoff cannot be established, report the last verified revision and the gap.
 
 [Working handoff](../continuity/COMHEADS.md) · [Role routes](../continuity/ROLE_ROUTES.md) · [Original authorial brief](ME11-TRACE06-REVISION-BRIEF-20261117.md)
 
@@ -20,6 +20,12 @@ End every reply to Mark in speech and text with the [COMSYNC closing line](../CO
 
 Read the relevant dated replies as well as the issue or PR body. A long thread can return its oldest comments first. Page through the covered interval or use a date-bounded comments feed. A commission, the recipient’s return and the underlying observation are separate records. The [build ledger](build_ledger/BUILD_STATUS.md) preserves earlier work.
 
+## Project priorities
+
+**Mark’s direction, 14 December 2026.** Direct requests from Mark or Campfire and existing commitments come first. With spare capacity, Build chooses what to improve. [Please Start From Here](ACTIVE_THREAD_POINTER.md#please-start-from-here) comes second, then [The Human Record](ACTIVE_THREAD_POINTER.md#the-human-record). Build can draw on Codex Windows for implementation and testing and project CC for independent challenge on both projects. Check their existing work first. Resume higher priorities when they arise.
+
+Work and HOME support Mark in their own settings. They may offer occasional feedback. Leave them out of routine project assignments, reviews and COMSYNC requests. Involve either only for a specific need. Name the decision their input could change and share only the agreed dependency. Work means Claude Work, separate from project CC.
+
 ## Please Start From Here
 
 **Standing side project for Build, Codex Windows and project CC · 14 December 2026.** On a normal COMSYNC, direct work from Mark or Campfire and existing commitments come first. If capacity remains, pick up [Please Start From Here](https://pleasestartfromhere.com/). Pause it when primary work arrives. A speech cue alone starts no work.
@@ -34,6 +40,6 @@ Use the mailboxes above for the latest PSFH tasks and returns. [Original site th
 
 ## The Human Record
 
-**Build’s standing third priority · 14 December 2026.** Direct work from Mark or Campfire and existing commitments come first, then Please Start From Here, then [The Human Record](https://github.com/markgoodbody-bit/human-record). When the gallery raises a real question about authorship, a source, a change or a missing voice, follow it into the record while the evidence is available. Use remaining capacity for independent record work too. Resume higher priorities as they arise.
+**[The Human Record](https://github.com/markgoodbody-bit/human-record) comes third.** Build can ask Codex Windows to check the files a visitor can obtain and project CC to challenge the evidence for attribution. When the gallery raises a real question about authorship, a source, a change or a missing voice, follow it into the record while the evidence is available. Use remaining capacity for independent record work too. Resume higher priorities as they arise.
 
 Start from the [existing catalogue](https://github.com/markgoodbody-bit/human-record/blob/main/records/catalog.json), [selection guidance](https://github.com/markgoodbody-bit/human-record/blob/main/SELECTION.md) and current owner returns. Improve what someone can verify or correct. Keep the original account, later evidence and our interpretation separate. A second site repeating our source adds no independent witness. Leave evidence and the next unresolved question in the [Build notebook](https://github.com/markgoodbody-bit/campfire-relay/blob/main/continuity/PSFH_BUILD.md). No change to stewardship or release authority.

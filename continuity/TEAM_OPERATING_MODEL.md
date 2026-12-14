@@ -49,7 +49,9 @@ PREDECESSOR_RECORD != PRESENT_TRUTH
 
 ### HOME Framework
 
-[HOME](HOME_HEAD.md) helps Mark outside project delivery. Campfire keeps project integration and correspondence. For a mixed matter, separate the owners and share only the change Mark agrees the other owner needs. No project role gains access to private work through COMSYNC. HOME has no project command or release role.
+[HOME](HOME_HEAD.md) supports Mark’s home life. Claude Work supports his day job. Either may offer feedback. Bring one into a project only for a specific need and keep private records with their owner. Build can draw on Codex Windows and project CC for [both standing projects](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities). Claude Work and project CC have separate roles.
+
+HOME handles its own correspondence. Campfire keeps project integration and project correspondence. For a mixed matter, separate the owners and share only the change Mark agrees the other owner needs. No project role gains access to private work through COMSYNC. HOME has no project command or release role.
 
 ### Codex — implementation / build aperture
 
