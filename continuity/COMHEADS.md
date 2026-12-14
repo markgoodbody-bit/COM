@@ -1,6 +1,8 @@
 # COMHEADS — current short handoff
 
-A fresh session can reach the [working COM handover](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md), resolve the [working revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision) and select its established role in [ROLE_ROUTES](ROLE_ROUTES.md). For a headset conversation, start at [Voice Campfire](VOICE_START.md). The notes below preserve the earlier handover.
+A fresh session can reach the [working COM handover](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md), resolve the [working revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision) and select its established role in [ROLE_ROUTES](ROLE_ROUTES.md). For a Campfire conversation, start at [Voice Campfire](VOICE_START.md). The notes below preserve the earlier handover.
+
+For an established HOME session, start with the [HOME restart](HOME_HEAD.md#start-in-home) in text or speech.
 
 ## Codex Windows
 

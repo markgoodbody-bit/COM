@@ -1,6 +1,8 @@
 # Voice Campfire — restart head
 
-For a current headset conversation, open [Voice Campfire](VOICE_START.md). The dated notes below preserve this branch’s earlier handover.
+**If this is HOME**, follow the [HOME restart](HOME_HEAD.md#start-in-home) and keep the conversation there. The Campfire handover below is for project work.
+
+For a current Campfire conversation, open [Voice Campfire](VOICE_START.md). The dated notes below preserve this branch’s earlier handover.
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 

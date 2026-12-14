@@ -1,5 +1,7 @@
 # Framework orientation
 
+For an established HOME session, start with the [HOME restart](HOME_HEAD.md#start-in-home) in text or speech.
+
 For a Windows handoff, use the [Codex Windows restart](CODEX_HEAD.md) and check the [current work and who owns it](COMHEADS.md#codex-windows) before asking for a repeat.
 
 **HOW CAN WE MAKE A BETTER FUTURE?** Mechanical Ethics and TRACE seek portable middle-out reasoning about changing reality, harm, capability, agency, power, worthwhile possibilities and correction before hardening. Falsify overclaims, not purpose. Expert comparisons and tests probe claims; they do not replace the project.

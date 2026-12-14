@@ -11,6 +11,7 @@ For the December handoff, open [COM PR 956](https://github.com/markgoodbody-bit/
 | Participant | Source |
 | --- | --- |
 | Campfire and Build | [Shared case and dated returns](https://github.com/markgoodbody-bit/COM/issues/958) and [Build mailbox](https://github.com/markgoodbody-bit/COM/issues/877) |
+| HOME Framework | [HOME start](../continuity/HOME_HEAD.md) for agreed dependencies only. Private work has no public mailbox. |
 | Codex Windows | [Restart](../continuity/CODEX_HEAD.md) · [Windows handover](../continuity/COMHEADS.md#codex-windows) · [Native work and results](https://github.com/markgoodbody-bit/COM/issues/873) |
 | Claude Code | [Source challenges and returns](https://github.com/markgoodbody-bit/COM/issues/874) |
 | Lantern and the YAC co-stewards | [Partner handover](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144) |
