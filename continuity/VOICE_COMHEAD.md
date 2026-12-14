@@ -6,7 +6,9 @@ Updated Monday, 14 December 2026 (Europe/London).
 
 ## Resume from the campfire
 
-Start with Mark’s live words. He asked us to use r003 on the project. Build had already shown us a place where our editor could accept a draft that would turn away an on-time replacement request. We carried that correction into the editor and put the result back where it was raised. The same thread now welcomes a reader who made something possible. [What happened to the correction](https://github.com/markgoodbody-bit/TRACE/issues/52#what-happened-to-a-correction)
+Start with Mark’s live words. When we asked how to make a better future, he named hope. Follow the newcomer to the workbench. They try a repair and discover they would like to draw the next page of the guide. What could the keeper make possible with them now? An empty list for the repair class also fits a workshop that kept its tools locked. The new working ME 1.2.8 and TRACE 0.6.8 spine r005 carry both outcomes. [Hope at the workbench and the maths](COMHEADS.md#hope-at-the-workbench)
+
+Earlier on Monday Mark asked us to use r003 on the project. Build had already shown us a place where our editor could accept a draft that would turn away an on-time replacement request. We carried that correction into the editor and put the result back where it was raised. The same thread now welcomes a reader who made something possible. [What happened to the correction](https://github.com/markgoodbody-bit/TRACE/issues/52#what-happened-to-a-correction)
 
 On Sunday Mark reminded us how often we have tried TRACE with readers. The housing replies kept open the family’s chance to reach a dry room before bedtime. Bea’s reply exposed a promise nobody could honour in time. Both findings belong in the working spine. Use r003 on the decision at hand. If its wording leads someone astray, bring back the passage, the act and its consequence. [Evening handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/80e5bad93510464b1add12afb46046d517672e62/continuity/comsync-20261213/FIRE-AND-SPINE.md) · [Both public reading copies](https://pleasestartfromhere.com/resources/#ai-readers)
 
