@@ -3,6 +3,29 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { WORKS_D080, verifyWorks } from './works.mjs';
 
+test('Shen Zhou offers the whole photograph first and a way back from the detail', async () => {
+  const page = await readFile('out/works/shen-zhou/index.html', 'utf8');
+  const [{ parent_file, source }] = JSON.parse(await readFile('out/art/shen-images.json', 'utf8'));
+  const work = JSON.parse(await readFile('out/art/shen.json', 'utf8'));
+  const [before, rest] = page.split('<details class="ink">');
+  assert.ok(rest, 'the detail starts closed');
+  const detail = rest.split('</details>')[0];
+  const photo = '../../art/' + parent_file;
+  assert.ok(before.includes('<main id="work"'));
+  assert.ok(before.includes(`href="${photo}"><img`));
+  assert.ok(before.includes(`alt="${work.alt}"`));
+  assert.ok(before.includes(work.credit));
+  const textLinks = before.replace(/<img\b[^>]*>/gi, '');
+  const size = [source.width, source.height].map(n => n.toLocaleString('en-GB')).join(' × ');
+  assert.ok(textLinks.includes(`href="${photo}">Full photograph (${size})</a>`));
+  assert.match(detail, /<summary>Detail from the lower edge<\/summary>/);
+  assert.match(detail, /role="img" aria-label="[^"]+"/);
+  assert.match(detail, /href="#work">Back to the whole scroll<\/a>/);
+  const css = await readFile('out/works/shelf.css', 'utf8');
+  const rule = css.match(/\.ink\[open\] \.ink-view\s*\{([^}]+)\}/)?.[1];
+  assert.ok(rule?.includes(`url("../art/${parent_file}")`));
+});
+
 test('D080 Works source and built output match the declared custody set', async () => {
   assert.equal(WORKS_D080.basis, 'eafaf40e83d723e577a8cb78469a95946c334edd');
   const source = await verifyWorks('public');

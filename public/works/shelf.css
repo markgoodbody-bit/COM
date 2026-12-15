@@ -56,6 +56,16 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #ac451e; outline-off
 .cyanotype > figure > a { padding-inline: max(1rem, calc((100vw - 46rem) / 2)); }
 .scroll > figure > a { padding-inline: max(1rem, calc((100vw - 40rem) / 2)); }
 
+/* A window onto the lower right of the 1,722 px photograph. One third of its width. */
+@media screen {
+  .scroll > .ink[open] .ink-view {
+    width: min(100%, 574px);
+    aspect-ratio: 4 / 3;
+    margin-top: 1rem;
+    background: url("../art/shen-source.jpg") 77% 97% / 300% auto no-repeat;
+  }
+}
+
 .skip { position: absolute; top: -8rem; left: 1rem; padding: 1rem; background: white; }
 .skip:focus { top: 1rem; z-index: 2; }
 .work-routes { display: flex; flex-wrap: wrap; gap: .5rem 2rem; max-width: 52rem; margin: 3rem auto 0; padding: 1.5rem 1rem 2.75rem; border-top: 1px solid #d7dbdb; font: 1rem/1.6 system-ui,sans-serif; }
