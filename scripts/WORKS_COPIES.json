@@ -7,7 +7,7 @@
     "all six works/**/index.html pages: remove noindex and unpublished/local-review wrapper labels only",
     "Five dedicated work pages: artwork before heading/navigation, skip-to-account target; shelf.css adds whole-frame viewport fit. Prose, source links and image bytes retained. Source basis before this rearrangement: 0f627f2357d74de6b1556e25f5e4a0be5c9a7c57. Optional end-of-account routes return to the collection, reading map or opening.",
     "works/index.html: D045 adds encounter-only no-order/revisit copy; artwork selection, routes, images and dedicated work pages remain unchanged.",
-    "The Shen Zhou page links the complete photograph by name and offers a view of the lower right with a return to the whole. The image and credit are unchanged."
+    "The Shen Zhou page links the full photograph, frames a detail and gives the Met’s account of Wu Kuan’s reply. The image and credit are unchanged."
   ],
   "reviewed_files": {
     "works/harriet-powers/index.html": {
@@ -233,8 +233,8 @@
       "sha256": "41ac029360ed274a92d0896aeb6a86d01622e24bc510945506ca0d870c31c809"
     },
     "works/shen-zhou/index.html": {
-      "bytes": 2757,
-      "sha256": "18b53592c8c36025ec28433c94d2a48bac433ef0b0eec85ea74f7b6269779476"
+      "bytes": 2932,
+      "sha256": "42bfe55aafc4fa67821624e2ac1200a05e4fe07a2ebea64fa5b5bec984c54598"
     },
     "art/shen.json": {
       "bytes": 1098,

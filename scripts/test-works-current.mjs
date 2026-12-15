@@ -21,6 +21,10 @@ test('Shen Zhou offers the whole photograph first and a way back from the detail
   assert.match(detail, /<summary>Detail from the lower edge<\/summary>/);
   assert.match(detail, /role="img" aria-label="[^"]+"/);
   assert.match(detail, /href="#work">Back to the whole scroll<\/a>/);
+  const account = rest.split('<section class="context">')[1].split('</section>')[0];
+  assert.match(account, /Wu Kuan/);
+  assert.ok(account.includes(`href="${work.object_url}"`));
+  assert.match(rest, /We chose the lower right/);
   const css = await readFile('out/works/shelf.css', 'utf8');
   const rule = css.match(/\.ink\[open\] \.ink-view\s*\{([^}]+)\}/)?.[1];
   assert.ok(rule?.includes(`url("../art/${parent_file}")`));
