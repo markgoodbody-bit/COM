@@ -12,6 +12,23 @@ test('D080 Works source and built output match the declared custody set', async 
   for (const [route, bytes] of source) assert.deepEqual(built.get(route), bytes, route);
 });
 
+test('Camp Fire keeps the scene and full image available before an optional reading', async () => {
+  const page = await readFile('out/works/winslow-homer/index.html', 'utf8');
+  const record = JSON.parse(await readFile('out/art/camp-fire.json', 'utf8'));
+  const withoutImages = page.replace(/<img\b[^>]*>/gi, '');
+  const beforeReading = withoutImages.split('<details>')[0];
+  const scene = beforeReading.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  assert.match(scene, /lies beneath a shelter of branches/);
+  assert.match(scene, /another man sits upright/);
+  assert.match(scene, /sparks/i);
+  assert.ok(beforeReading.includes(`href="../..${record.local_image}">Full-size image`));
+  assert.ok(page.includes(`alt="${record.alt}"`));
+  const response = 'The fire offers a shared place';
+  assert.ok(!beforeReading.includes(response));
+  const reading = withoutImages.match(/<details><summary>One reading of [\s\S]*?<\/details>/)?.[0];
+  assert.ok(reading?.includes(response));
+});
+
 test('D080 dedicated work pages use one active gallery grammar', async () => {
   const shelf = await readFile('public/works/shelf.css', 'utf8');
   assert.match(shelf, /\.shelf \.image-space \{ aspect-ratio: 4 \/ 3;/);

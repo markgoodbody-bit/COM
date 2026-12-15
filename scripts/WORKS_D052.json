@@ -1,15 +1,15 @@
 {
   "basis": "a7c4bec814d677ee8f0b3ffe366a45368302b511",
-  "status": "D052 maintained Works correction: add the existing Winslow Homer opening artwork to the canonical Works shelf without changing its source image or homepage placement.",
-  "verification_ceiling": "These pins establish the exact D052 shelf and encounter bytes. Homer image identity remains owned by scripts/camp-fire.mjs and public/art/camp-fire-responsive.json; this overlay does not independently reverify museum provenance or image rights.",
+  "status": "D052 shelf with a later edit to the Camp Fire page. A description and full image link precede the optional project reading. The opening and artwork files are unchanged.",
+  "verification_ceiling": "The pins identify the retained D052 shelf and the current Camp Fire page. Image checks remain in scripts/camp-fire.mjs and public/art/camp-fire-responsive.json. The page digest cannot establish what a visitor received.",
   "files": {
     "works/index.html": {
       "bytes": 2305,
       "sha256": "08751d966c96e15c87b3be2c9791c8f0544c5743e70b8f690275255899740f3b"
     },
     "works/winslow-homer/index.html": {
-      "bytes": 2145,
-      "sha256": "d13dc2796d834f1f71b8c35a0bd4c1ed244e30c1b0c81aeaf27bebabbb7d34cf"
+      "bytes": 2682,
+      "sha256": "0f1b1245d14bb95a36276031fda7cad1b4edd27ac35d955575439bf45f7ab8e7"
     }
   }
 }
