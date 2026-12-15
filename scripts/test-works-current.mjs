@@ -49,10 +49,14 @@ test('D080 dedicated work pages use one active gallery grammar', async () => {
   assert.ok(powers.includes(account.quilt_history));
   assert.ok(powers.includes(account.catalogue_url));
   assert.equal(account.panel_labels_by, 'Please Start From Here');
-  const [intro, rest] = powers.split('<ol class="panel-subjects">');
-  assert.match(intro, /gallery’s short labels for the eleven subjects/);
+  const [intro, rest] = powers.split('<ol class="panel-subjects" aria-labelledby="panel-credit">');
+  assert.ok(rest, 'name the panel list from its visible credit');
+  assert.match(intro, /summarised the eleven subjects/);
   assert.match(intro, /Smith’s notes on the panels are not reproduced/);
   assert.ok(intro.includes(`datetime="${account.catalogue_checked}"`));
+  assert.equal((powers.match(/id="panel-credit"/g) ?? []).length, 1);
+  const credit = intro.match(/<p id="panel-credit"[^>]*>([^<]+)<\/p>\s*$/)?.[1];
+  assert.equal(credit, 'Panel labels by ' + account.panel_labels_by);
   const panels = [...rest.split('</ol>')[0].matchAll(/<li>(.*?)<\/li>/g)].map(m => m[1]);
   assert.deepEqual(panels, account.panel_subjects);
   assert.equal(panels.length, 11);
