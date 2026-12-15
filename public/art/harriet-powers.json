@@ -32,12 +32,12 @@
     "boundary": "CC0 describes the media copyright status. It does not settle every non-copyright right, make the museum a project endorser, or establish the TIFF tier as a master."
   },
   "creator_account": {
-    "statement": "The museum records that Powers insisted Jennie Smith record exactly what each panel depicted before the quilt changed hands.",
+    "statement": "The Smithsonian says Powers insisted that Jennie Smith write down what each panel showed.",
     "maker_recorded_title": "Adam and Eve in the Garden of Eden",
     "panel_subjects": [
       "Adam and Eve in the Garden of Eden",
       "Paradise continued, with Eve and a son",
-      "Satan among seven stars",
+      "Satan",
       "Cain killing Abel",
       "Cain travelling to the land of Nod to find a wife",
       "Jacob's dream",
@@ -48,13 +48,24 @@
       "The Holy Family"
     ],
     "source_url": "https://americanhistory.si.edu/collections/object/nmah_556462",
-    "observation_basis": "Factual subject enumeration and maker-title from the Smithsonian object record; Powers's insistence recorded there as mediated through Jennie Smith and the museum.",
-    "boundary": "A maker-linked account mediated through Smith and the museum record, not an unmediated transcript. The panel list is a concise factual enumeration, not copied museum descriptive prose, and PSFH adds no panel meanings."
+    "observation_basis": "PSFH short labels in Smithsonian catalogue order, starting at the top left. The catalogue attributes the title of the quilt to Powers.",
+    "boundary": "The panel labels are a gallery summary. This record contains neither Smith’s notes nor a transcript of Powers’s explanations.",
+    "catalogue_url": "https://collections.si.edu/search/detail/edanmdm%3Anmah_556462?print=yes",
+    "catalogue_checked": "2026-12-15",
+    "panel_labels_by": "Please Start From Here",
+    "letter": {
+      "year": 1896,
+      "copy": "Papers of Lorene Diver, as reported by the Smithsonian",
+      "museum_account": "The Smithsonian knows of two surviving quilts by Harriet Powers. Drawing on her 1896 letter, the museum says she made at least five.",
+      "reference": "Kyra E. Hicks, This I Accomplish: Harriet Powers’ Bible Quilt and Other Pieces (Black Threads Press, 2009), pp. 38–39. Cited by the museum.",
+      "basis": "Smithsonian catalogue. The gallery has not examined the letter or the book directly."
+    },
+    "quilt_history": "The Smithsonian says Powers insisted that Jennie Smith write down what each panel showed. Smith acquired the quilt when Powers was in financial difficulty. The quilt later came to the Smithsonian as a gift from Mr. and Mrs. H. M. Heckman."
   },
   "project_response": {
     "author": "PSFH project, drafted by Framework",
-    "text": "Powers's recorded subjects belong here before any response from us. We have not assigned new meanings to the panels.",
+    "text": "The catalogue starts at the top left. Your eye may have started somewhere else.",
     "status": "Provisional editorial response, not a claim about Powers's intention or evidence of reader benefit"
   },
-  "status": "SOURCE-ONLY PROPOSAL; NOT PUBLISHED; NOT PART OF PREVIEW 0.8.4"
+  "status": "Gallery account checked against the Smithsonian catalogue on 15 December 2026."
 }
