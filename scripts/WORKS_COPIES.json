@@ -5,6 +5,7 @@
   "changed_from_review": [
     "works/index.html: homepage return, explicit selection scope, and publication wrapper treatment",
     "all six works/**/index.html pages: remove noindex and unpublished/local-review wrapper labels only",
+    "16 December 2026. The Anna Atkins page and art/atkins.json distinguish the handwritten name, the Met album record and the 1843 introduction. Explore also uses the revised image description. The photograph and viewing copies are unchanged.",
     "Five dedicated work pages: artwork before heading/navigation, skip-to-account target; shelf.css adds whole-frame viewport fit. Prose, source links and image bytes retained. Source basis before this rearrangement: 0f627f2357d74de6b1556e25f5e4a0be5c9a7c57. Optional end-of-account routes return to the collection, reading map or opening.",
     "works/index.html: D045 adds encounter-only no-order/revisit copy; artwork selection, routes, images and dedicated work pages remain unchanged."
   ],
@@ -208,12 +209,12 @@
       "sha256": "2eb8819e4afe22c219d7fbd01766e41338c5fbe460d0d41c250f8c698fd39106"
     },
     "works/anna-atkins/index.html": {
-      "bytes": 2029,
-      "sha256": "ae680e8c840d7549a91ff05b86235fe91f15b59811c5a33ddbfbf370a2dee3d9"
+      "bytes": 3438,
+      "sha256": "44f8d6ec6a87ca25089f43b1a8051731899820d19c513a7e0ce88fb5c26d5c11"
     },
     "art/atkins.json": {
-      "bytes": 907,
-      "sha256": "b4f7169bd8b0d9cbf8451ff729671efcc6b7befcc997a2aca8bddb3ad4519537"
+      "bytes": 2278,
+      "sha256": "13c1fbe3f029497c17130e648ee82be08b5eb99e4decf17ff67ca1997bf565bb"
     },
     "art/atkins-images.json": {
       "bytes": 2544,

@@ -14,7 +14,14 @@ test('normal output retains exactly the declared work pages, images and records'
   const source = await verifyWorks('public'), built = await verifyWorks('out');
   assert.equal(source.size, 37);
   assert.deepEqual(Object.keys(WORKS.files).filter(route => route !== homerRoute).sort(), Object.keys(WORKS.reviewed_files).sort());
-  for (const route of Object.keys(WORKS.files)) if (!route.endsWith('/index.html') && route !== 'works/shelf.css') {
+  const atkins = 'art/atkins.json';
+  assert.deepEqual(WORKS.reviewed_files[atkins], {
+    bytes: 907, sha256: 'b4f7169bd8b0d9cbf8451ff729671efcc6b7befcc997a2aca8bddb3ad4519537',
+  });
+  assert.deepEqual(WORKS.files[atkins], {
+    bytes: 2278, sha256: '13c1fbe3f029497c17130e648ee82be08b5eb99e4decf17ff67ca1997bf565bb',
+  });
+  for (const route of Object.keys(WORKS.files)) if (route !== atkins && !route.endsWith('/index.html') && route !== 'works/shelf.css') {
     assert.deepEqual(WORKS.files[route], WORKS.reviewed_files[route], route);
   }
   assert.deepEqual(built, source);

@@ -5,7 +5,31 @@
   "object_url": "https://www.metmuseum.org/art/collection/search/291638",
   "credit": "Gilman Collection, Purchase, The Horace W. Goldsmith Foundation Gift, through Joyce and Robert Menschel, 2005",
   "rights": "Public Domain / Met Open Access image", "project_response": null,
-  "alt": "A pale branching seaweed specimen against a deep blue cyanotype page, with its handwritten name below. The photograph includes the book edges.",
+  "alt": "Pale folds of seaweed curve up to the right across a blue page. Blue shows through gaps in the folds. Far below, “Ulva Lactuca.” appears in pale handwriting. The book edges are visible.",
+  "page_label": {
+    "text": "Ulva Lactuca.",
+    "source": "atkins-source.jpg",
+    "position": "Near the foot of the blue page."
+  },
+  "album": {
+    "url": "https://www.metmuseum.org/art/collection/search/286656",
+    "date": "1843–53",
+    "accession": "2005.100.557 (1–154)",
+    "account": "The Met describes wet algae on light-sensitive paper exposed to sunlight. Atkins wrote the labels by hand."
+  },
+  "introduction": {
+    "author": "Anna Atkins",
+    "year": 1843,
+    "excerpt": "https://ocean.si.edu/human-connections/history-cultures/no-longer-anonymous-anna-atkins-and-her-algae",
+    "excerpt_quoted_by": "Danielle Olson, Smithsonian Ocean",
+    "shelfmark": "British Library C.192.c.1, 1(4)",
+    "quotation": "impressions of the plants themselves",
+    "context": "Atkins wanted to share the impressions with her botanical friends. Some small algae were difficult to draw accurately.",
+    "longer_excerpt": "https://www.filterforfotografi.net/files/Pp_17-29_Filter_Photosynthetic.pdf#page=5",
+    "quoted_by": "Carol Armstrong",
+    "choice": "Atkins included impressions of thicker specimens even when the glass could not lie close enough to show every detail.",
+    "scope": "Atkins discusses a limit of the process in her introduction to the book. She gives the Fuci as her example there."
+  },
   "presentation": "The entire supplied photograph of the book page, without crop; image first, then book and collection identity.",
   "status": "SOURCE_ONLY_NOT_PUBLISHED", "master_status": "UNKNOWN"
 }
