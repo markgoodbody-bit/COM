@@ -90,7 +90,11 @@ test('Atkins keeps the page inscription, catalogue title and earlier introductio
   for (const url of [record.object_url, album.url, intro.excerpt, intro.longer_excerpt])
     assert.ok(page.includes('href="' + url + '"'), url);
   assert.ok(page.includes('“' + intro.quotation + '”'));
-  assert.match(page, /1843 introduction/);
-  assert.match(page, /Atkins gives the Fuci as an example/);
+  const choice = page.split('<h2>What Atkins chose to keep</h2>')[1].split('</section>')[0];
+  assert.doesNotMatch(choice, /<details\b|\bhidden\b/);
+  assert.match(choice, /1843 introduction/);
+  assert.match(choice, /first part of her book, about ten years before this plate/);
+  assert.match(choice, /Atkins gives the Fuci as an example/);
+  assert.ok(choice.includes('“unwilling to omit any species to which I had access”'));
   assert.match(page, /quoted by Carol Armstrong/);
 });
