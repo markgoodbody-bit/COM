@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { WORKS_D080, verifyWorks } from './works.mjs';
 
@@ -42,6 +43,21 @@ test('D080 dedicated work pages use one active gallery grammar', async () => {
   assert.match(powers, /eleven subjects/);
   const vermeer = await readFile('public/works/johannes-vermeer/index.html', 'utf8');
   assert.match(vermeer, /At the museum/);
+  const thumbnail = JSON.parse(await readFile('public/art/vermeer.json'));
+  const href = '../..' + thumbnail.file;
+  const picture = vermeer.match(/<a class="image-link" href="([^"]+)"[^>]*>\s*<img src="([^"]+)"/);
+  assert.deepEqual(picture?.slice(1), [href, href], 'Vermeer image and link');
+
+  // A text reader can omit the linked image and its accessible name.
+  const caption = vermeer.match(/<figcaption>([\s\S]*?)<\/figcaption>/)[1];
+  const text = caption.replace(/<img\b[^>]*>/gi, '');
+  const links = [...text.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)];
+  const size = [thumbnail.width, thumbnail.height].map(n => n.toLocaleString('en-US')).join(' × ');
+  const label = `Open ${thumbnail.title} (JPEG thumbnail, ${size})`;
+  assert.deepEqual(links.filter(m => m[2] === label).map(m => m[1]), [href], label);
+  const file = await readFile('out' + thumbnail.file);
+  assert.equal(createHash('sha256').update(file).digest('hex'), thumbnail.sha256);
+
   const cleopatra = await readFile('public/works/edmonia-lewis/index.html', 'utf8');
   assert.equal((cleopatra.match(/<figure>/g) ?? []).length, 2);
   const homer = await readFile('public/works/winslow-homer/index.html', 'utf8');

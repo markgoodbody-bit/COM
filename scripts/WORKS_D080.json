@@ -1,7 +1,7 @@
 {
   "basis": "eafaf40e83d723e577a8cb78469a95946c334edd",
   "status": "D080 gallery-system repair: one shared Works presentation grammar while preserving artwork bytes, museum/source records, captions and work-specific content.",
-  "verification_ceiling": "These pins establish the exact D080 wrapper and shared-style bytes. They do not independently reverify museum provenance, image rights or reader benefit. Unchanged artwork and record bytes remain owned by the earlier Works inventories.",
+  "verification_ceiling": "These pins cover the D080 pages and shared style. The Vermeer page now also links the displayed thumbnail by name. The pins do not independently reverify museum provenance, image rights or reader benefit. Unchanged artwork and record bytes remain owned by the earlier Works inventories.",
   "files": {
     "works/index.html": {
       "bytes": 2323,
@@ -16,8 +16,8 @@
       "sha256": "fd6362de5d0a09a0eb8e2d7b046d39f7cca3083cb261cb3e80beae901c326be6"
     },
     "works/johannes-vermeer/index.html": {
-      "bytes": 2808,
-      "sha256": "0d1fa7ff804d44c6890e5b5d28307798f9d417d86cae258b8aa00832da694758"
+      "bytes": 2924,
+      "sha256": "5dd6430ee9b0c176a695497d10e41701c50efef7d0477fcda9d93ae22c6393dd"
     }
   }
 }
