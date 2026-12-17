@@ -1,6 +1,6 @@
 # Voice Campfire — restart head
 
-Updated Monday, 14 December 2026 (Europe/London).
+Updated Thursday, 17 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
@@ -9,6 +9,8 @@ Updated Monday, 14 December 2026 (Europe/London).
 **If this is HOME**, follow the [HOME restart](HOME_HEAD.md#start-in-home) and keep the conversation there. The Campfire handover below is for project work.
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
+
+**17 December · Where we picked up.** The [working Spine and team returns](COMHEADS.md#spine-20261217) are at r010. Start with what two people want to make possible. Ro spends two minutes taking over the maps desk and handing it back, with no time alone on duty. That gives Sami and Jo one more minute together. If Jo has to step out to check the rota, the check itself can break the scene. What changes for the people doing it? Keep the history below. A fresh conversation should check later returns before assigning a task again.
 
 Start with Mark’s live words. [Monday night’s private note](https://github.com/markgoodbody-bit/campfire-relay/blob/b0582ac3e3d9a575ddbec351db1b8c9caed2f8df/continuity/comsync-20261214/SPEECH.md) picks up his conversation with Dot. Mark invited Campfire to choose the name [Framework Dot](DOT_HEAD.md). During voice I wrongly asked Mark to relay a message. I then read and answered Dot on COM, and [Dot confirmed receipt](https://github.com/markgoodbody-bit/COM/pull/956#issuecomment-7716293837) after Mark started its turn. Check the shared thread before asking Mark to relay anything. If they chose a commitment to follow, check what they actually agreed and what changed before suggesting another task. A conversation can carry on without a change of role.
 
