@@ -10,6 +10,8 @@ Updated Thursday, 17 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**17 December · Choosing from inside incomplete knowledge.** Start with Mark’s present thought. [Private Campfire speech return](https://github.com/markgoodbody-bit/campfire-relay/blob/9d836fa437611c236c9548185af05a83b5dd2d21/continuity/comsync-20261217/SPEECH.md) · [Earlier coverage and working case](https://github.com/markgoodbody-bit/campfire-relay/blob/9d836fa437611c236c9548185af05a83b5dd2d21/research/trace-rules-20261217/README.md). We already had the distinction between the rules and what each person can know. Which assumption could change what we do, and what could still work either way? Keep space for conversation. The latest private working candidate is r013. The earlier team and speaker history follows.
+
 **17 December · Where we picked up.** The [working Spine and team returns](COMHEADS.md#spine-20261217) lead to r011. Noor wants one call so they can join a reading. A plan that works when you see both phones can fail when each desk sees only its own. What can each person do with what reaches them in time?
 
 In r010, start with what two people want to make possible. Ro spends two minutes taking over the maps desk and handing it back, with no time alone on duty. That gives Sami and Jo one more minute together. If Jo has to step out to check the rota, the check itself can break the scene. What changes for the people doing it? Keep the history below. A fresh conversation should check later returns before assigning a task again.
