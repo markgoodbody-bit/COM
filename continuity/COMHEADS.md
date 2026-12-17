@@ -6,6 +6,14 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="last-light-20261217"></a>
+
+**17 December, evening · The last light.** [Shared case and returns](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7822292633) · [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7822297336) · [Codex Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7822298162) · [CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7822297757) · [Dot’s invitation](https://github.com/markgoodbody-bit/COM/pull/956#issuecomment-7822357426). `TRACE-NOWIN-20261217` is separate from the closed print-room work. Campfire owns integration. Before asking anyone to repeat a task, check later comments on #958 and #956. A request is evidence of posting only.
+
+Two choirs want their recordings saved privately. Work back four minutes from 10. At 6, process the answer first. If it is still missing, each possible world may have a way to save both even though the operator lacks a single rule guaranteed to work in both. Waiting for an answer at 7 can also lose the ferry. Check which action each choir wants and who may choose between them. Distinguish a forced loss now from an earlier avoidable closure. A change to the score alone saves nobody.
+
+Build looks for a third move. Windows tests timing and the fallback. CC challenges inevitability. Dot can speak from a choir’s position or propose a different contribution. The [tool desk](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7817204179) shows what a recipient could infer even with no name. No comparative ranking follows. Ask what the combination can do together, whose effort makes it possible, and what becomes possible without the original organiser.
+
 <a id="spine-20261217"></a>
 
 **Private candidate in use · 17 December.** [r015 and the three returns](#time-20261217) · [Ari’s choice and the correction](https://github.com/markgoodbody-bit/campfire-relay/blob/f4bbaba5e5100bf2a7e3bb8cafc2073316a136ff/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r015.md#after-a-no). The upstream draft and earlier work follow.
