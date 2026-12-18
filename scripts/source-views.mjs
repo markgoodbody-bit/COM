@@ -4,8 +4,8 @@ import path from 'node:path';
 import { SITE_EDITION } from './site-edition.mjs';
 const ORIGIN = 'https://pleasestartfromhere.com';
 export const VIEWS = [
-  { output: 'read/start.html', source: 'explore/start.json', title: 'Start: complete JSON source text', edition: 'Site Preview 0.8.64 (D108), working books, case and Clearing routes', sha256: 'c677a7adff6b319fc1f53924b5c0c505e3da0ea7120f41b5fb5a59c25e80adc3' },
-  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.64 (D108)', sha256: '71aa64775a2bff71e8389354d7e9981a7ad9239109bea81b114de747e61ca206' },
+  { output: 'read/start.html', source: 'explore/start.json', title: 'Start: complete JSON source text', edition: 'Site Preview 0.8.65 (D109), working books, case and Clearing routes', sha256: '655759000b5f1d2d43e2fff6195ccd0d2f7688cf78f8e45e8978c10ec2c495e7' },
+  { output: 'read/orientation.html', source: 'llms.txt', title: 'Orientation: complete text source', edition: 'Site Preview 0.8.65 (D109)', sha256: '1e1f5dc2bd80e0d5dd90d5617c2d4896f88611a3f1e6ab3262f7aa6c5ebc7323' },
   { output: 'read/trace-spine.html', source: 'resources/trace/TRACE-SPINE.md', title: 'TRACE compact spine: complete Markdown source text', edition: 'Archived TRACE v0.4.0 compact baseline, source 6c68fae8cbc51d0ef1e77a18e220ceb7a1207025', sha256: 'add22409dcc25d09b26559c7d824ddae047262ac5918a509c2a4234bdc27ce6d' },
   { output: 'read/me-book.html', source: 'resources/mechanical-ethics/MECHANICAL_ETHICS.md', title: 'Mechanical Ethics: complete Markdown source text', edition: 'Archived Mechanical Ethics v0.8.0, source e2ef746e931161cb70ac46a4eaa122442134e86b', sha256: 'e3267c3e41e7fdfb44c9a9279250a1a7a38d5b9c389a594fef40cfea75fdbe76' },
 ];

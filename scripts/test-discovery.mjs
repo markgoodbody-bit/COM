@@ -388,7 +388,7 @@ test('local working copies and the call case are reachable from the reading entr
  assert.equal(new URL(start.routes.working_catalogue, site + '/explore/').href, site + '/resources/index.md');
  assert.equal(new URL(start.routes.call_routing, site + '/explore/').href, site + '/resources/#call-routing');
  assert.deepEqual([working.mechanical_ethics.version, working.trace.version], ['1.2.8', '0.6.8']);
- assert.deepEqual(Object.keys(working.downloads).sort(), ['ai_first', 'edition_spine', 'me_pdf', 'trace_pdf']);
+ assert.deepEqual(Object.keys(working.downloads).sort(), ['ai_first', 'core', 'edition_spine', 'me_pdf', 'trace_pdf']);
  for (const [key, file] of Object.entries(working.downloads)) {
    const bytes = await readFile('out' + file.path);
    assert.equal(bytes.length, file.bytes);
@@ -410,11 +410,41 @@ test('local working copies and the call case are reachable from the reading entr
    for (const fragment of ['id="keeping-the-choice"', 'id="choice-readback"', 'X(y) = L(y) = ∅', '14:52', '18:00']) assert.ok(view.includes(fragment));
  }
  const spine = working.downloads.edition_spine;
- assert.equal(spine.revision,'r006');
+ assert.equal(spine.revision,'r020');
  for (const page of [catalogue, markdown]) {
    assert.ok(page.includes('Edition spine · TRACE v' + working.trace.version + ' ' + spine.revision));
  }
+ const core = working.downloads.core;
+ assert.equal(core.revision, spine.revision);
+ const shortText = await readFile('out' + core.path, 'utf8');
+ const fullText = await readFile('out' + spine.path, 'utf8');
+ const intro = fullText.split('\n\n[Check my own offer]')[0].split('\n\n').slice(1).join('\n\n');
+ assert.equal(shortText, '# TRACE 0.6.8 · r020\n\n' + intro.replaceAll('](#', '](' + spine.path.split('/').pop() + '#') + '\n');
+ for (const [name, file] of [['trace_core',core],['trace_spine',spine],['trace_manuscript',book]]) {
+   assert.equal(new URL(start.routes[name], site + '/explore/').pathname, file.path);
+ }
+ const local = [book, core, spine, working.spine_replay, ...working.r020_support];
+ const records = new Map();
+ for (const file of local) {
+   const data = await readFile('out' + file.path);
+   assert.equal(file.bytes, data.length);
+   assert.equal(createHash('sha256').update(data).digest('hex'), file.sha256);
+   assert.ok(!records.has(file.path));
+   records.set(file.path, data.toString('utf8'));
+ }
+ for (const [name, data] of records) {
+   if (!name.endsWith('.md')) continue;
+   for (const [, link] of data.matchAll(/\]\((?!https?:)([^)]+)\)/g)) {
+     const target = new URL(link, site + name);
+     assert.equal(target.origin, site);
+     assert.ok(records.has(target.pathname), name + ' → ' + link);
+     if (target.hash) assert.ok(records.get(target.pathname).includes('id="' + target.hash.slice(1) + '"'), link);
+   }
+ }
  const archives = working.previous_downloads;
+ for (const suffix of ['TRACE-0.6.8-AI-SPINE-r006.md','TRACE-0.6.8-working-r006.md','TRACE-ai-first-61eb4630.md']) {
+   assert.ok(archives.some(f => f.path === '/read/' + suffix));
+ }
  for (const name of ['TRACE-0.6.8-AI-SPINE-r001.md', 'TRACE-0.6.8-AI-SPINE-r002.md', 'TRACE-ai-first-ac0e4269.md',
                      'ME-1.2.7.pdf', 'TRACE-0.6.8-AI-SPINE-r003.md', 'TRACE-ai-first-367e0e56.md', 'TRACE-0.6.8-AI-SPINE-r005.md', 'TRACE-ai-first-07aa8fc4.md']) {
    assert.ok(archives.some(file => file.path === '/read/' + name));
@@ -450,10 +480,12 @@ test('local working copies and the call case are reachable from the reading entr
 
 test('current history and edition agree',async()=>{
  const m=JSON.parse(await readFile('out/manifest.json'));
- assert.equal(m.site_edition,'0.8.64');
- assert.equal(m.updated,'2026-12-14');
+ assert.equal(m.site_edition,'0.8.65');
+ assert.equal(m.updated,'2026-12-18');
  const md=await readFile('out/changes.md','utf8');
  const rendered=await readFile('out/changes.html','utf8');
+ assert.match(md,/### D109\s+18 December 2026/);
+ assert.match(rendered,/<h3 id="d109">D109<\/h3>/);
  assert.match(md,/### D108\s+14 December 2026/);
  assert.match(rendered,/<h3 id="d108">D108<\/h3>/);
  assert.match(md,/### D107\s+14 December 2026/);
@@ -474,8 +506,8 @@ test('current history and edition agree',async()=>{
  assert.match(rendered,/<h3 id="d100">D100<\/h3>/);
  assert.match(md,/### D098\s+6 October 2026/);
  assert.match(rendered,/<h3 id="d098">D098<\/h3>/);
- assert.match(md,/Edition 0\.8\.64/);
- assert.match(rendered,/Edition 0\.8\.64/);
+ assert.match(md,/Edition 0\.8\.65/);
+ assert.match(rendered,/Edition 0\.8\.65/);
  assert.match(md,/### D097\s+30 September 2026/);
  assert.match(rendered,/<h3 id="d097">D097<\/h3>/);
  assert.match(md,/### D096\s+30 September 2026/);

@@ -288,6 +288,13 @@ def assemble(root, output, previous=None):
     downloads = working['downloads']
     working_books = []
     for book_title, book, pdf in [('Mechanical Ethics', me_working, 'me_pdf'), ('TRACE', trace_working, 'trace_pdf')]:
+        if pdf == 'trace_pdf':
+            working_books.append((book_title + ' v' + book['version'], [
+                ('Read r020', BASE + working['working_manuscript']['path']),
+                ('Dated PDF', BASE + downloads[pdf]['path']), ('Dated Markdown', book['book']),
+                ('PDF source', book['pdf']), ('Working repository guide', book['repository_guide']),
+            ]))
+            continue
         working_books.append((book_title + ' v' + book['version'], [
             ('Read PDF here', BASE + downloads[pdf]['path']), ('Read Markdown', book['book']),
             ('PDF source', book['pdf']), ('Working repository guide', book['repository_guide']),
@@ -299,16 +306,19 @@ def assemble(root, output, previous=None):
     ]))
     working_html, working_md = edition_section('Working editions', 'working-editions', working_books)
     ai_html, ai_md = edition_section('Compact TRACE for AI readers', 'ai-readers', [
-        (f"AI-first working draft · {date.fromisoformat(working['as_of']):%d %B %Y}", [
-            ('Read the single file', BASE + downloads['ai_first']['path']),
-            ('Source revision', downloads['ai_first']['source'])]),
+        ('Core · TRACE v' + trace_working['version'] + ' ' + downloads['core']['revision'], [
+            ('Start with the Core', BASE + downloads['core']['path']),
+            ('Source revision', downloads['core']['source'])]),
         ('Edition spine · TRACE v' + trace_working['version'] + ' ' + downloads['edition_spine']['revision'], [
-            ('Read the numbered spine', BASE + downloads['edition_spine']['path']),
+            ('Read the full AI Spine', BASE + downloads['edition_spine']['path']),
             ('Source revision', downloads['edition_spine']['source'])]),
-        ('What can they still choose?', [
-            ('Read the working manuscript with the r006 extension', BASE + working['working_manuscript']['path']),
+        ('Who gets the cards?', [
+            ('Read the working manuscript r020', BASE + working['working_manuscript']['path']),
             ('Source revision', working['working_manuscript']['source']),
-            ('Try the three examples', working['choice_examples'])]),
+            ('Try the examples and checks', working['choice_examples'])]),
+        (f"AI-first working draft · {date.fromisoformat(working['as_of']):%d %B %Y}", [
+            ('Read the shorter text', BASE + downloads['ai_first']['path']),
+            ('Source revision', downloads['ai_first']['source'])]),
     ])
     case = working['call_routing']
     case_html, case_md = edition_section('Which route carried the call?', 'call-routing', [

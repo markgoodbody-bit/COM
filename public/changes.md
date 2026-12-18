@@ -1,6 +1,12 @@
 # What changed and why
 
-Please Start From Here · Reader change log · Edition 0.8.64 · 14 December 2026
+Please Start From Here · Reader change log · Edition 0.8.65 · 18 December 2026
+
+### D109
+
+18 December 2026 — Who gets the cards?
+
+A printer can match every poem to its photograph and still send both packets to the wrong people. The new TRACE Core and AI Spine r020 follow the cards to collection. The working manuscript, shorter AI reading and examples now travel with them. The earlier copies and released specification remain available. [Resources](/resources/#ai-readers)
 
 ### D108
 

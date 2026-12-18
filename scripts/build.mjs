@@ -116,8 +116,9 @@ await writeHumanMap(path.join(root, 'public'), path.join(root, 'out'));
 await mkdir(path.join(root, 'out/discussion'), { recursive: true });
 for (const [name, bytes] of discussionFiles) await writeFile(path.join(root, 'out/discussion', name), bytes);
 const reading = sourceManifest.working_reading_sources;
-for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay, reading.working_manuscript]) {
-  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && file.path !== '/examples/hold_coverage.py') {
+for (const file of [...Object.values(reading.downloads), ...(reading.previous_downloads ?? []), reading.spine_replay, reading.working_manuscript, ...reading.r020_support]) {
+  if (!/^\/read\/[A-Za-z0-9-]+[A-Za-z0-9.-]*\.(?:pdf|md)$/.test(file.path) && !/^\/examples\/[a-z][a-z0-9_]*\.py$/.test(file.path)
+      && !['/ROOM-r017.md', '/TEAM-r017.md', '/LAST-LIGHT-r017.md', '/checks/team_oracle_r017.py'].includes(file.path)) {
     throw new Error('Unexpected reading file path: ' + file.path);
   }
   const relative = file.path.slice(1);
