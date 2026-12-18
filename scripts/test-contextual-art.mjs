@@ -65,3 +65,36 @@ test('D016 has the same seven paragraphs in Markdown and HTML', async () => {
   assert.ok(html.includes('Opening a door does not submit an answer to the site.'));
   assert.ok(!html.includes('Nothing is submitted or remembered'));
 });
+
+test('Atkins keeps the page inscription, catalogue title and earlier introduction distinct', async () => {
+  const page = await readFile('out/works/anna-atkins/index.html', 'utf8');
+  const explore = await readFile('out/explore/index.html', 'utf8');
+  const record = JSON.parse(await readFile('out/art/atkins.json', 'utf8'));
+  const {page_label: label, introduction: intro, album} = record;
+
+  assert.equal(record.title, 'Ulva lactuca');
+  assert.equal(record.date, 'ca. 1853');
+  assert.equal(record.project_response, null);
+  assert.equal(label.text, 'Ulva Lactuca.');
+  assert.equal(label.source, 'atkins-source.jpg');
+  assert.ok(record.alt.includes(label.text));
+  for (const html of [page, explore]) assert.ok(html.includes('alt="' + record.alt + '"'));
+  assert.ok(page.includes('<h1>' + record.title + '</h1>'));
+  assert.ok(page.includes('“' + label.text + '”</p>'));
+  assert.match(page, /<a href="\.\.\/\.\.\/art\/atkins-source\.jpg">Open the full page/);
+
+  assert.equal(record.object_url, 'https://www.metmuseum.org/art/collection/search/291638');
+  assert.equal(album.url, 'https://www.metmuseum.org/art/collection/search/286656');
+  assert.equal(intro.year, 1843);
+  assert.equal(intro.quotation, 'impressions of the plants themselves');
+  for (const url of [record.object_url, album.url, intro.excerpt, intro.longer_excerpt])
+    assert.ok(page.includes('href="' + url + '"'), url);
+  assert.ok(page.includes('“' + intro.quotation + '”'));
+  const choice = page.split('<h2>What Atkins chose to keep</h2>')[1].split('</section>')[0];
+  assert.doesNotMatch(choice, /<details\b|\bhidden\b/);
+  assert.match(choice, /1843 introduction/);
+  assert.match(choice, /first part of her book, about ten years before this plate/);
+  assert.match(choice, /Atkins gives the Fuci as an example/);
+  assert.ok(choice.includes('“unwilling to omit any species to which I had access”'));
+  assert.match(page, /quoted by Carol Armstrong/);
+});
