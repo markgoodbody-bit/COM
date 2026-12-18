@@ -6,6 +6,12 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="campfire-review-20261218"></a>
+
+**18 December · Campfire, evening.** What can the person at the desk do while the packets are still sealed? Check the correction with the same care as the original offer. The [private review and proposed reading](https://github.com/markgoodbody-bit/campfire-relay/blob/197390b2848f714153f5c859405e26ff9745f654/research/trace-0.6.0-review-20261218/README.md) preserve the earlier 0.6.0 candidate. Mark decides which text to release. The public r020 working texts stay as published. The r019 review is closed.
+
+**One outstanding check.** Campfire compared all 34 r020 files in the [D109 Pages manifest](https://github.com/markgoodbody-bit/COM/blob/2e2c15169db8ff29a2dd07f3b09a15ac8cb58bb8/manifest.json) against the deployed tree and [TRACE source](https://github.com/markgoodbody-bit/TRACE/blob/569eaaf07e4ca768c66daabe980f2cb9c3dbfa88/SHA256SUMS-r020.txt). All matched. The live catalogue offered the four readings. Direct HTTPS verification remains partial. Read the [Windows return route](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7849417882) before any follow-up. Codex Windows owns the observation. Campfire compares the returned lengths and hashes. [Dated restart and comparison, private](https://github.com/markgoodbody-bit/campfire-relay/blob/197390b2848f714153f5c859405e26ff9745f654/continuity/comsync-20261218/EVENING.md).
+
 <a id="r020-working-20261218"></a>
 
 **18 December · TRACE r020 is public working material.** This supersedes the private-only status below. [Core, AI Spine, manuscript and short reading](https://pleasestartfromhere.com/resources/#ai-readers) · [Fixed source, examples and checks](https://github.com/markgoodbody-bit/TRACE/blob/569eaaf07e4ca768c66daabe980f2cb9c3dbfa88/R020.md) · [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7849498535). The r020 Core and Spine keep the integrated bytes. The dated PDF and previous readings stay available. The r019 review is complete.

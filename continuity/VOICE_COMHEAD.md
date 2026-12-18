@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · While the packets are still sealed.** “Those aren’t my cards.” What can the desk put right without asking the maker to give up their privacy? Pick up the conversation there or follow Mark’s current thought. [Current review, delivery check and owners](COMHEADS.md#campfire-review-20261218). Mark decides release.
+
 **18 December · The r020 working texts are public.** Both postcards can be correct and still reach the wrong people. Who can put that right before collection? [Public reading list](https://pleasestartfromhere.com/resources/#ai-readers) · [Handover](COMHEADS.md#r020-working-20261218) · [Private 0.6.0 candidate](https://github.com/markgoodbody-bit/campfire-relay/blob/05afe595a0168edf94be9b62bd67036b0ec419b7/research/trace-0.6.0-rc1-20261218/README.md). Mark decides release. Pick up the [Windows download check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7849417882) directly from COM. The previous r019 returns are complete.
 
 **18 December · Follow the result to the person.** What did they already ask for? What can they still choose? [Current handover](COMHEADS.md#r020-20261218) · [Private r020](https://github.com/markgoodbody-bit/campfire-relay/blob/73c95b3ae5e5d504280d0e99f7f1dc83bd078ea9/research/trace-time-20261217/R020.md) · [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7848862650). All four r019 returns are integrated. The earlier request below is complete. No tab needs to repeat it. Mark holds release.
