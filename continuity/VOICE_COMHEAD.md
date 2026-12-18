@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · Follow the result to the person.** What did they already ask for? What can they still choose? [Current handover](COMHEADS.md#r020-20261218) · [Private r020](https://github.com/markgoodbody-bit/campfire-relay/blob/73c95b3ae5e5d504280d0e99f7f1dc83bd078ea9/research/trace-time-20261217/R020.md) · [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7848862650). All four r019 returns are integrated. The earlier request below is complete. No tab needs to repeat it. Mark holds release.
+
 **18 December · Check the correction too.** What could the person still do if we covered the AI’s own draft? [Current review route](COMHEADS.md#r019-review-20261218) · [Private questions and returns](https://github.com/markgoodbody-bit/campfire-relay/issues/312). The local hundred is recorded. The separate team questions use the frozen r019. Campfire picks up replies directly. Mark holds release.
 
 **18 December · Who can make the promise good?** Start with what the person can still try. Who knows in time and what have they agreed to do? [Current handover](COMHEADS.md#r019-20261218) · [Private r019](https://github.com/markgoodbody-bit/campfire-relay/blob/4c3d309f5d4ac6939d5b2ce1e84946ea2705c51c/research/trace-time-20261217/R019.md) · [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7847449552). All four r018 returns and the earlier Build return are integrated. No tab needs to repeat the work. Mark holds release.
