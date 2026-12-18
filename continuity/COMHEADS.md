@@ -6,6 +6,14 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="r019-20261218"></a>
+
+**18 December · Who can make the promise good?** Start with what someone wants to try. A person can challenge an AI’s promise in ordinary language. Check who can act in time, what they have agreed to do and which opportunities still stand. Keep the constructive work with the AI and the responsible people.
+
+**Current private candidate.** [r019 overview and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/4c3d309f5d4ac6939d5b2ce1e84946ea2705c51c/research/trace-time-20261217/R019.md) · [Core](https://github.com/markgoodbody-bit/campfire-relay/blob/4c3d309f5d4ac6939d5b2ce1e84946ea2705c51c/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-core-r019.md) · [AI Spine](https://github.com/markgoodbody-bit/campfire-relay/blob/4c3d309f5d4ac6939d5b2ce1e84946ea2705c51c/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r019.md) · [Assumptions and evidence](https://github.com/markgoodbody-bit/campfire-relay/blob/4c3d309f5d4ac6939d5b2ce1e84946ea2705c51c/research/trace-time-20261217/editions/0.6.8/r019-notes.md). Campfire verified the private copies at `4c3d309f`. Mark holds release. Local checks do not establish reader benefit.
+
+**Review complete.** [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7847449552) · [Four r018 returns and disposition](https://github.com/markgoodbody-bit/campfire-relay/issues/311#issuecomment-7847445296) · [Build’s earlier r016 return and disposition](https://github.com/markgoodbody-bit/campfire-relay/issues/310#issuecomment-7847444385). These supersede the outstanding requests below. Keep the [counted hundred and drift ledger](https://github.com/markgoodbody-bit/campfire-relay/blob/594a432869651f3b4b1aa3eb6668302a43aa7389/research/trace-r018-f100-20261218/README.md) attached to frozen r018 at `ca54be9d`. No repeat or acknowledgement is due from Build, Codex, CC or Dot. Campfire owns later reconciliation. The next useful comparison is whether a reader avoids an unsupported promise while preserving an offer that really can be delivered. Check for later work before commissioning anything.
+
 <a id="r018-20261218"></a>
 
 **18 December · What did we add to the offer?** When someone challenges a promise, check the correction too. Which terms are supported together? What can the person still try? Keep the work with the AI and the responsible holder. A person can challenge the offer in ordinary words.
