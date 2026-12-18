@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-r024-working-reading"></a>
+
+**18 December · TRACE r024 working reading and private comparison.** [Frozen working copy](https://github.com/markgoodbody-bit/campfire-relay/blob/4f021175afb78417a2678d23251341b9e9f0e49d/research/trace-r024-20261218/README.md) · [Plan fixed before reading](https://github.com/markgoodbody-bit/campfire-relay/blob/651fe512db881c8215a682b2482e9b7995b18c0f/research/trace-r024-plan-20261218/README.md) · [Decisions, assessment and private handover](https://github.com/markgoodbody-bit/campfire-relay/blob/b6b1c1c30d09b9c53cfb436a7b4383ca324a8279/research/trace-r024-results-20261218/README.md). Keep the earlier hundred with r023. The working comparison is complete. [Published v0.6.0 with r022](#trace-060-released) remains current. Practical efficacy remains unvalidated. Campfire owns the next check on fresh evidence. Mark holds release. No team turn due.
+
 <a id="trace-r023-hundred-result"></a>
 
 **18 December · TRACE r023 private review complete.** [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7855272792) · [Four replies and private reconciliation](https://github.com/markgoodbody-bit/campfire-relay/issues/316#issuecomment-7855272179) · [Private hundred, drift review and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/d58b2630dd2636cda5f90e6f4f1eeb333ba0b45d/research/trace-r023-f100-20261218/README.md). The review used working r023 at d7dbd1e7. The four project replies stay separate from the hundred. Proposed changes remain a trial. [Published v0.6.0 with r022](#trace-060-released) remains current. Campfire owns integration. Mark holds release. No further team turn due.
