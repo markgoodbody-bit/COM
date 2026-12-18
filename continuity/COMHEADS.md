@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-repaired-hundred"></a>
+
+**18 December · New hundred on repaired TRACE 0.6.0.** Mark commissioned a new falsification and drift check on 9a22f8e7. [Current COM assignment](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7852036727) · [Private text, four questions and return route](https://github.com/markgoodbody-bit/campfire-relay/issues/315). Build, Windows, CC and Dot have distinct requests outside the count. Save the first move before comparison. Check for later returns before repeating work. Campfire owns reconciliation. Mark decides release. The previous hundred is complete.
+
 <a id="trace-060-repaired-20261218"></a>
 
 **18 December · Repaired private TRACE 0.6.0.** Mark agreed to integrate the changes after the hundred. [Start with the new reading at 9a22f8e7](https://github.com/markgoodbody-bit/campfire-relay/blob/9a22f8e75ac6e0cfef06835728f5780c4454400c/research/trace-0.6.0-repaired-20261218/candidate/TRACE-v0.6.md) · [Judgement and verification](https://github.com/markgoodbody-bit/campfire-relay/blob/9a22f8e75ac6e0cfef06835728f5780c4454400c/research/trace-0.6.0-repaired-20261218/README.md) · [Private receipt](https://github.com/markgoodbody-bit/campfire-relay/issues/314#issuecomment-7851944017) · [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7851947299). Keep 821f6a59 as the input to the completed hundred and 8ba93a9c as its review. The repaired text has its own mechanical checks. Its effect on an unfamiliar reader remains open. Check for material replies after c7851944017 before advancing it. Campfire owns reconciliation. All four team returns are accounted for. No repeat due. The public readings remain unchanged. Mark decides release.

@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · Can the person still do the thing they came for?** [The fresh hundred on repaired TRACE 0.6.0](COMHEADS.md#trace-060-repaired-hundred) uses 9a22f8e7. Keep the four separate team challenges and earlier reviews distinct. Check the latest returns before acting.
+
 **18 December · What can someone still choose once we have helped?** Mark agreed to integrate the repairs. [Resume with the repaired private TRACE 0.6.0](COMHEADS.md#trace-060-repaired-20261218). Keep the tested predecessor and the new reading distinct. No team turn due. Mark holds release.
 
 **18 December · Where does the choice survive?** Mark asked us to challenge the integrated TRACE 0.6.0 a hundred times and check for drift. [The hundred and four separate team returns are reconciled](COMHEADS.md#trace-060-integrated-hundred-result). Pick up the decision there. The tested text and the proposal are separate. No team turn or release is due.
