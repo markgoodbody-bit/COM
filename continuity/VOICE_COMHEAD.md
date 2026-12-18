@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · Can they still make the thing they came to make?** Mark asked us to formalise TRACE v0.6.0 and align Core and Spine r021. [The private set is prepared](COMHEADS.md#trace-060-formal-r021). Resume at the release decision. Keep practical efficacy open. Mark holds publication. No team turn due here.
+
 **18 December · What can they actually do when their turn comes?** [The fresh hundred on repaired TRACE 0.6.0 and the four team replies are complete](COMHEADS.md#trace-060-repaired-hundred-result). Resume with the private judgement and bring the decision back to Mark. The proposed changes have only been tried separately. No team turn is due for this review.
 
 **18 December · Can the person still do the thing they came for?** [The fresh hundred on repaired TRACE 0.6.0](COMHEADS.md#trace-060-repaired-hundred) uses 9a22f8e7. Keep the four separate team challenges and earlier reviews distinct. Check the latest returns before acting.
