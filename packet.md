@@ -30,7 +30,7 @@ Public entrance: https://pleasestartfromhere.com/
 
 [Reading catalogue](https://pleasestartfromhere.com/resources/index.md) · Working books, published releases, and archived reading copies. Read [ME 1.2.8](https://pleasestartfromhere.com/read/ME-1.2.8.pdf) or [TRACE 0.6.8](https://pleasestartfromhere.com/read/TRACE-0.6.8.pdf) here.
 
-For a compact technical entry, open the [AI-first working draft](https://pleasestartfromhere.com/read/TRACE-ai-first-61eb4630.md) or the [0.6.8 edition spine r006](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r006.md). [Working text with the r006 extension](https://pleasestartfromhere.com/read/TRACE-0.6.8-working-r006.md) · [Which route carried the call?](https://pleasestartfromhere.com/resources/#call-routing) follows one test call through the human account, path evidence and Python replay.
+Start with the [TRACE Core r020](https://pleasestartfromhere.com/read/TRACE-0.6.8-core-r020.md) or follow the cases and calculations in the [AI Spine r020](https://pleasestartfromhere.com/read/TRACE-0.6.8-AI-SPINE-r020.md). Keep the two filenames together to follow links offline. [AI-first working draft](https://pleasestartfromhere.com/read/TRACE-ai-first-569eaaf0.md) · [Working manuscript r020](https://pleasestartfromhere.com/read/TRACE-0.6.8-working-r020.md) · [Which route carried the call?](https://pleasestartfromhere.com/resources/#call-routing) follows one test call through the human account, path evidence and Python replay.
 
 ### TRACE
 
