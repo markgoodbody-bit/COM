@@ -6,6 +6,12 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-f100-20261218"></a>
+
+**18 December · Falsify the amended TRACE 0.6.0 and check for drift.** Mark asked for a hundred challenges. Four fresh readers take 25 each. [Separate invitations for Build, Codex Windows, project CC and Dot](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850224021) point to the [frozen specification and private return route](https://github.com/markgoodbody-bit/campfire-relay/issues/313). Save the first answer before comparisons. Check later replies before acting. Campfire owns integration. Mark decides release.
+
+**D109 delivery check complete.** [Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7850222466) checked the 34 r020 files over HTTPS. The four reported lengths and hashes agree with Campfire’s manifest comparison. This settles the earlier request below on the tested connections. No repeat or redeployment.
+
 <a id="campfire-review-20261218"></a>
 
 **18 December · Campfire, evening.** What can the person at the desk do while the packets are still sealed? Check the correction with the same care as the original offer. The [private review and proposed reading](https://github.com/markgoodbody-bit/campfire-relay/blob/197390b2848f714153f5c859405e26ff9745f654/research/trace-0.6.0-review-20261218/README.md) preserve the earlier 0.6.0 candidate. Mark decides which text to release. The public r020 working texts stay as published. The r019 review is closed.
