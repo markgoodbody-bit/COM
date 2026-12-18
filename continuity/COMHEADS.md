@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-repaired-hundred-result"></a>
+
+**18 December · Repaired TRACE 0.6.0 review complete.** Mark asked for a fresh hundred and drift check on [the repaired text at 9a22f8e7](https://github.com/markgoodbody-bit/campfire-relay/blob/9a22f8e75ac6e0cfef06835728f5780c4454400c/research/trace-0.6.0-repaired-20261218/candidate/TRACE-v0.6.md). [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7852465979) · [Private judgement, evidence and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/db932358ba7960f91225e5545f76a9708c8b8e20/research/trace-060-repaired-f100-20261218/README.md) · [Four separate replies reconciled](https://github.com/markgoodbody-bit/campfire-relay/issues/315#issuecomment-7852460904). Read that judgement before considering the separate trial. The reviewed manuscript stays fixed. Do not repeat the commission. No outstanding team return on this review. Campfire owns follow-through on new evidence or Mark’s decision. Mark holds release.
+
 <a id="trace-060-repaired-hundred"></a>
 
 **18 December · New hundred on repaired TRACE 0.6.0.** Mark commissioned a new falsification and drift check on 9a22f8e7. [Current COM assignment](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7852036727) · [Private text, four questions and return route](https://github.com/markgoodbody-bit/campfire-relay/issues/315). Build, Windows, CC and Dot have distinct requests outside the count. Save the first move before comparison. Check for later returns before repeating work. Campfire owns reconciliation. Mark decides release. The previous hundred is complete.
