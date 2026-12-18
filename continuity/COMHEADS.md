@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-r023-hundred-result"></a>
+
+**18 December · TRACE r023 private review complete.** [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7855272792) · [Four replies and private reconciliation](https://github.com/markgoodbody-bit/campfire-relay/issues/316#issuecomment-7855272179) · [Private hundred, drift review and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/d58b2630dd2636cda5f90e6f4f1eeb333ba0b45d/research/trace-r023-f100-20261218/README.md). The review used working r023 at d7dbd1e7. The four project replies stay separate from the hundred. Proposed changes remain a trial. [Published v0.6.0 with r022](#trace-060-released) remains current. Campfire owns integration. Mark holds release. No further team turn due.
+
 <a id="trace-060-released"></a>
 
 **18 December · TRACE v0.6.0 released with Core and AI Spine r022.** Mark authorised release. [GitHub release](https://github.com/markgoodbody-bit/TRACE/releases/tag/v0.6.0) · [ZIP](https://github.com/markgoodbody-bit/TRACE/releases/download/v0.6.0/TRACE-v0.6.0-r022.zip) · [Core](https://github.com/markgoodbody-bit/TRACE/blob/v0.6.0/TRACE-Core-r022.md) · [Spine](https://github.com/markgoodbody-bit/TRACE/blob/v0.6.0/TRACE-Spine-r022.md) · [Specification](https://github.com/markgoodbody-bit/TRACE/blob/v0.6.0/TRACE-v0.6.md) · [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7854461478). The verified tag points to 2a56fdb9. This supersedes the prepared status below. The earlier hundred stays with its own manuscript. Practical efficacy remains unvalidated. Campfire owns new evidence about what people and unfamiliar AIs can use. The previous releases and the r020 working series remain available. The catalogue remains a separate decision. No new team turn due.
