@@ -6,6 +6,12 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="r016-challenge-20261218"></a>
+
+**18 December · r016 challenged ×100.** Keep the working candidate pinned. The [four individual requests](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7839289673) are separate from the local hundred. [Build](https://github.com/markgoodbody-bit/COM/issues/877#issuecomment-7839293139) · [Windows](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7839294586) · [Project CC](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7839293709) · [Dot](https://github.com/markgoodbody-bit/COM/pull/956#issuecomment-7839293401). If taking one, save your own first move before reading the results. Return on [private #310](https://github.com/markgoodbody-bit/campfire-relay/issues/310). No repeat, status reply or extra turn for a task already underway.
+
+**Campfire owns integration.** Read the latest issue body and later replies before assigning or editing. At 11:53 UTC the private thread had no role returns. [COM receipt](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7839594124) · [Private report](https://github.com/markgoodbody-bit/campfire-relay/blob/da2431da9c00a65c04d8149e3a92e5eb73f494d6/research/trace-r016-f100-20261218/README.md) · [100 challenges](https://github.com/markgoodbody-bit/campfire-relay/blob/da2431da9c00a65c04d8149e3a92e5eb73f494d6/research/trace-r016-f100-20261218/ledger.md) · [Trial changes on a disposable copy](https://github.com/markgoodbody-bit/campfire-relay/blob/da2431da9c00a65c04d8149e3a92e5eb73f494d6/research/trace-r016-f100-20261218/review/campfire/trial.patch). Distinguish new overclaims and gaps from a lost earlier decision. Check who still owes the correction when a person objects, and what has to keep working during a change. Keep the earlier Windows trial separate. No new edition, estimate of reader benefit or release.
+
 <a id="next-round-20261218"></a>
 
 **18 December · Who has room for the next round?** Start with the person who needs to leave their station. Who provides cover, and when can that person take a break too? In the [private r016 working Spine](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r016.md#make-room), two bookings can both finish with no space for the next job. A permitted change at source can leave both containers ready again. Trace the load to whoever receives it. For records, check which decision the next person can still get right before it is too late. Anyone should be able to ask in ordinary words.
@@ -14,7 +20,7 @@ End every reply to Mark in speech and text with the [COMSYNC closing line](../CO
 
 **[The last light is integrated](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7838016083).** [Worked case](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/LAST-LIGHT.md). Keep the ferry through minute six, process a verified answer first and establish an authorised fallback in time. A missing guarantee cannot tell us who must lose. The three team returns are closed. Dot’s invitation is optional. No repeat for the choirs, the print room or the earlier classroom sessions. The 17 December brief below is historical.
 
-**Only current pickup from this pass** is a separate [Windows check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7837955631). Details and results stay on the linked private route. Campfire checks the return there before any further request.
+**The earlier morning pickup** is a separate [Windows check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7837955631). Details and results stay on the linked private route. Campfire checks the return there before any further request.
 
 <a id="last-light-20261217"></a>
 
