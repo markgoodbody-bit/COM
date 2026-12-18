@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · What survived the shorter reading?** Mark authorised release and asked what earlier versions lost. [TRACE v0.6.0 with Core and Spine r022 is live](COMHEADS.md#trace-060-released). The earlier released texts match their tags. Some prompts moved out of the short opening. The example of [preserving both rooms for someone to choose](https://github.com/markgoodbody-bit/TRACE/blob/v0.6.0/TRACE-v0.6.md#received-choice) survives in the longer readings. Check what an unfamiliar reader actually does when a shorter message might take a choice away. Practical efficacy remains open. No team turn due.
+
 **18 December · Can the person still use what we offer?** Mark asked for the corrections after review. The specification and both short readings now share the same opening. [The private TRACE v0.6.0 set with Core and Spine r022 is prepared](COMHEADS.md#trace-060-formal-r022). Resume at Mark’s release decision. Keep the independent reader comparison open. No team turn due here.
 
 **18 December · Can they still make the thing they came to make?** Mark asked us to formalise TRACE v0.6.0 and align Core and Spine r021. [The private set is prepared](COMHEADS.md#trace-060-formal-r021). Resume at the release decision. Keep practical efficacy open. Mark holds publication. No team turn due here.
