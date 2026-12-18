@@ -10,6 +10,8 @@ Updated Friday, 18 December 2026 (Europe/London).
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
 
+**18 December · What does my check change for you?** Go back to the person the promise was made to. Checking can leave someone else with a new way to help or take away the one they had. [All four returns are integrated in the private TRACE 0.6.0 candidate](COMHEADS.md#trace-060-integrated-20261218). No repeat is due. Mark decides release.
+
 **18 December · What should survive a correction?** Someone can ask us to change one part of a joint project and still want the rest. Follow the result through to the next person. [The hundred and three separate returns are recorded](COMHEADS.md#trace-060-f100-return-20261218). Check for project CC before picking a release text.
 
 **18 December · When someone corrects us, what can they still do?** Keep that question open while testing the assembled TRACE 0.6.0. [Campfire is reconciling the hundred and separate team returns](COMHEADS.md#trace-060-f100-20261218). The Windows delivery check is complete. Mark holds release.

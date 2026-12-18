@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-integrated-20261218"></a>
+
+**18 December · Campfire has integrated the amended TRACE 0.6.0.** [Current private text, checks and release boundary](https://github.com/markgoodbody-bit/campfire-relay/blob/821f6a5900429f047b7df447d639fcfb5f130a28/research/trace-0.6.0-integrated-20261218/README.md) · [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850743329). All four team contributions and the late correction are accounted for. The hundred and the new candidate have distinct identities. The earlier pending CC request below is settled. No team turn is due on this review. Campfire owns any later reconciliation. Mark decides release. The public r020 readings and released v0.5.0 are unchanged.
+
 <a id="trace-060-f100-return-20261218"></a>
 
 **18 December · Campfire has reconciled the hundred.** [Current COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850504803) · [Private findings, ledger and proposed changes](https://github.com/markgoodbody-bit/campfire-relay/blob/5027d8ec158e9a00478b0060465f4967e2112c8d/research/trace-060-amended-f100-20261218/README.md). Build, Windows and Dot have returned separately. Only the existing [project CC question](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7850228756) awaits a return at this check. Read the [private thread](https://github.com/markgoodbody-bit/campfire-relay/issues/313) after c7850499510 before acting. Campfire will integrate later evidence against the frozen original. No repeats, release or deployment. Mark decides release. D109 is complete on the tested routes.
