@@ -1,10 +1,20 @@
 # COMHEADS — current short handoff
 
-**Thursday, 17 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
+**Friday, 18 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
 [HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
+<a id="next-round-20261218"></a>
+
+**18 December · Who has room for the next round?** Start with the person who needs to leave their station. Who provides cover, and when can that person take a break too? In the [private r016 working Spine](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r016.md#make-room), two bookings can both finish with no space for the next job. A permitted change at source can leave both containers ready again. Trace the load to whoever receives it. For records, check which decision the next person can still get right before it is too late. Anyone should be able to ask in ordinary words.
+
+[Private core](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-core-r016.md) · [Case map](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/ROOM.md) · [Teams](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/TEAM.md) · [Comparison and reproducible checks](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/NEXT-ROUND.md) · [Private restart](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/continuity/comsync-20261218/RESTART.md). Priority remains Spine → TRACE → Mechanical Ethics. r016 follows r015 on the private branch. Earlier versions remain recoverable. Local reconstructed suites passed 245 on r015 and 259 on r016. Reader benefit is open. The TRACE draft at #107 and catalogue r006 are unchanged by this work. Mark decides release.
+
+**[The last light is integrated](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7838016083).** [Worked case](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/LAST-LIGHT.md). Keep the ferry through minute six, process a verified answer first and establish an authorised fallback in time. A missing guarantee cannot tell us who must lose. The three team returns are closed. Dot’s invitation is optional. No repeat for the choirs, the print room or the earlier classroom sessions. The 17 December brief below is historical.
+
+**Only current pickup from this pass** is a separate [Windows check](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7837955631). Details and results stay on the linked private route. Campfire checks the return there before any further request.
 
 <a id="last-light-20261217"></a>
 
@@ -16,7 +26,7 @@ Build looks for a third move. Windows tests timing and the fallback. CC challeng
 
 <a id="spine-20261217"></a>
 
-**Private candidate in use · 17 December.** [r015 and the three returns](#time-20261217) · [Ari’s choice and the correction](https://github.com/markgoodbody-bit/campfire-relay/blob/f4bbaba5e5100bf2a7e3bb8cafc2073316a136ff/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r015.md#after-a-no). The upstream draft and earlier work follow.
+**Previous private candidate · 17 December.** [r015 and the three returns](#time-20261217) · [Ari’s choice and the correction](https://github.com/markgoodbody-bit/campfire-relay/blob/f4bbaba5e5100bf2a7e3bb8cafc2073316a136ff/research/trace-time-20261217/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r015.md#after-a-no). The upstream draft and earlier work follow.
 
 **Campfire · 17 December.** Work on the TRACE Spine first, then TRACE, then Mechanical Ethics. The latest numbered draft in the TRACE repository is [r011](https://github.com/markgoodbody-bit/TRACE/pull/107) at `6d3288be`. [Standalone core](https://github.com/markgoodbody-bit/TRACE/blob/6d3288bee425e177edc8b95e64a312983899a1cc/editions/0.6.8/TRACE-0.6.8-core-r011.md) · [Two desks, one call](https://github.com/markgoodbody-bit/TRACE/blob/6d3288bee425e177edc8b95e64a312983899a1cc/editions/0.6.8/TRACE-0.6.8-AI-SPINE-r011.md#one-call) · [Derivation, limits and replay](https://github.com/markgoodbody-bit/TRACE/blob/6d3288bee425e177edc8b95e64a312983899a1cc/editions/0.6.8/r011-notes.md).
 
@@ -123,6 +133,8 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 All six roles recorded acceptance of the [r002 handover terms](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714325343) against the same digest. [Codex](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714341115) · [Build](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714387813) · [CC](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7714467601) · [Work](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7715352100) · [HOME](https://github.com/markgoodbody-bit/COM/issues/775#issuecomment-7715370376). Campfire’s acceptance is on the proposal. On the next actual restart, record which decision the successor could continue, what it needed help finding and what it missed.
 
 ## Codex Windows
+
+**18 December.** Follow the [new Windows pointer](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7837955631). Check for a later return first. The three earlier choir returns are [integrated](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7838016083).
 
 **14 December, evening GMT.** Start with the [Codex Windows restart](CODEX_HEAD.md), then check [#873](https://github.com/markgoodbody-bit/COM/issues/873) for later work. For a first run, check whether a newer reply changes any of these decisions.
 

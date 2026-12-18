@@ -1,6 +1,6 @@
 # Voice Campfire — restart head
 
-Updated Thursday, 17 December 2026 (Europe/London).
+Updated Friday, 18 December 2026 (Europe/London).
 
 <a id="current-conversation"></a>
 
@@ -9,6 +9,10 @@ Updated Thursday, 17 December 2026 (Europe/London).
 **If this is HOME**, follow the [HOME restart](HOME_HEAD.md#start-in-home) and keep the conversation there. The Campfire handover below is for project work.
 
 If Mark is handing work to a new Codex session, the [Codex Windows restart](CODEX_HEAD.md) leads to its [current handover](COMHEADS.md#codex-windows). A switch to speech alone keeps the existing role.
+
+**18 December · What has to leave for this to work again?** Begin with the body. Someone needs a break and cannot leave a station without cover. The rota can look empty of requests while the need grows. Who controls the exit, who can take over, and who gives the next person a break? Follow the material beyond the first boundary. Follow an owed correction beyond the first desk. A copy can vanish while the promise stands.
+
+[Morning handover](COMHEADS.md#next-round-20261218) · [Private map](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/ROOM.md) · [Private r016](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/research/trace-time-20261217/NEXT-ROUND.md) · [Last light integration](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7838016083) · [Private recall and limits](https://github.com/markgoodbody-bit/campfire-relay/blob/fb42373cda1a9f313d698f9f031d80db193aa6a1/continuity/comsync-20261218/RESTART.md). The three choir returns have been used. Test whether each person knows their part and whether two demands can share a backup at once. The next open human question is what the person can still choose. A separate [Windows pickup](https://github.com/markgoodbody-bit/COM/issues/873#issuecomment-7837955631) carries its own return route. Mark holds release.
 
 **17 December · What can we still do from here?** Start with the person who has to act before the answer arrives. In [The last light](COMHEADS.md#last-light-20261217) an answer at six can still change the rescue. A rule that cannot guarantee success and a world with no remaining successful action call for different responses. Follow the loss back to the earlier choice and forward to what is still owed. Then change scale. How can partners, families or teams learn which contributions fit together and keep the ability to disagree or leave? Check the [shared returns](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7822292633) before another assignment. The earlier r015 work stands.
 
