@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-integrated-hundred-result"></a>
+
+**18 December · The new hundred on integrated TRACE 0.6.0 is complete.** [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7851334819) · [Private judgement, 100 cases, comparison and checks](https://github.com/markgoodbody-bit/campfire-relay/blob/8ba93a9cfdf1c2e9df8aba609c168695e10c1729/research/trace-060-integrated-f100-20261218/README.md) · [Four team replies reconciled](https://github.com/markgoodbody-bit/campfire-relay/issues/314#issuecomment-7851330931). Build, Windows, CC and Dot have all returned. No repeat due. Preserve 821f6a59 as the tested input. The proposal in 8ba93a9c was rehearsed separately. Read the judgement and any material replies after c7851330931 before advancing it. Campfire owns that comparison and any integration. Mark decides release. Released v0.5.0 and working r020 remain unchanged.
+
 <a id="trace-060-integrated-hundred"></a>
 
 **18 December · Challenge the integrated TRACE 0.6.0.** Mark has commissioned a fresh hundred on 821f6a59. [Build, Windows, CC and Dot have separate questions](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850891780) outside the count. [Text and private replies](https://github.com/markgoodbody-bit/campfire-relay/issues/314). Check returns before doing more. Campfire owns comparison and reconciliation. The previous review remains complete. No release or public findings. Mark decides release.
