@@ -37,9 +37,33 @@ test('D080 dedicated work pages use one active gallery grammar', async () => {
     assert.match(page, /href="\.\.\/\.\.\/">Back to the opening<\/a>/, route);
   }
 
-  const powers = await readFile('public/works/harriet-powers/index.html', 'utf8');
-  assert.match(powers, /The maker's recorded account/);
-  assert.match(powers, /eleven subjects/);
+  const powers = await readFile('out/works/harriet-powers/index.html', 'utf8');
+  const record = JSON.parse(await readFile('out/art/harriet-powers.json', 'utf8'));
+  const account = record.creator_account;
+  assert.ok(account.letter?.museum_account, 'Powers’s letter needs an attributed source');
+  assert.equal(account.catalogue_checked, '2026-12-15');
+  assert.ok(powers.includes(record.maker_recorded_title));
+  assert.ok(powers.includes(account.letter.museum_account));
+  assert.equal(account.letter.year, 1896);
+  assert.match(account.letter.copy, /Lorene Diver/);
+  assert.ok(powers.includes(account.quilt_history));
+  assert.ok(powers.includes(account.catalogue_url));
+  assert.equal(account.panel_labels_by, 'Please Start From Here');
+  const [intro, rest] = powers.split('<ol class="panel-subjects" aria-labelledby="panel-credit">');
+  assert.ok(rest, 'name the panel list from its visible credit');
+  assert.match(intro, /summarised the eleven subjects/);
+  assert.match(intro, /Smith’s notes on the panels are not reproduced/);
+  assert.ok(intro.includes(`datetime="${account.catalogue_checked}"`));
+  assert.equal((powers.match(/id="panel-credit"/g) ?? []).length, 1);
+  const credit = intro.match(/<p id="panel-credit"[^>]*>([^<]+)<\/p>\s*$/)?.[1];
+  assert.equal(credit, 'Panel labels by ' + account.panel_labels_by);
+  const panels = [...rest.split('</ol>')[0].matchAll(/<li>(.*?)<\/li>/g)].map(m => m[1]);
+  assert.deepEqual(panels, account.panel_subjects);
+  assert.equal(panels.length, 11);
+  assert.equal(panels[2], 'Satan');
+  assert.ok(rest.includes('href="../../art/harriet-powers.json"'));
+  assert.ok(rest.split('Our response · PSFH')[1].includes(record.project_response.text));
+  assert.doesNotMatch(powers + JSON.stringify(account), /maker's recorded account|before the quilt changed hands/i);
   const vermeer = await readFile('public/works/johannes-vermeer/index.html', 'utf8');
   assert.match(vermeer, /At the museum/);
   const cleopatra = await readFile('public/works/edmonia-lewis/index.html', 'utf8');

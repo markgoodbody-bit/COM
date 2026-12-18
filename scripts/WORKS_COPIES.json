@@ -1,4 +1,5 @@
 {
+  "account_update": "15 December 2026. The active Harriet Powers record and page distinguish the gallery labels, the Smithsonian catalogue and Powers’s letter. The D080 inventory holds the page. The earlier reviewed_files and image files are unchanged.",
   "source_review": "dfe4b5fcfa279ef08a1d5aac5d3c3a1c59494175",
   "status": "Maintained presentation inventory; source review is historical, not approval of later layout changes.",
   "verification_ceiling": "files and reviewed_files are declarations in this same record. Their agreement and the offline copier's byte checks establish consistency with declared pins, not independent verification against source_review. Changes to source_review, either inventory or the copied assets require renewed comparison with the pinned source tree; prior review does not verify later changes.",
@@ -164,8 +165,8 @@
       "sha256": "e75f79f1a0bd04380fbcda400ce76dcad023cf6ee34a15ffd3ef4b38839ae773"
     },
     "art/harriet-powers.json": {
-      "bytes": 3544,
-      "sha256": "b513b49ac8a4003f66e2f7ed5e6d5471525c9287a2a0072d888f66f3f4147a09"
+      "bytes": 4355,
+      "sha256": "7f1331b98bf73fcf741c86303a7ed24c25d13b389c6d5c02062f7e3edcd30b7e"
     },
     "art/harriet-powers-responsive.json": {
       "bytes": 1176,
