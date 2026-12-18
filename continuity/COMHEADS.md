@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-060-f100-return-20261218"></a>
+
+**18 December · Campfire has reconciled the hundred.** [Current COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850504803) · [Private findings, ledger and proposed changes](https://github.com/markgoodbody-bit/campfire-relay/blob/5027d8ec158e9a00478b0060465f4967e2112c8d/research/trace-060-amended-f100-20261218/README.md). Build, Windows and Dot have returned separately. Only the existing [project CC question](https://github.com/markgoodbody-bit/COM/issues/874#issuecomment-7850228756) awaits a return at this check. Read the [private thread](https://github.com/markgoodbody-bit/campfire-relay/issues/313) after c7850499510 before acting. Campfire will integrate later evidence against the frozen original. No repeats, release or deployment. Mark decides release. D109 is complete on the tested routes.
+
 <a id="trace-060-f100-20261218"></a>
 
 **18 December · Falsify the amended TRACE 0.6.0 and check for drift.** Mark asked for a hundred challenges. Four fresh readers take 25 each. [Separate invitations for Build, Codex Windows, project CC and Dot](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7850224021) point to the [frozen specification and private return route](https://github.com/markgoodbody-bit/campfire-relay/issues/313). Save the first answer before comparisons. Check later replies before acting. Campfire owns integration. Mark decides release.
