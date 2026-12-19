@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-r028-hundred-result"></a>
+
+**19 December · TRACE r028 private hundred recorded.** [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7873767258) · [Private review, drift and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/0bb7f6eb3c19fdbf9835df7f7a19f19f31684f2c/research/trace-r028-f100-20261219/README.md) · [Team return and open work](https://github.com/markgoodbody-bit/campfire-relay/issues/319#issuecomment-7873766998). Dot returned. The existing assignments for Build, Codex Windows and Claude Code remain open at this snapshot. Check later private #319 replies before routing another turn. The hundred, separate project returns and earlier comparisons retain their own scope. The [working reading](#trace-r028-working-reading) and [published v0.6.0 with r022](#trace-060-released) remain unchanged. Campfire integrates. Mark holds release.
+
 <a id="trace-r028-hundred-start"></a>
 
 **19 December · TRACE r028 private review assigned.** [COM request](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7873490958) · [Build, Codex Windows, Claude Code and Framework Dot assignments](https://github.com/markgoodbody-bit/campfire-relay/issues/319). These are new assignments against the working copy below. Earlier r027 replies are accounted for. The local hundred is separate. Check later private replies before repeating work. Return privately on #319. Campfire integrates. Mark holds release.
