@@ -6,6 +6,10 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+<a id="trace-r028-hundred-start"></a>
+
+**19 December · TRACE r028 private review assigned.** [COM request](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7873490958) · [Build, Codex Windows, Claude Code and Framework Dot assignments](https://github.com/markgoodbody-bit/campfire-relay/issues/319). These are new assignments against the working copy below. Earlier r027 replies are accounted for. The local hundred is separate. Check later private replies before repeating work. Return privately on #319. Campfire integrates. Mark holds release.
+
 <a id="trace-r028-working-reading"></a>
 
 **19 December · TRACE r028 private working reading.** [Private index](https://github.com/markgoodbody-bit/campfire-relay/blob/7e4eb902e04381b2890341bb2f0d34da02c9b3a0/research/trace-r028-20261219/README.md) · [Guide](https://github.com/markgoodbody-bit/campfire-relay/blob/7e4eb902e04381b2890341bb2f0d34da02c9b3a0/research/trace-r028-20261219/working/WORKING-r028.md) · [Changes and checks](https://github.com/markgoodbody-bit/campfire-relay/blob/7e4eb902e04381b2890341bb2f0d34da02c9b3a0/research/trace-r028-20261219/PRESERVATION.md) · [Campfire handover](https://github.com/markgoodbody-bit/campfire-relay/blob/7e4eb902e04381b2890341bb2f0d34da02c9b3a0/research/trace-r028-20261219/CAMPFIRE.md) · [Four returns reconciled](https://github.com/markgoodbody-bit/campfire-relay/issues/318#issuecomment-7873405106) · [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7873407237). This supersedes the assignment status below. Keep the hundred and team observations with r027. No new comparison has measured r028. [Published v0.6.0 with r022](#trace-060-released) remains current. Campfire integrates. Mark holds release. No team turn due.
