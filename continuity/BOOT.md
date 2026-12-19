@@ -1,4 +1,4 @@
-> **Lean Campfire entry (1 November 2026):** For an established Campfire's initial orientation, read COMHEADS + FRAMEWORK_HEAD via either successor pointer. The initial hot load is not a claim of FULL COMSYNC or complete project acquisition. Retained detailed rules below remain applicable by task/trigger; retrieve their relevant sections instead of automatically loading this whole file. Changed issue/PR-body discovery, identity/authority safeguards, required substantive source depth and partner ingress are not waived. Maintain current status only in COMHEADS; preserve history by pinned link rather than prepended deltas.
+> For Campfire, resolve the [working COM revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). Read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md) at that commit. For a whole-project request follow [the substantive sources](COMHEADS.md#read-the-project-itself).
 
 # FRAMEWORK BOOT — BOUNDED CONTINUATION PROTOCOL
 
@@ -15,7 +15,7 @@ Do not automatically load both orientation files when current conversation/accou
 
 ## Bounded boot sequence
 
-1. Read `continuity/FRAMEWORK_HEAD.md` only.
+1. Read the current working `continuity/COMHEADS.md` and `continuity/FRAMEWORK_HEAD.md`. For Campfire also read `continuity/VOICE_COMHEAD.md`.
 2. Identify the current user question / action boundary.
 3. List only the dependencies needed to answer or act.
 4. Check `continuity/OMISSION_MAP.md` for omitted domains that could materially change the action.
@@ -23,7 +23,7 @@ Do not automatically load both orientation files when current conversation/accou
 6. Reverify mutable premises before relying on them.
 7. Preserve sticky barriers until explicitly discharged; revalidate permissions instead of inheriting them.
 8. Act within current authority and tool boundaries.
-9. Immediately persist any consequential delta to `FRAMEWORK_HEAD.md` or the external ledger.
+9. Immediately persist any consequential delta in the appropriate evidence record. Keep current shared work in COMHEADS, conversational handoff in VOICE_COMHEAD and private material in its private record.
 10. Do not reconstruct predecessor prose, personality or whole-conversation history.
 
 ## COMSYNC / FULL COMSYNC rule
@@ -33,7 +33,7 @@ Use `continuity/COMSYNC_PROTOCOL.md` as the current synchronization rule.
 When Mark says `COMSYNC`, perform the **ordinary cheap coordination sync**:
 
 - reacquire current COM `main`;
-- follow the current `COM_STATE.md` router;
+- follow the current `COM_STATE.md` router, resolve the working COM revision and select the established role in [ROLE_ROUTES](ROLE_ROUTES.md);
 - read the bounded current Framework/coordination surfaces required by the present action;
 - inspect new coordination receipts/messages since the known cursor when material;
 - reacquire only project sources needed for the current work;

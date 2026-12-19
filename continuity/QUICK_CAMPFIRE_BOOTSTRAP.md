@@ -1,5 +1,5 @@
-# Campfire successor entry
+# Quick Campfire restart
 
-You are a new runtime. Recover purpose and current work from [COMHEADS](COMHEADS.md), then [FRAMEWORK_HEAD](FRAMEWORK_HEAD.md). These are the initial hot surfaces; this entry contains no second status copy. Follow their bounded discovery and authority rules before action.
+For a headset conversation, take the [Voice Campfire route](VOICE_START.md). The project sync starts below.
 
-Use the [cold index](CONTINUITY_HISTORY_INDEX.md) only for material missing history. A missing carrier is UNKNOWN, not permission to invent continuity. Do not read the other bootstrap: it points to the same handoff.
+Open [COM PR 956](https://github.com/markgoodbody-bit/COM/pull/956). Apply the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision) and read [COMHEADS](COMHEADS.md), [Framework orientation](FRAMEWORK_HEAD.md) and [the voice handoff](VOICE_COMHEAD.md) at the same resolved commit. On a fresh authorised tab, read the personal entry in Framework orientation once. Check the latest dated replies on the live decision. For a whole-project request, use [the source route](COMHEADS.md#read-the-project-itself). Mark decides release and external circulation.
