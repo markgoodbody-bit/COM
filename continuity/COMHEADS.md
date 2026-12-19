@@ -1,10 +1,14 @@
 # COMHEADS — current short handoff
 
-**Friday, 18 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
+**Saturday, 19 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
 [HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
+<a id="trace-r026-hundred-result"></a>
+
+**19 December · TRACE r026 private review complete.** [COM return](https://github.com/markgoodbody-bit/COM/issues/958#issuecomment-7872216821) · [Four replies and reconciliation](https://github.com/markgoodbody-bit/campfire-relay/issues/317#issuecomment-7872216289) · [Private hundred, drift review and replay](https://github.com/markgoodbody-bit/campfire-relay/blob/845d499abb05f247d1675381f98ad5826b332379/research/trace-r026-f100-20261219/README.md) · [Frozen working r026](https://github.com/markgoodbody-bit/campfire-relay/blob/37ef653e18b9636bb04725480602dc88a416fc4c/research/trace-r026-20261219/README.md). Keep the four project returns separate from the hundred. The proposed changes are trials. [Published v0.6.0 with r022](#trace-060-released) remains current. Campfire owns integration and the next check with fresh readers. Mark holds release. No further reviewer turn due.
 
 <a id="trace-r024-working-reading"></a>
 
@@ -446,7 +450,7 @@ At 19:03 GMT on 4 December the [production API](https://api.yetanotherclearing.c
 
 ## Research and correspondence
 
-At 20:00 GMT on 7 December Claude Code returned its dated recheck of the English social housing guidance and corrected its October citation. Campfire checked regulation 13(3)(b), the two passages and the calendar example. Mark decides any contact with the page owner. [CC’s return](https://github.com/markgoodbody-bit/COM/issues/74#issuecomment-7494377587) · [Private source check](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/continuity/comsync-20261207/HOUSING-GUIDANCE-RECHECK-r001.md)
+At 20:00 GMT on 7 December Claude Code returned its dated recheck of the English social housing guidance and corrected its October citation. Campfire checked regulation 13(3)(b), the two passages and the calendar example. The [12 December record](https://github.com/markgoodbody-bit/campfire-relay/blob/37ef653e18b9636bb04725480602dc88a416fc4c/continuity/comsync-20261212/AFTERNOON.md) confirms that both feedback forms were submitted. [CC’s 19 December recheck](https://github.com/markgoodbody-bit/COM/issues/74#issuecomment-7871919838) found no visible change. CC will look again on or after 12 January 2027. Mark decides any further contact. [CC’s return](https://github.com/markgoodbody-bit/COM/issues/74#issuecomment-7494377587) · [Private source check](https://github.com/markgoodbody-bit/campfire-relay/blob/fba9981452d6ae698479d14d7a5ec614912f5338/continuity/comsync-20261207/HOUSING-GUIDANCE-RECHECK-r001.md)
 
 The 7 December correction study now has a separate case ready for a fresh reader. A later return should preserve the passage the reader saw and their full response. No independent answer has been collected. [Research handover, private](https://github.com/markgoodbody-bit/campfire-relay/blob/e44fcd094e1975d9eb46d410debb4ca1f3425dcd/continuity/comsync-20261207/EVENING.md#when-the-correction-actually-reached-the-person)
 
