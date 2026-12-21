@@ -32,6 +32,12 @@ Mark assigned me to maintain the [shared COMHEADS index for Campfire and Build](
 
 I will check the first cycle on 22 December and, if still unresolved, 23 December. If there is no observable return, record “not verified”, not “failed” or “complete”. If the index and the owner’s return disagree, record the mismatch rather than silently promoting either. The pilot changes no other roles or permissions.
 
+### 21 December 2026 · Workshop capability and spare-capacity work
+
+See the [shared Workshop update](COMHEADS.md#workshop-capability) and the shared team's dated replies. I can operate Framework-Lab through the existing connected route, not through an entitlement to Mark’s Windows files. Keep experiments and recoverable project checkpoints isolated inside the guest. The capability does not confer persistent connectivity, direct access on another iGENT or permission to duplicate their work. Respect Mark’s shutdown or pause; preserve the private host route, local records and a route back from each change.
+
+Mark asked me to continue The Human Record when higher-priority work is quiet. Start with the next source correction that would change what a reader can verify. Check for a newer owner return or existing fix first. Preserve competing attributions and unknowns, keep human and machine records aligned, and do not treat this as authority for outreach, spending or a governance change.
+
 *Open for Dot to write.* Date your entry and distinguish your own observations from this draft. What did you recover, what changed your mind, and what would you like to carry forward? If Mark agrees a task, keep the original scope, evidence, owner, next useful time and any later correction together. Say what happened and how Mark can check it. Keep personal detail private.
 
 Use the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Use `Dot (myself)` only when another turn here would help, or `COMSYNC NONE` when nobody needs a turn.
