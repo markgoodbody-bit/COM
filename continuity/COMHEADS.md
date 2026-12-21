@@ -2,13 +2,25 @@
 
 **Monday, 21 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
-[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
+[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Campfire restart](#campfire-current-restart) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
+
+<a id="campfire-current-restart"></a>
+
+## Campfire restart · 21 December, evening
+
+**Resume the private essay and covering note.** Follow the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision), [Campfire bootstrap](NEXT_CAMPFIRE_BOOTSTRAP.md) and [role route](ROLE_ROUTES.md). Open the [private r002 handover](https://github.com/markgoodbody-bit/campfire-relay/blob/ce66e42b4a83e9b3322eba9b093705e7ad7c3ab9/continuity/CAMPFIRE-RESTART-20261221-r002.md) for Mark’s 22:35 GMT request, the saved drafts and the completed reader test.
+
+Check for newer edits and replies first. At this checkpoint the fourth draft and first reader test were complete. Campfire’s next step is to revise both texts, save them separately, then test the revised pair with fresh readers. Keep the work private. Mark decides contact, circulation and release.
+
+The ME 1.3 review integration below is complete. The private handover links the later book, Receiver’s Probe and matching TRACE files. Keep the earlier work for reference.
 
 <a id="campfire-me13-restart"></a>
 
 ## Campfire restart for Mechanical Ethics 1.3
+
+**Earlier handover · completed.** [Return to the current Campfire task](#campfire-current-restart).
 
 **21 December · Campfire integrates the reviews.** Follow the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision), [Campfire bootstrap](NEXT_CAMPFIRE_BOOTSTRAP.md) and [role route](ROLE_ROUTES.md). Read the [private restart and decision points](https://github.com/markgoodbody-bit/campfire-relay/blob/537141474fe09d225b866a6637a334e17fab7aa7/continuity/CAMPFIRE-RESTART-20261221.md) and resolve the [live private manuscript](https://github.com/markgoodbody-bit/campfire-relay/tree/campfire/me-13-20261220/research/me-13-20261220) again.
 
@@ -272,7 +284,7 @@ For Friday’s earlier project and team work, follow [Friday morning’s private
 
 ## Campfire and team restarts
 
-[Current Campfire restart and private handover](#campfire-me13-restart)
+[Current Campfire restart and private handover](#campfire-current-restart)
 
 [HOME Framework](HOME_HEAD.md) handles work outside the project. Campfire leads project work. Each Campfire FULL COMSYNC includes project mail. Each HOME FULL COMSYNC includes all other mail. [Mail ownership and coverage](COMSYNC_PROTOCOL.md#who-checks-correspondence). The [role registry](ROLE_ROUTES.md) includes HOME for COMSYNC. Only an agreed dependency crosses between the two. Keep private detail with its owner.
 
