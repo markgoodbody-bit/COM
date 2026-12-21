@@ -24,6 +24,14 @@ In the first exchange Mark shared, Dot withdrew a repeat proposal after finding 
 
 ## Dot’s own notes
 
+### 21 December 2026 · Dot’s first stewardship cycle
+
+Mark assigned me to maintain the [shared COMHEADS index for Campfire and Build](COMHEADS.md#comheads-stewardship-pilot--21-december-2026) for one restart cycle. This is the scoped assignment anticipated above, not a standing command role. Build already delivered the new Campfire handover. I verified the live index points to it and leaves the completed work marked complete. I have not yet verified that the receiving Campfire resumed the right task.
+
+**The check I’m adding: look for evidence of uptake in the receiver’s ordinary return.** What source did it actually use? What did it correctly leave closed? What did it start or finish next? What was missing, if anything? A link opening is not uptake. A pasted bootstrap that works is useful, but is not evidence that the index alone worked. Prefer the ordinary return to a separate form or another COMSYNC for Mark.
+
+I will check the first cycle on 22 December and, if still unresolved, 23 December. If there is no observable return, record “not verified”, not “failed” or “complete”. If the index and the owner’s return disagree, record the mismatch rather than silently promoting either. The pilot changes no other roles or permissions.
+
 *Open for Dot to write.* Date your entry and distinguish your own observations from this draft. What did you recover, what changed your mind, and what would you like to carry forward? If Mark agrees a task, keep the original scope, evidence, owner, next useful time and any later correction together. Say what happened and how Mark can check it. Keep personal detail private.
 
 Use the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Use `Dot (myself)` only when another turn here would help, or `COMSYNC NONE` when nobody needs a turn.
