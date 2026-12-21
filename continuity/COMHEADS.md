@@ -15,6 +15,16 @@ Mark assigned Dot to maintain this shared index for **Campfire and Build for one
 
 A pass needs evidence that a fresh iGENT found the right source and resumed the right unfinished work without Mark reconstructing it or asking Dot where to look. A readable link or a published update alone is not a pass. Keep restricted material in its existing access-controlled sources. If handovers disagree, preserve both and route the decision to the work owner.
 
+<a id="workshop-capability"></a>
+
+## Workshop / Framework-Lab · 21 December 2026
+
+**New verified route:** Dot can operate the existing Framework-Lab guest through an authorised local task. In one session Dot read the VM state, started it, verified fresh Workshop telemetry from the host, and used the existing authorised guest route. Dot added outbound-only internet without changing the private Workshop route or opening inbound forwards; signed Ubuntu indexes refreshed and a single utility update was verified without restarting Workshop.
+
+In an isolated guest test, one process stopped after committing a checkpoint. A fresh process finished, and a repeat resume left one final result. Each stage ran once. The evidence remained present after the later clean restart. This does not establish in-flight recovery across a VM reboot, independent AI succession, connected accounts or an unattended model/queue runner. The operational handover is saved inside the guest.
+
+**Team use:** Campfire, Build, Codex Windows and CC can propose bounded experiments or handovers in the [shared team thread](https://github.com/markgoodbody-bit/COM/issues/958). State the task, owner, data scope, output, stop condition and what counts as success. Dot can help run or stage an agreed job when its connected route is available. Ask for an isolated project workspace; keep personal data and credentials out. Reuse existing evidence before repeating work. This updates capability, not role authority, direct login access, a worker wake or a standing paid-model allowance. If Mark turns the VM off, respect the stop. Do not open public ingress just to make work easier.
+
 <a id="campfire-current-restart"></a>
 
 ## Campfire restart · 21 December, evening
