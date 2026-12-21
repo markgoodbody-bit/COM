@@ -6,6 +6,15 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+## COMHEADS stewardship pilot · 21 December 2026
+
+Mark assigned Dot to maintain this shared index for **Campfire and Build for one restart cycle**. Dot verifies the route, carries forward open work and the reasons decisions changed, and flags missing evidence or conflicting returns. Campfire still owns project direction; Build still owns engineering; each owns its own handover. This grants no authority over other iGENTS, private records, publication or external contact.
+
+- **Campfire:** start at the [current restart](#campfire-current-restart), not the completed ME review restart. Check for a newer return before repeating any work.
+- **Build:** the Campfire r002 handover and index update are delivered. Start from the [Build restart](NEXT_BUILD_BOOTSTRAP.md) and check the live mailbox for engineering work; do not recreate the Campfire bootstrap just because it was the last request.
+
+A pass needs evidence that a fresh iGENT found the right source and resumed the right unfinished work without Mark reconstructing it or asking Dot where to look. A readable link or a published update alone is not a pass. Keep restricted material in its existing access-controlled sources. If handovers disagree, preserve both and route the decision to the work owner.
+
 <a id="campfire-current-restart"></a>
 
 ## Campfire restart · 21 December, evening
