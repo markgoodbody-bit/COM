@@ -2,7 +2,7 @@
 
 **Monday, 21 December 2026 (Europe/London).** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
-[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Campfire restart](#campfire-current-restart) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md)
+[HOME Framework restart](HOME_HEAD.md#start-in-home) · [Codex Windows restart](CODEX_HEAD.md) · [Current Windows handover](#codex-windows) · [Campfire restart](#campfire-current-restart) · [Build and team priorities](#campfire-and-team-restarts) · [Framework Dot](DOT_HEAD.md) · [Zed reviewer restart](ZED_HEAD.md)
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 

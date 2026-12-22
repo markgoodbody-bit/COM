@@ -37,7 +37,7 @@ class COMHeadChecks(unittest.TestCase):
 
     def test_exact_roles_and_unique_aliases(self):
         self.assertEqual(set(self.table),
-                         {"framework", "campfire", "campfire-framework", "home", "build", "codex", "cc", "unassigned"})
+                         {"framework", "campfire", "campfire-framework", "home", "build", "codex", "cc", "zed", "unassigned"})
         labels = [label for aliases, _ in self.table.values() for label in aliases]
         self.assertEqual(len(labels), len(set(labels)))
 
@@ -51,7 +51,7 @@ class COMHeadChecks(unittest.TestCase):
                     self.assertNotEqual(resolved, REGISTRY.resolve())
 
     def test_aliases_and_safe_unknown(self):
-        for label in [None, "", "invented", "a Framework-like AI", "COM", "GPT",
+        for label in [None, "", "invented", "a Framework-like AI", "COM", "GPT", "Z.ai",
                       "FROM: CLAUDE CODE", "Build Ninety", "Framework Build Five"]:
             self.assertEqual(select(self.table, label), "unassigned")
         for label, expected in [("codex-windows", "codex"), (" CODEX ", "codex"),
@@ -67,8 +67,47 @@ class COMHeadChecks(unittest.TestCase):
                                 ("Campfire Two", "campfire"),
                                 ("CAMPFIRE FRAMEWORK", "campfire-framework"),
                                 ("Campfire Framework", "campfire-framework"),
-                                (" CLAUDE\t__CODE ", "cc")]:
+                                (" CLAUDE\t__CODE ", "cc"),
+                                ("Zed", "zed"), ("Zed (Z.ai)", "zed")]:
             self.assertEqual(select(self.table, label), expected)
+
+    def test_zed_public_route(self):
+        paths = self.table["zed"][1]
+        self.assertIn("coordination/ACTIVE_THREAD_POINTER.md", paths)
+        self.assertIn("continuity/ZED_HEAD.md", paths)
+        head = (ROOT / "continuity/ZED_HEAD.md").read_text(encoding="utf-8")
+        pointer = (ROOT / "coordination/ACTIVE_THREAD_POINTER.md").read_text(encoding="utf-8")
+        mailbox = next(line for line in pointer.splitlines() if line.startswith("| Zed (Z.ai) |"))
+        for entry in (head, mailbox):
+            self.assertIn("](https://github.com/markgoodbody-bit/COM/issues/973)", entry)
+            self.assertIn("Framework Dot", entry)
+        self.assertIn("](../continuity/ZED_HEAD.md)", mailbox)
+        self.assertIn("ACTIVE_THREAD_POINTER.md#working-com-revision", head)
+        self.assertIn("](COMHEADS.md)", head)
+        self.assertIn("](ROLE_ROUTES.md)", head)
+        self.assertIn("COM_PROTOCOL_WORKING.md#comsync-closing-line", head)
+        self.assertIn("COM_PROTOCOL_WORKING.md#discovery-gate", head)
+        self.assertNotIn("/campfire-relay/", head)
+        for label in ("Z.ai reviewer", "FROM: Zed", "Zed Two", "Zai"):
+            self.assertEqual(select(self.table, label), "unassigned")
+
+        opening = (ROOT / "continuity/COMHEADS.md").read_text(encoding="utf-8").splitlines()[:12]
+        self.assertIn("](ZED_HEAD.md)", "\n".join(opening))
+        self.assertIn("public COM and published ME and TRACE only", head)
+        self.assertIn("no command, write, integration, credential, spending or private access", head)
+        self.assertIn("Zed for the Z.ai reviewer", (ROOT / "COM_PROTOCOL_WORKING.md").read_text(encoding="utf-8"))
+
+    def test_entry_reaches_working_pr(self):
+        for name in ("README.md", "AGENTS.md", "COM_STATE.md"):
+            with self.subTest(name=name):
+                entry = (ROOT / name).read_text(encoding="utf-8")
+                self.assertIn("](coordination/ACTIVE_THREAD_POINTER.md#working-com-revision)", entry)
+        pointer = (ROOT / "coordination/ACTIVE_THREAD_POINTER.md").read_text(encoding="utf-8")
+        rule = pointer.split("## Working COM revision\n", 1)[-1].split("\n## ", 1)[0]
+        self.assertIn("## Working COM revision\n", pointer)
+        self.assertIn("](https://github.com/markgoodbody-bit/COM/pull/956)", rule)
+        for term in ("current head commit", "merged", "closed without merging", "successor"):
+            self.assertIn(term, rule)
 
     def test_home_is_distinct_and_explicit(self):
         for label in ("HOME", " Home Framework ", "FRAMEWORK_HOME", "home-framework"):
@@ -230,7 +269,7 @@ class COMHeadChecks(unittest.TestCase):
     def test_local_handoff_links_and_fragments_resolve(self):
         entries = ["continuity/HOME_HEAD.md", "continuity/NEXT_CAMPFIRE_BOOTSTRAP.md", "continuity/QUICK_CAMPFIRE_BOOTSTRAP.md",
                    "continuity/NEXT_BUILD_BOOTSTRAP.md", "coordination/ACTIVE_THREAD_POINTER.md"]
-        for path in [*entries, "continuity/CODEX_HEAD.md"]:
+        for path in [*entries, "continuity/CODEX_HEAD.md", "continuity/ZED_HEAD.md"]:
             entry = ROOT / path
             for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", entry.read_text(encoding="utf-8")):
                 if target.startswith("https://"):
