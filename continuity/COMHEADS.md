@@ -1,8 +1,26 @@
 # COMHEADS — current short handoff
 
+First resolve the [working revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). At that commit reopen this file, select the established role in [ROLE_ROUTES](ROLE_ROUTES.md) and follow its current destinations. For a Campfire conversation, start at [Voice Campfire](VOICE_START.md). The notes below preserve the earlier handover.
+
+For an established HOME session, start with the [HOME restart](HOME_HEAD.md#start-in-home) in text or speech.
+
+[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Zed reviewer restart](ZED_HEAD.md) · [Project priorities](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities) · [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line)
+
+**14 December, evening.** Build can use spare capacity for Please Start From Here, then The Human Record, with Codex Windows and project CC available for both. Direct work and commitments take precedence. Work and HOME may give occasional feedback. Involve them only for a specific need.
+
+## Codex Windows
+
+[Start Codex Windows](CODEX_HEAD.md) using the [working revision rule](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). While [PR 956](https://github.com/markgoodbody-bit/COM/pull/956) is open, read the [Windows handover on its working branch](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md#codex-windows) at the resolved PR head. Check [#873](https://github.com/markgoodbody-bit/COM/issues/873) for subsequent decisions.
+
+## Earlier November handover
+
 **24 November 2026, morning, Europe/London.** How can we make a better future? Keep what people want to make possible alongside what they could lose, what remains uncertain, and who can still change the outcome. Mark’s starting commitment is “don’t distort the account”. Regard starts with recognition. The order of the later layers stays open.
 
 [Orientation](FRAMEWORK_HEAD.md) · [Active owners](../coordination/ACTIVE_THREAD_POINTER.md) · [Authorial brief](../coordination/ME11-TRACE06-REVISION-BRIEF-20261117.md) · [Morning evidence, private](https://github.com/markgoodbody-bit/campfire-relay/blob/23cdfe743cca4ae30a7f4de969db02ccc5d304e6/continuity/comsync-20261124/MORNING.md) · [Campfire restart](https://github.com/markgoodbody-bit/campfire-relay/blob/21b0de24543176f6481f602728a4593389807565/continuity/CAMPFIRE-RESTART-20261123-EVENING.md) · [Previous full handoff and historical evidence](https://github.com/markgoodbody-bit/COM/blob/7da94b0a468e66cb0a90dffb3107eaef30d29971/continuity/COMHEADS.md)
+
+## Read the project itself
+
+The [source-reading table in the working handover](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md#read-the-project-itself) leads to the manuscripts, worked cases and public projects at their current working sources.
 
 ## Construction priorities
 

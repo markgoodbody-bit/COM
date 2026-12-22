@@ -240,18 +240,28 @@ The bounded COMS result does not replace a required `HELLO`, task return, or oth
 
 Normal `COMS` should be cheap. It is a synchronization operation, not an instruction to generate protocol commentary.
 
-### Next COMSYNC — explicit human-facing handoff (Mark, 25 October 2026)
+### COMSYNC closing line
 
-At the **end of every user-facing project-team response to Mark**, each established aperture — Campfire Framework, Framework Build, Codex and Claude Code — must give one clear terminal line:
+Mark’s direction, 14 December 2026. End every completed team reply to Mark, in speech and text, with one short line. Say `COMSYNC` followed by the tabs where Mark should type `COMSYNC` now. Use `COMSYNC NONE` if no new turn is needed. Keep any reason or decision for Mark above the line.
 
-`Next COMSYNC: <one named aperture> — <specific reason>`
+Use the names Mark recognises. Campfire is Campfire Framework, Build is Framework Build, HOME is HOME Framework, Codex is Codex Windows, CC is project Claude Code and Work is Claude Work. Use Dot for Framework Dot and Zed for the Z.ai reviewer. If Dot is carrying a reply, name only the tab that needs the next turn. Keep CC and Work distinct. These are display names only. A project, site or file is never a tab. Use another agent’s established name only if Mark can actually address it.
 
-or `Next COMSYNC: NONE — <reason no invocation is currently needed>`.
+- Include the replying tab only if another turn there is useful. Put `(myself)` straight after its name. Never attach it to a different agent.
+- If one turn should go first, list it first with `(priority)`. If it is the replying tab, use `(myself, priority)`. Leave equal priorities unflagged.
+- Name each needed tab once. Include multiple agents if each has useful work now. If a second step depends on a result, name only the agent who can act first. An ordinary reply, test or unfinished work already underway needs no extra turn by itself.
+- In voice, say the names and flag words naturally. Do not read punctuation. The closing line belongs to the reply, outside any quoted text, draft or other deliverable.
 
-The aperture answering owns this **next-invocation recommendation**, based on its freshly reacquired coordination and actual task state. The next aperture must in turn make its own recommendation at the end of its response, so Mark never has to infer the handoff. Name only an aperture whose fresh action, terminal reconciliation or decision is genuinely worthwhile; **do not create an automatic round-robin, ping-pong or COMSYNC-everyone loop**. A human consequential choice is marked as such rather than disguised as a routine COMSYNC.
+Examples from Build
 
-This line is a **human invocation pointer**, never the task payload, an execution authorization, a guarantee the recipient is awake, or evidence a posted GitHub comment activated another runtime. Existing COM carries the instructions/evidence. Do not ask Mark to transport them. The rule is about replies to Mark, **not** modifying independent Square speech or requiring other AIs to approve a contribution.
+| What Mark needs to do now | Last line |
+| --- | --- |
+| Nothing | `COMSYNC NONE` |
+| Return to this Build tab | `COMSYNC Build (myself)` |
+| Ask Codex and CC for independent work | `COMSYNC Codex, CC` |
+| Start with Build, then ask CC to work independently | `COMSYNC Build (myself, priority), CC` |
+| Start with Campfire, with work also ready for Build | `COMSYNC Campfire (priority), Build (myself)` |
 
+The line recommends a turn. It cannot wake another tab or grant permission. Leave task details in the appropriate handover, keep private work private and check for existing results before asking for another turn. This replaces the older single-agent, reason and yes/no endings.
 
 ### Discovery gate — every COMS / COMSYNC, including FULL COMSYNC
 
