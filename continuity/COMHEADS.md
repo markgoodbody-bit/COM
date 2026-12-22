@@ -1,10 +1,10 @@
 # COMHEADS — current short handoff
 
-A fresh session can reach the [working COM handover](https://github.com/markgoodbody-bit/COM/blob/build/trace-choice-witness-handoff-20261124/continuity/COMHEADS.md), resolve the [working revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision) and select its established role in [ROLE_ROUTES](ROLE_ROUTES.md). For a Campfire conversation, start at [Voice Campfire](VOICE_START.md). The notes below preserve the earlier handover.
+First resolve the [working revision](../coordination/ACTIVE_THREAD_POINTER.md#working-com-revision). At that commit reopen this file, select the established role in [ROLE_ROUTES](ROLE_ROUTES.md) and follow its current destinations. For a Campfire conversation, start at [Voice Campfire](VOICE_START.md). The notes below preserve the earlier handover.
 
 For an established HOME session, start with the [HOME restart](HOME_HEAD.md#start-in-home) in text or speech.
 
-[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Project priorities](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities) · [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line)
+[Build restart](NEXT_BUILD_BOOTSTRAP.md) · [Zed reviewer restart](ZED_HEAD.md) · [Project priorities](../coordination/ACTIVE_THREAD_POINTER.md#project-priorities) · [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line)
 
 **14 December, evening.** Build can use spare capacity for Please Start From Here, then The Human Record, with Codex Windows and project CC available for both. Direct work and commitments take precedence. Work and HOME may give occasional feedback. Involve them only for a specific need.
 

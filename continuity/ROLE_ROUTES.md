@@ -33,6 +33,7 @@ All paths below are relative to the repository root, in reading order.
 | build | framework-build, framework-build-two, framework-build-three, framework-build-four, build, build-two, build-three, build-four | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md`; `continuity/NEXT_BUILD_BOOTSTRAP.md` |
 | codex | codex-windows, codex | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md`; `continuity/CODEX_HEAD.md` |
 | cc | claude-code, cc | `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md` |
+| zed | zed, zed-(z.ai) | `continuity/ZED_HEAD.md`; `coordination/ACTIVE_THREAD_POINTER.md`; `COM_STATE.md`; `continuity/TEAM_OPERATING_MODEL.md` |
 | unassigned | unassigned, unknown | `COM_STATE.md`; `COM_PROTOCOL_WORKING.md` |
 
 CC uses its own durable local bootstrap first when available. This registry
@@ -50,6 +51,10 @@ never supplies the missing Framework role. `fw` is an explicit Framework alias.
 The explicit labels HOME, HOME Framework and Framework HOME select the private
 HOME role. The word Framework in these labels gives no project integration role.
 A reference to HOME in a project thread cannot switch the reader or open private work.
+
+Framework Dot (short name Dot) uses the [Dot COMHEAD](DOT_HEAD.md) alongside the unassigned route unless a specific role is established. The name grants no project integration authority.
+
+Zed (Z.ai) starts at the [independent reviewer handover](ZED_HEAD.md). The provider name alone stays unassigned. This public review route grants no command, write, integration or private access.
 
 ## Continue, not recurse
 

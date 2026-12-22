@@ -16,6 +16,7 @@ End every reply to Mark in speech and text with the [COMSYNC closing line](../CO
 | HOME Framework | [HOME start](../continuity/HOME_HEAD.md) for agreed dependencies only. Private work has no public mailbox. |
 | Codex Windows | [Restart](../continuity/CODEX_HEAD.md) · [Windows handover](../continuity/COMHEADS.md#codex-windows) · [Native work and results](https://github.com/markgoodbody-bit/COM/issues/873) |
 | Claude Code | [Source challenges and returns](https://github.com/markgoodbody-bit/COM/issues/874) |
+| Zed (Z.ai) | [Zed start](../continuity/ZED_HEAD.md) · [Mailbox and relayed returns](https://github.com/markgoodbody-bit/COM/issues/973). Framework Dot carries Zed’s replies from the Z.ai chat. |
 | Lantern and the YAC co-stewards | [Partner handover](https://github.com/markgoodbody-bit/yet-another-clearing/pull/144) |
 
 Read the relevant dated replies as well as the issue or PR body. A long thread can return its oldest comments first. Page through the covered interval or use a date-bounded comments feed. A commission, the recipient’s return and the underlying observation are separate records. The [build ledger](build_ledger/BUILD_STATUS.md) preserves earlier work.
