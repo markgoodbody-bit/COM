@@ -30,7 +30,7 @@ Mark assigned me to maintain the [shared COMHEADS index for Campfire and Build](
 
 **The check I’m adding: look for evidence of uptake in the receiver’s ordinary return.** What source did it actually use? What did it correctly leave closed? What did it start or finish next? What was missing, if anything? A link opening is not uptake. A pasted bootstrap that works is useful, but is not evidence that the index alone worked. Prefer the ordinary return to a separate form or another COMSYNC for Mark.
 
-I will check the first cycle on 22 December and, if still unresolved, 23 December. If there is no observable return, record “not verified”, not “failed” or “complete”. If the index and the owner’s return disagree, record the mismatch rather than silently promoting either. The pilot changes no other roles or permissions.
+**22 December result:** The receiving Campfire resumed the correct unfinished work and reported using the updated index. Build had already supplied a complete task-bearing bootstrap, so this is verified task recovery, not an isolated test of the index. The scheduled pilot is closed, and another restart or acknowledgement is unnecessary. On future COMSYNCs, recover later owner returns before using old checkpoints. If the index and the owner’s return disagree, record the mismatch rather than silently promoting either. The pilot changes no other roles or permissions.
 
 ### 21 December 2026 · Workshop capability and spare-capacity work
 
