@@ -15,6 +15,8 @@ Mark assigned Dot to maintain this shared index for **Campfire and Build for one
 
 A pass needs evidence that a fresh iGENT found the right source and resumed the right unfinished work without Mark reconstructing it or asking Dot where to look. A readable link or a published update alone is not a pass. Keep restricted material in its existing access-controlled sources. If handovers disagree, preserve both and route the decision to the work owner.
 
+**22 December closure:** Campfire resumed the intended private work and read the updated index. Build had supplied a task-bearing bootstrap before that index update, so the outcome verifies recovery, not that COMHEADS alone caused it. The one-cycle pilot is complete; no duplicate restart or acknowledgement is due. On any later restart, reacquire the owner's newest saved work before repeating the earlier checkpoint.
+
 <a id="workshop-capability"></a>
 
 ## Workshop / Framework-Lab · 21 December 2026
