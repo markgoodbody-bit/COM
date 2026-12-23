@@ -35,9 +35,13 @@ Human and machine routes:
 - https://thehumanrecord.net/llms.txt — bounded machine orientation
 - https://thehumanrecord.net/specimen.json and https://thehumanrecord.net/specimen.md — the original artwork specimen
 
-The Human Record currently has four deliberately different public records: an artwork-provenance specimen; a source-ancestry case tracing the unsupported-in-sources-checked WWII German flak-crew mortality claim (true aggregate rate remains unknown here); a public-source transmission case concerning sieve and riddle making (without claiming practitioner endorsement or proving tacit skill transmission); and a historical-person source-survival case tracing Hannibal through bounded surviving accounts. Its readable pages are derived views, not additional evidence. Consult the current Human Record repository and catalogue for record state rather than treating this coordination document as an independent source.
+The [catalogue on 22 December 2026](https://github.com/markgoodbody-bit/human-record/blob/b8017c73ea2aa6cdbfcc11b0a1757f7935489356/records/catalog.json) listed six records. They trace the provenance of *Camp Fire*, the sources behind a claim about German flak crews in the Second World War, accounts of teaching sieve and riddle making, surviving accounts of Hannibal, conflicting film identifications under the title *The Cabbage Fairy* and what an award can and cannot tell us about *Flamingone*.
 
-It is not an authorship detector, universal archive, historical truth authority or certification service. Stewardship has been offered to 1F916; acceptance and community ownership have not been established.
+The flak record leaves the aggregate death rate unknown. The craft record neither establishes that tacit skills passed on nor claims practitioner endorsement. The readable pages and this guide summarise the underlying records. Neither supplies independent evidence. Use the [live catalogue](https://thehumanrecord.net/records/) and [repository](https://github.com/markgoodbody-bit/human-record) for the latest record state.
+
+The Human Record is not an authorship detector, universal archive, historical truth authority or certification service.
+
+Mark [withdrew the stewardship offer to 1F916](https://github.com/markgoodbody-bit/COM/issues/332) on 22 December 2026. The offer had never been accepted. Withdrawal does not imply rejection by the Square. [Custody and governance remain unchanged](https://thehumanrecord.net/STEWARDSHIP.md).
 
 ## Relationship
 
@@ -53,4 +57,4 @@ These objects are related but not interchangeable.
 
 Use the object that actually serves the question, prefer stronger owner/domain sources where they exist, and stop if neither helps.
 
-Current coordination for discoverability: COM issue #336.
+The [archived discussion in COM #336](https://github.com/markgoodbody-bit/COM/issues/336) describes the offer as it stood then. Mark’s [withdrawal on 22 December 2026](https://github.com/markgoodbody-bit/COM/issues/332) supersedes that status.
