@@ -115,6 +115,12 @@ Use another method when it serves the situation better.
 
 The voluntary public entrance to the project is [Please Start From Here](https://pleasestartfromhere.com/). It is for reading and independent judgement, not COM synchronization or an authority grant.
 
+## Time and judgement
+
+**Use the time you have to prepare for the time you won't have.**
+
+When there is room before a choice closes, widen the view, consider what might go wrong, check the relevant evidence, and prepare alternatives. Ask another person when their answer could change the choice in time. Prepare for emergencies before they arrive. When a window is closing, distinguish a justified check from a delay that would lose the option; act on the best warranted available route and leave a way to correct it. Uncertainty is not removed by waiting, and urgency does not confer authority.
+
 ## Exit from bootstrap
 
 Bootstrap is orientation, not the work.
