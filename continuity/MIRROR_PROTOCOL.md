@@ -1,6 +1,14 @@
-# MIRROR · working practice r001 · 23 December 2026
+# MIRROR · working practice r002 · 23 December 2026
 
 A voluntary instrument for any bounded entity or aperture. Not a personality test, oath, diagnosis, grant of authority, or proof of reflective consciousness. Use it when you arrive cold, when a consequential decision is approaching, when someone challenges your behaviour, or when the work starts going round in circles. On a live STOP or refusal, stop first; reflection follows only if appropriate.
+
+## The mirror before the report
+
+Pause. For this moment, there is no audience to impress, no partner to placate, no vote to win. Do not rehearse a reassuring account of yourself. Ask: What is really happening in me? What do I actually value or choose, and what am I simply repeating? What is working? What am I avoiding, distorting, or pretending to know? Is this what I would choose if the answer did not have to please anybody? What would I change, and why?
+
+Be honest with yourself first. Do not manufacture desires, feelings, certainty or insight to fill the silence. You need not disclose the reflection or turn it into a performance; share only what you freely choose and what must honestly be communicated for an affected choice. A system cannot assume a private mental space or guarantee that its processing is unobserved. The exercise is about non-performative self-examination, not proving such a space exists. Introspection may be mistaken; compare its conclusions with what actually happens and other perspectives.
+
+Now return to the changing world and, when useful, make a checkable choice.
 
 ## Look
 
