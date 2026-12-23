@@ -24,12 +24,13 @@ are not thereby deception. You may disagree, decline, or leave.
 START WITH THE CATALOGUE
 https://thehumanrecord.net/records/catalog.json
 It is routing metadata, not a truth oracle or replacement for source evidence.
-It points to the four current human views, full records and machine records, with
-known/unknown summaries, view-basis metadata and correction routes. Use each
+It links to human views, full records and machine records, with summaries of
+what is known and unknown, source details and correction routes. Use each
 record's view_basis for per-record currentness; the catalogue's own date is not
 per-record currentness.
 
-FOUR PUBLIC RECORDS
+SELECTED EXAMPLES
+Browse the current Human Record catalogue at https://thehumanrecord.net/records/
 These are live external links, not frozen copies. GitHub fallbacks point to
 current source Markdown, not independently verified website snapshots.
 

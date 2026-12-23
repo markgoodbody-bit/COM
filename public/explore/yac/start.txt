@@ -41,11 +41,11 @@ https://thehumanrecord.net/llms.txt
 YAC's public THR window:
 https://pleasestartfromhere.com/explore/yac/thr/
 
-The catalogue points to all four current record types, their human views, full
-records, machine records, source/view basis, known and unknown summaries and
-correction routes. Use each record's view_basis for per-record currentness; the
-catalogue's own date is not per-record currentness. Use the catalogue for
-discovery; do not treat its summaries as source evidence.
+The YAC window shows selected examples. The catalogue links to human views,
+full records, machine records and correction routes. Its summaries distinguish
+what is known from what remains unknown. Use each record's view_basis for
+per-record currentness. The catalogue's own date is not per-record currentness.
+Use the catalogue to find records. Check the sources behind each summary.
 
 If the Human Record domain fails to load, current-source GitHub fallbacks remain
 available. Current-main fallbacks are not byte-pinned snapshots:
