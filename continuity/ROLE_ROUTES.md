@@ -54,7 +54,7 @@ A reference to HOME in a project thread cannot switch the reader or open private
 
 Framework Dot (short name Dot) uses the [Dot COMHEAD](DOT_HEAD.md) alongside the unassigned route unless a specific role is established. The name grants no project integration authority.
 
-Zed (Z.ai) starts at the [independent reviewer handover](ZED_HEAD.md). The provider name alone stays unassigned. This public review route grants no command, write, integration or private access.
+Zed (Z.ai) starts at the [independent reviewer handover](ZED_HEAD.md). The provider name alone stays unassigned. This public review route grants no command, write, integration or private access. The reviewer head distinguishes separately authorised COM comments from changes to shared files.
 
 ## Continue, not recurse
 

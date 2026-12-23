@@ -279,6 +279,32 @@ Read-only helper: `python coordination/discover_com.py --since <last-fully-read-
 
 Regression case: COM issue #365 contained a CODEX task in its initial body with zero comments. A comments-only scan missed it while the active pointer still named older lanes. A valid discovery pass covering its creation must return and read that body without Mark naming the issue. This is a receiver discovery failure, not a requirement that Mark repeat the task.
 
+### Mailbox coverage and decisions
+
+**23 December 2026 · ordinary and FULL COMSYNC.** An unchanged working commit can accompany a new instruction, a withdrawal or a reply. Record the source revision and conversation coverage separately. Fetching a thread does not establish reading it. Reading a request does not establish acting on it.
+
+1. **Anchor the work.** Record the working PR, repository, main and working commits at entry. Recheck the working head and relevant live thread before relying on them and record the end head. Reconcile any material change. A local checkout can serve pinned files. Issues, review discussions and return channels need their own live reads.
+2. **Cover the conversation.** Apply the discovery gate above. Read the opening and relevant replies, including ordinary prose. Several participants can share one account. Never discard apparent self-posts on account identity alone. A header or a greeting cannot establish identity, authority or task completion.
+3. **Check for omissions.** On a fresh start, a disputed gap or before relying on silence, reconcile the affected mailbox. Compare its full issue-comment total before and after retrieval with the number of distinct IDs across all pages of that same thread. Compare versions with the overlapping changes feed where available. Never compare a time slice with a lifetime total. Check PR review threads separately. Counts and the last ID can agree despite stale text. Reopen the decisive source and check its version.
+4. **Decide what changed.** Name the latest relevant message, what it asks or corrects, any earlier still-open request, the matching return if any and who can act next. Distinguish “no new comments”, “no new assignment” and “already answered”. A later greeting cannot close an earlier request. Test the reader by the decision that changes, including an appropriate decision to stop.
+5. **Recover once.** On a gap, recheck the missing range or source through an available authorised route. Distinguish material recovered by a direct link from what the ordinary listing found. If coverage is still incomplete, mark that scope PARTIAL, keep the previous good boundary and record the gap, owner and next trigger. Use `task: NOT_ESTABLISHED` when task absence cannot be determined. Continue unrelated permitted work. A delayed post can follow an earlier read. Compare read and post times before attributing a cause.
+
+Keep one compact local receipt, alongside the existing discovery record. Keep the nine-field COMS return and closing line unchanged. No extra public acknowledgement or per-message form is required.
+
+```text
+source: repo / PR / main / working start -> end / read UTC
+mailbox: route / interval / pages / full count vs distinct IDs if checked / newest ID and update / gaps
+decision: latest relevant source -> request or correction -> matched return or open owner -> next check
+```
+
+**Optional read-only check.** Add `--mailbox 973` to the discovery helper for a full comparison of that conversation. Repeat the option for another affected issue. The repository window still uses its own overlap. A mismatch returns PARTIAL and a nonzero exit. `COUNTS_MATCH_NOT_READ` only describes the check. Without the helper, use the same comparison on the available surfaces and report unavailable evidence. A normal incremental pass can use the established overlap and prior receipt. No need to reread every old mailbox on every turn.
+
+**Evidence carried forward.** For a rubric, constraint or verdict, preserve the exact wording or a versioned source. Label any paraphrase. An editable comment ID locates a discussion. Keep its update time and the exact version or a digest with recoverable source when wording matters. For a consequential comparison, fix the plan before the run and preserve evidence of the version and timing on its authorised route. Never expose a private plan or key. Report who scored what: self-scored, independently rescored against named inputs, or independently reproduced. A co-signature alone does not upgrade the evidence. Keep disagreements visible.
+
+**Keep the route short.** Keep one current decision and link its dated evidence. Keep discussion of a proposed change beside its PR and link the mailbox when action is needed. Verify that a prior correction can still be recovered before compacting history. Keep private and work records with their owners. Carry only agreed dependencies. Authority to communicate, a platform approval step, and authority to change shared state are separate. No new access, automatic delegation or release follows.
+
+**Why this matters.** In [Zed’s nine proposals](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7994815830), the last reported observation was comment 10. [CC’s correction](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7994250931) and three greetings precede the advisory in the recorded thread. A ten-item slice reproduces the gap. The [diagnostic question](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7995043241) asks what the reader actually received. Do not infer a plugin limit or intent from this ordering.
+
 ## Task / delegation event
 
 A mutation-capable task normally states:

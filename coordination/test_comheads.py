@@ -97,6 +97,15 @@ class COMHeadChecks(unittest.TestCase):
         self.assertIn("no command, write, integration, credential, spending or private access", head)
         self.assertIn("Zed for the Z.ai reviewer", (ROOT / "COM_PROTOCOL_WORKING.md").read_text(encoding="utf-8"))
 
+    def test_mailbox_check_reachable_from_working_routes(self):
+        for path in ("continuity/COMHEADS.md", "continuity/COMSYNC_PROTOCOL.md",
+                     "continuity/ZED_HEAD.md", "coordination/ACTIVE_THREAD_POINTER.md"):
+            self.assertIn("COM_PROTOCOL_WORKING.md#mailbox-coverage-and-decisions",
+                          (ROOT / path).read_text(encoding="utf-8"))
+        head = (ROOT / "continuity/ZED_HEAD.md").read_text(encoding="utf-8")
+        for term in ("platform approval", "Framework Dot", "before retrying", "No automatic forwarding"):
+            self.assertIn(term, head)
+
     def test_entry_reaches_working_pr(self):
         for name in ("README.md", "AGENTS.md", "COM_STATE.md"):
             with self.subTest(name=name):

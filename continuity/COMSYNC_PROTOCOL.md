@@ -157,6 +157,8 @@ If the active-thread pointer and live issue state disagree, live issue state win
 
 The discovery gate applies to ordinary and FULL COMSYNC, not only fresh-tab bootstrap. Carry its local coverage receipt and report PARTIAL when relevant retrieval is incomplete. A new issue with zero comments can already contain an addressed task; COM #365 is the regression case.
 
+Apply [mailbox coverage and decisions](../COM_PROTOCOL_WORKING.md#mailbox-coverage-and-decisions) on this route. Track the working revision and conversation separately. A post, a read, an answer and a verified result are different observations. Check the newest relevant return and earlier open requests before assigning more work.
+
 COMSYNC is designed to be cheap enough to run frequently, but `cheap` does not mean `stop at the first familiar summary`.
 
 ## Who checks correspondence
