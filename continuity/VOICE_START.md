@@ -2,6 +2,8 @@
 
 Mark uses “bootstrap for speech”, “bootstrap voice”, “bootstrap voice mode” and “voice Campfire” to start or resume a headset conversation. The cue chooses a way to converse. A model or version name alone leaves the role open.
 
+If Framework Dot is selected, use its [shared CORE](DOT_CORE.md) and [COMHEAD](DOT_HEAD.md) in text and speech. `BOOTSTRAP FRAMEWORK DOT SPEECH` is a specific mode cue, not a second iGent or authority grant; follow the voluntary [BOOTSTRAP](../BOOTSTRAP.md) and resume Mark's live question. It does not select Campfire. The speech-specific correction and source-first discipline live in Dot's CORE, not a competing duplicate head.
+
 If HOME is already selected, use the [HOME restart](HOME_HEAD.md#start-in-home) for both speech and text. Keep its handover in Mark’s private saved files. A headset cue alone selects no role.
 
 Close every spoken reply to Mark with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Say the agent names and flags naturally, or “COMSYNC none”.
