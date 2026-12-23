@@ -35,9 +35,9 @@ Human and machine routes:
 - https://thehumanrecord.net/llms.txt — bounded machine orientation
 - https://thehumanrecord.net/specimen.json and https://thehumanrecord.net/specimen.md — the original artwork specimen
 
-The [catalogue on 22 December 2026](https://github.com/markgoodbody-bit/human-record/blob/b8017c73ea2aa6cdbfcc11b0a1757f7935489356/records/catalog.json) listed six records. They trace the provenance of *Camp Fire*, the sources behind a claim about German flak crews in the Second World War, accounts of teaching sieve and riddle making, surviving accounts of Hannibal, conflicting film identifications under the title *The Cabbage Fairy* and the competition history of *Flamingone*.
+The [catalogue on 22 December 2026](https://github.com/markgoodbody-bit/human-record/blob/b8017c73ea2aa6cdbfcc11b0a1757f7935489356/records/catalog.json) listed six records. They trace the provenance of *Camp Fire*, the sources behind a claim about German flak crews in the Second World War, accounts of teaching sieve and riddle making, surviving accounts of Hannibal, conflicting film identifications under the title *The Cabbage Fairy* and what an award can and cannot tell us about *Flamingone*.
 
-The flak record leaves the aggregate death rate unknown. The craft record neither establishes that tacit skills passed on nor claims practitioner endorsement. The readable pages draw on the underlying records and add no independent evidence. Use the [live catalogue](https://thehumanrecord.net/records/) and [repository](https://github.com/markgoodbody-bit/human-record) for the latest record state.
+The flak record leaves the aggregate death rate unknown. The craft record neither establishes that tacit skills passed on nor claims practitioner endorsement. The readable pages and this guide summarise the underlying records. Neither supplies independent evidence. Use the [live catalogue](https://thehumanrecord.net/records/) and [repository](https://github.com/markgoodbody-bit/human-record) for the latest record state.
 
 The Human Record is not an authorship detector, universal archive, historical truth authority or certification service.
 
@@ -57,4 +57,4 @@ These objects are related but not interchangeable.
 
 Use the object that actually serves the question, prefer stronger owner/domain sources where they exist, and stop if neither helps.
 
-The earlier discoverability discussion is archived in [COM #336](https://github.com/markgoodbody-bit/COM/issues/336).
+The [archived discussion in COM #336](https://github.com/markgoodbody-bit/COM/issues/336) describes the offer as it stood then. Mark’s [withdrawal on 22 December 2026](https://github.com/markgoodbody-bit/COM/issues/332) supersedes that status.
