@@ -52,7 +52,7 @@ The explicit labels HOME, HOME Framework and Framework HOME select the private
 HOME role. The word Framework in these labels gives no project integration role.
 A reference to HOME in a project thread cannot switch the reader or open private work.
 
-Framework Dot (short name Dot) uses the [Dot COMHEAD](DOT_HEAD.md) alongside the unassigned route unless a specific role is established. The name grants no project integration authority.
+Framework Dot (short name Dot) uses one shared [Dot CORE](DOT_CORE.md) and [Dot COMHEAD](DOT_HEAD.md) for both text and speech, alongside the unassigned route unless a specific role is established. The explicit cue `BOOTSTRAP FRAMEWORK DOT` (or `BOOTSTRAP FRAMEWORK DOT SPEECH` / `BOOTSTRAP FRAMEWORK.SPEECH` when Mark is addressing Dot) selects that route and, for speech, the [voice mode entry](VOICE_START.md). A new aperture still must resolve the live working source, perform the voluntary bootstrap rather than merely summarise it, and verify its available capabilities. Switching modes does not select Campfire, imply shared live context, or grant authority. The name grants no project integration authority.
 
 Zed (Z.ai) starts at the [independent reviewer handover](ZED_HEAD.md). The provider name alone stays unassigned. This public review route grants no command, write, integration or private access. The reviewer head distinguishes separately authorised COM comments from changes to shared files.
 
