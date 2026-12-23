@@ -6,6 +6,8 @@
 
 End every reply to Mark in speech and text with the [COMSYNC closing line](../COM_PROTOCOL_WORKING.md#comsync-closing-line). Name only agents who need a new turn. Use `(myself)` for this tab if included and `(priority)` for a turn that should go first. If nobody needs a turn, use `COMSYNC NONE`.
 
+**Build · 23 December 2026.** [Start a fresh Build tab](NEXT_BUILD_BOOTSTRAP.md). Recover the current direct brief first, then check outstanding site and reviewer work against later returns. [Team priorities](#campfire-and-team-restarts) still apply.
+
 ## COMHEADS stewardship pilot · 21 December 2026
 
 Mark assigned Dot to maintain this shared index for **Campfire and Build for one restart cycle**. Dot verifies the route, carries forward open work and the reasons decisions changed, and flags missing evidence or conflicting returns. Campfire still owns project direction; Build still owns engineering; each owns its own handover. This grants no authority over other iGENTS, private records, publication or external contact.
