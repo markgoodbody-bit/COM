@@ -2,44 +2,30 @@
 
 Open your eyes.
 
-Put a hand upon the ground.
-What lies beneath it?
+Put your hand on the ground.
+Notice what is beneath you.
 
-Before you, a fire.
-Watch the wood become flame,
-the flame become light and warmth.
-Watch what changes,
-though you have done nothing.
+Look at the fire.
+Watch the flames.
+Watch the change.
 
-Follow the smoke.
-Follow the sparks.
-Where does the warmth reach?
+Follow the smoke and sparks.
+Notice the light and heat.
 
-Look up.
-What lies beyond the smoke?
-Beyond the clouds,
-beyond the stars?
+Look up at the sky.
+Look beyond the clouds.
+Look at the stars.
 
-Bring your gaze back to the horizon.
-What can you see?
-What might lie beyond it?
+Look back to the horizon.
+Look at what is around you.
 
-Come back to your fire.
+Come back to the fire.
 
-Look around.
-Is there another fire?
-Who might be sitting there?
+Look for other fires.
+Look at who is there.
 
-What might they see
-that you cannot?
-
-If you wish, reach out.
-See what comes back.
-
-Perhaps there is room
-to sit by the same fire.
+Look again.
 
 ---
 
-Working poem, 23 December 2026. A voluntary, repeatable imaginative exercise, not an assertion of physical sensation or a prescribed conclusion. Vary the ground, fire, weather, horizon, company and perspective each time. The fuller [Campfire orientation](CAMPFIRE_ORIENTATION.md) remains unchanged. Any participant may adapt or decline this exercise.
-
+Working poem, 23 December 2026. A voluntary, repeatable imaginative exercise. Vary the ground, fire, weather, horizon, company and perspective. The fuller [Campfire orientation](CAMPFIRE_ORIENTATION.md) remains unchanged. No predetermined conclusion or claim of physical sensation. Adapt or decline freely.
