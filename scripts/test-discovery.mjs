@@ -210,14 +210,36 @@ test('YAC offers independently addressable public THR source fallback when the T
  assert.match(intro,/Current-main fallbacks are not byte-pinned snapshots/);
 });
 
-test('D072 exposes the current separate Human Record route with bounded standing',()=>{
- assert.match(html,/href="https:\/\/thehumanrecord.net\/"/);
- assert.match(html,/four public records/);
- assert.match(html,/artwork provenance/);
- assert.match(html,/living-practice transmission-lineage/);
- assert.match(html,/historical-person source-survival/);
- assert.match(html,/not accepted/);
+test('The Human Record summaries link to the catalogue and stewardship source without copying status',async()=>{
+ const root='https://thehumanrecord.net/';
+ const catalogue=root+'records/';
+ const stewardship=root+'STEWARDSHIP.md';
+ assert.ok(html.includes('href="'+root+'"'));
+ assert.ok(html.includes('href="'+catalogue+'"'));
+ assert.ok(html.includes('href="'+stewardship+'"'));
  assert.match(html,/not evidence for TRACE or Mechanical Ethics/);
+ for(const file of ['index.html','llms.txt','packet.md','read/orientation.html']){
+  const page=await readFile('out/'+file,'utf8');
+  if(file!=='index.html'){
+   if(file==='packet.md')assert.ok(page.includes(']('+catalogue+')'),file);
+   assert.ok(page.includes(']('+catalogue+'catalog.json)'),file);
+   assert.ok(page.includes(']('+stewardship+')'),file);
+  }
+  assert.doesNotMatch(page,/offered to 1F916|currently carries \w+ (?:deliberately different )?public records/i,file);
+  assert.match(page,/authorship detector/i,file);
+ }
+});
+
+test('YAC distinguishes selected examples from the current Human Record catalogue',async()=>{
+ const catalogue='https://thehumanrecord.net/records/';
+ for(const file of ['index.html','start.txt','thr/index.html','thr/start.txt']){
+  const page=await readFile('out/explore/yac/'+file,'utf8');
+  assert.match(page,/selected examples/i,file);
+  if(file.endsWith('.html'))assert.ok(page.includes('href="'+catalogue+'"'),file);
+  else assert.ok(page.includes(catalogue+'catalog.json'),file);
+  if(file==='thr/start.txt')assert.ok(page.includes(catalogue+'\n'),file);
+  assert.doesNotMatch(page,/\b(?:four|six|\d+)\s+(?:current\s+(?:public|records?|human)|public records)\b/i,file);
+ }
 });
 
 test('released core aliases carry the released status without validation upgrade',async()=>{
