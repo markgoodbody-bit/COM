@@ -1,0 +1,70 @@
+{
+  "ME": {
+    "pages": 57,
+    "sha256": "932473cf5cc052c3ce67323a579983bcdbedc1961460bbbbf88c33f07916951c"
+  },
+  "TRACE": {
+    "pages": 95,
+    "sha256": "110d5f8e89a9bbb88c32b109d70be1fc1aba97f2fd306d345f69d50a097d1e94",
+    "examples_sha256": "ec3187ac383d508744879db8ddbbeefa98bf0ec82cc960cec4d4b4cca869e016"
+  },
+  "locations": {
+    "ME": {
+      "Friday": 27,
+      "guide": 35
+    },
+    "TRACE": {
+      "game": 11,
+      "responses": 11,
+      "maths": 52,
+      "navigator": 52
+    }
+  },
+  "printed_commands": 11,
+  "example_tests": 75,
+  "foundation_checks": 83,
+  "foundation_groups": 18,
+  "spine_expansions": 31,
+  "new_probability_combinations": 729,
+  "all_older_example_programs_byte_identical": true,
+  "browser": {
+    "browser": "HeadlessChrome/158.0.8127.0",
+    "passed": 16,
+    "checks": [
+      "Example opens at the ambiguous report with a possible short check",
+      "Unrelated blank case contains none of the example's names or proposed acts",
+      "Different case can express several useful futures and real expiry",
+      "An observed problem changes the move only after a source is entered",
+      "Named holder and terms are both needed for an agreed proposal",
+      "A material change cancels a previous scope",
+      "Rest leaves separately covered help available",
+      "A new turn retains the earlier report while the new turn needs its own evidence and terms",
+      "A supporter can withdraw after a successful trial and their refusal survives handover",
+      "Setting an aim aside retires that route and keeps the observed refusal and open duties",
+      "Changing case keeps drafts and histories separate; user input remains text",
+      "Download contains earlier observations, conditional moves and the named case",
+      "A new holder does not inherit the previous person's refusal or terms",
+      "A report stays with the attempt it actually describes when the trial changes",
+      "An observation with no identified attempt cannot become a completed result",
+      "Mobile layout fits without horizontal scrolling and no network request is needed"
+    ]
+  },
+  "date": "2026-11-28",
+  "support_timing_inputs": 28407,
+  "booking_inputs": 95825,
+  "prior_probes_held": 40,
+  "repository_tests": 94,
+  "variants": "Model outcome: the new player can finish this copy unaided on the next trial.\nChange the textures now: 1/2\nCheck, with the texture change still available on an unclear return: 3/4\nCheck, with the edit slot lost on an unclear return: 1/2\nThe three plans assume the maker and next player have agreed to their part.\n\nModel outcome: the new player can finish this copy unaided on the next trial.\nChange the textures now: 1/2\nCheck, with the texture change still available on an unclear return: 5/8\nCheck, with the edit slot lost on an unclear return: 1/4\nThe three plans assume the maker and next player have agreed to their part.\n",
+  "public_edition_file_comparisons": 16,
+  "web_previews": {
+    "TRACE": {
+      "complete": true,
+      "url": "https://github.com/markgoodbody-bit/TRACE/blob/dd375055a60bcdd58374426c0a6a920b29ca64fb/editions/0.6.5/TRACE-0.6.5.md",
+      "checked_displays": 16
+    },
+    "ME": {
+      "complete": true,
+      "url": "https://github.com/markgoodbody-bit/mechanical-ethics/blob/fc7b88177973472053ac31544fd74214ae70e433/working-editions/v1.2.4/ME-1.2.4.md"
+    }
+  }
+}

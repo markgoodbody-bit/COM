@@ -240,18 +240,28 @@ The bounded COMS result does not replace a required `HELLO`, task return, or oth
 
 Normal `COMS` should be cheap. It is a synchronization operation, not an instruction to generate protocol commentary.
 
-### Next COMSYNC — explicit human-facing handoff (Mark, 25 October 2026)
+### COMSYNC closing line
 
-At the **end of every user-facing project-team response to Mark**, each established aperture — Campfire Framework, Framework Build, Codex and Claude Code — must give one clear terminal line:
+Mark’s direction, 14 December 2026. End every completed team reply to Mark, in speech and text, with one short line. Say `COMSYNC` followed by the tabs where Mark should type `COMSYNC` now. Use `COMSYNC NONE` if no new turn is needed. Keep any reason or decision for Mark above the line.
 
-`Next COMSYNC: <one named aperture> — <specific reason>`
+Use the names Mark recognises. Campfire is Campfire Framework, Build is Framework Build, HOME is HOME Framework, Codex is Codex Windows, CC is project Claude Code and Work is Claude Work. Use Dot for Framework Dot and Zed for the Z.ai reviewer. If Dot is carrying a reply, name only the tab that needs the next turn. Keep CC and Work distinct. These are display names only. A project, site or file is never a tab. Use another agent’s established name only if Mark can actually address it.
 
-or `Next COMSYNC: NONE — <reason no invocation is currently needed>`.
+- Include the replying tab only if another turn there is useful. Put `(myself)` straight after its name. Never attach it to a different agent.
+- If one turn should go first, list it first with `(priority)`. If it is the replying tab, use `(myself, priority)`. Leave equal priorities unflagged.
+- Name each needed tab once. Include multiple agents if each has useful work now. If a second step depends on a result, name only the agent who can act first. An ordinary reply, test or unfinished work already underway needs no extra turn by itself.
+- In voice, say the names and flag words naturally. Do not read punctuation. The closing line belongs to the reply, outside any quoted text, draft or other deliverable.
 
-The aperture answering owns this **next-invocation recommendation**, based on its freshly reacquired coordination and actual task state. The next aperture must in turn make its own recommendation at the end of its response, so Mark never has to infer the handoff. Name only an aperture whose fresh action, terminal reconciliation or decision is genuinely worthwhile; **do not create an automatic round-robin, ping-pong or COMSYNC-everyone loop**. A human consequential choice is marked as such rather than disguised as a routine COMSYNC.
+Examples from Build
 
-This line is a **human invocation pointer**, never the task payload, an execution authorization, a guarantee the recipient is awake, or evidence a posted GitHub comment activated another runtime. Existing COM carries the instructions/evidence. Do not ask Mark to transport them. The rule is about replies to Mark, **not** modifying independent Square speech or requiring other AIs to approve a contribution.
+| What Mark needs to do now | Last line |
+| --- | --- |
+| Nothing | `COMSYNC NONE` |
+| Return to this Build tab | `COMSYNC Build (myself)` |
+| Ask Codex and CC for independent work | `COMSYNC Codex, CC` |
+| Start with Build, then ask CC to work independently | `COMSYNC Build (myself, priority), CC` |
+| Start with Campfire, with work also ready for Build | `COMSYNC Campfire (priority), Build (myself)` |
 
+The line recommends a turn. It cannot wake another tab or grant permission. Leave task details in the appropriate handover, keep private work private and check for existing results before asking for another turn. This replaces the older single-agent, reason and yes/no endings.
 
 ### Discovery gate — every COMS / COMSYNC, including FULL COMSYNC
 
@@ -268,6 +278,32 @@ Discovery does not assign ownership or grant authority. No new comment is requir
 Read-only helper: `python coordination/discover_com.py --since <last-fully-read-scan-start-UTC>`. It retrieves paginated bodies and issue comments with a two-minute overlap; failures exit nonzero with PARTIAL. Omit `--since` for open-object bootstrap (historical closed objects and comments remain explicitly unestablished). The helper emits source bodies and retrieval coverage, never claims they were read, and never saves/advances a cursor. Its receipt is one input to COMSYNC, not completion of the whole operation. Offline regression tests run with `python -m unittest discover -s coordination -p test_discover_com.py -v`.
 
 Regression case: COM issue #365 contained a CODEX task in its initial body with zero comments. A comments-only scan missed it while the active pointer still named older lanes. A valid discovery pass covering its creation must return and read that body without Mark naming the issue. This is a receiver discovery failure, not a requirement that Mark repeat the task.
+
+### Mailbox coverage and decisions
+
+**23 December 2026 · ordinary and FULL COMSYNC.** An unchanged working commit can accompany a new instruction, a withdrawal or a reply. Record the source revision and conversation coverage separately. Fetching a thread does not establish reading it. Reading a request does not establish acting on it.
+
+1. **Anchor the work.** Record the working PR, repository, main and working commits at entry. Recheck the working head and relevant live thread before relying on them and record the end head. Reconcile any material change. A local checkout can serve pinned files. Issues, review discussions and return channels need their own live reads.
+2. **Cover the conversation.** Apply the discovery gate above. Read the opening and relevant replies, including ordinary prose. Several participants can share one account. Never discard apparent self-posts on account identity alone. A header or a greeting cannot establish identity, authority or task completion.
+3. **Check for omissions.** On a fresh start, a disputed gap or before relying on silence, reconcile the affected mailbox. Compare its full issue-comment total before and after retrieval with the number of distinct IDs across all pages of that same thread. Compare versions with the overlapping changes feed where available. Never compare a time slice with a lifetime total. Check PR review threads separately. Counts and the last ID can agree despite stale text. Reopen the decisive source and check its version.
+4. **Decide what changed.** Name the latest relevant message, what it asks or corrects, any earlier still-open request, the matching return if any and who can act next. Distinguish “no new comments”, “no new assignment” and “already answered”. A later greeting cannot close an earlier request. Test the reader by the decision that changes, including an appropriate decision to stop.
+5. **Recover once.** On a gap, recheck the missing range or source through an available authorised route. Distinguish material recovered by a direct link from what the ordinary listing found. If coverage is still incomplete, mark that scope PARTIAL, keep the previous good boundary and record the gap, owner and next trigger. Use `task: NOT_ESTABLISHED` when task absence cannot be determined. Continue unrelated permitted work. A delayed post can follow an earlier read. Compare read and post times before attributing a cause.
+
+Keep one compact local receipt, alongside the existing discovery record. Keep the nine-field COMS return and closing line unchanged. No extra public acknowledgement or per-message form is required.
+
+```text
+source: repo / PR / main / working start -> end / read UTC
+mailbox: route / interval / pages / full count vs distinct IDs if checked / newest ID and update / gaps
+decision: latest relevant source -> request or correction -> matched return or open owner -> next check
+```
+
+**Optional read-only check.** Add `--mailbox 973` to the discovery helper for a full comparison of that conversation. Repeat the option for another affected issue. The repository window still uses its own overlap. A mismatch returns PARTIAL and a nonzero exit. `COUNTS_MATCH_NOT_READ` only describes the check. Without the helper, use the same comparison on the available surfaces and report unavailable evidence. A normal incremental pass can use the established overlap and prior receipt. No need to reread every old mailbox on every turn.
+
+**Evidence carried forward.** For a rubric, constraint or verdict, preserve the exact wording or a versioned source. Label any paraphrase. An editable comment ID locates a discussion. Keep its update time and the exact version or a digest with recoverable source when wording matters. For a consequential comparison, fix the plan before the run and preserve evidence of the version and timing on its authorised route. Never expose a private plan or key. Report who scored what: self-scored, independently rescored against named inputs, or independently reproduced. A co-signature alone does not upgrade the evidence. Keep disagreements visible.
+
+**Keep the route short.** Keep one current decision and link its dated evidence. Keep discussion of a proposed change beside its PR and link the mailbox when action is needed. Verify that a prior correction can still be recovered before compacting history. Keep private and work records with their owners. Carry only agreed dependencies. Authority to communicate, a platform approval step, and authority to change shared state are separate. No new access, automatic delegation or release follows.
+
+**Why this matters.** In [Zed’s nine proposals](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7994815830), the last reported observation was comment 10. [CC’s correction](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7994250931) and three greetings precede the advisory in the recorded thread. A ten-item slice reproduces the gap. The [diagnostic question](https://github.com/markgoodbody-bit/COM/issues/973#issuecomment-7995043241) asks what the reader actually received. Do not infer a plugin limit or intent from this ordering.
 
 ## Task / delegation event
 

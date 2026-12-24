@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "check_options": {
+        "not_ready": [
+          "standard",
+          "backup"
+        ],
+        "ready": [
+          "standard",
+          "backup"
+        ]
+      },
+      "costs": {
+        "not_ready": {
+          "backup": 3,
+          "standard": 8
+        },
+        "ready": {
+          "backup": 3,
+          "standard": 0
+        }
+      },
+      "fee": "0",
+      "forced_check": "3/2",
+      "name": "truthful check retains backup",
+      "net_check_value": "3/2",
+      "no_check": "3",
+      "optional_check": "3/2",
+      "p": "1/2"
+    },
+    {
+      "check_options": {
+        "not_ready": [
+          "standard"
+        ],
+        "ready": [
+          "standard"
+        ]
+      },
+      "costs": {
+        "not_ready": {
+          "backup": 3,
+          "standard": 8
+        },
+        "ready": {
+          "backup": 3,
+          "standard": 0
+        }
+      },
+      "fee": "0",
+      "forced_check": "4",
+      "name": "truthful check relinquishes backup",
+      "net_check_value": "-1",
+      "no_check": "3",
+      "optional_check": "3",
+      "p": "1/2"
+    },
+    {
+      "check_options": {
+        "not_ready": [
+          "standard",
+          "backup"
+        ],
+        "ready": [
+          "standard"
+        ]
+      },
+      "costs": {
+        "not_ready": {
+          "backup": 3,
+          "standard": 8
+        },
+        "ready": {
+          "backup": 3,
+          "standard": 0
+        }
+      },
+      "fee": "0",
+      "forced_check": "3/2",
+      "name": "relinquish backup only when ready",
+      "net_check_value": "3/2",
+      "no_check": "3",
+      "optional_check": "3/2",
+      "p": "1/2"
+    },
+    {
+      "check_options": {
+        "not_ready": [
+          "standard"
+        ],
+        "ready": [
+          "standard"
+        ]
+      },
+      "costs": {
+        "not_ready": {
+          "backup": 9,
+          "standard": 8
+        },
+        "ready": {
+          "backup": 9,
+          "standard": 0
+        }
+      },
+      "fee": "0",
+      "forced_check": "4",
+      "name": "backup irrelevant to either outcome",
+      "net_check_value": "0",
+      "no_check": "4",
+      "optional_check": "4",
+      "p": "1/2"
+    },
+    {
+      "check_options": {
+        "not_ready": [
+          "standard",
+          "backup"
+        ],
+        "ready": [
+          "standard",
+          "backup"
+        ]
+      },
+      "costs": {
+        "not_ready": {
+          "backup": 3,
+          "standard": 8
+        },
+        "ready": {
+          "backup": 3,
+          "standard": 0
+        }
+      },
+      "fee": "2",
+      "forced_check": "7/2",
+      "name": "retaining backup but check fee exceeds gain",
+      "net_check_value": "-1/2",
+      "no_check": "3",
+      "optional_check": "3",
+      "p": "1/2"
+    }
+  ],
+  "caution": "Optional acquisition never worsens the optimum if the original no-check option remains feasible. No field, behavioral, transfer or universal confidence claim.",
+  "experiment": "confidence-inquiry-001",
+  "scope": "synthetic exact rational arithmetic only",
+  "sources": [
+    "https://github.com/markgoodbody-bit/COM/issues/975#issuecomment-8011286180",
+    "https://github.com/markgoodbody-bit/COM/issues/975#issuecomment-8008789505"
+  ],
+  "sweep": {
+    "cases": 15015,
+    "forced_check_helps": 0,
+    "forced_check_hurts": 5470,
+    "forced_check_ties": 9545,
+    "option_loss_equal": 7315,
+    "option_loss_increases": 7700
+  }
+}

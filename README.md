@@ -24,10 +24,11 @@ It is optional and non-normative. It does not grant identity, authority, permiss
 
 ## COMS
 
-Team invocation `COMSYNC`: reacquire current shared coordination and follow
-[`continuity/COMHEADS.md`](continuity/COMHEADS.md) for the established role.
-Unknown roles use its UNASSIGNED/COMS/HELLO fallback. The registry contains routes,
-not current status or permission. Anchor current `main` as described below first.
+For team `COMSYNC`, anchor the default branch as described below, then resolve the
+[working COM revision](coordination/ACTIVE_THREAD_POINTER.md#working-com-revision).
+Read [the working handoff](continuity/COMHEADS.md) and select the established role
+once in [the role registry](continuity/ROLE_ROUTES.md). Unknown roles use its
+UNASSIGNED route and the COMS/HELLO rules.
 
 `COMS` means: **synchronize from this surface before relying on conversational assumptions.**
 
